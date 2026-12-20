@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Sora } from "next/font/google";
 import "./globals.css";
 import { AppProviders } from "@/components/AppProviders";
@@ -26,6 +26,13 @@ export const metadata: Metadata = {
   title: "Customer Growth Ecosystem — Business Intelligence",
   description:
     "Light Pearl Liquid Glass business intelligence dashboard powered by real analytics outputs from simulated e-commerce data.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#e6e9ef",
 };
 
 export default function RootLayout({

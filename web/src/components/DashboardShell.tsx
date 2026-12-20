@@ -42,6 +42,102 @@ interface SearchEntry {
   q: string;
 }
 
+interface SearchHit {
+  t: string;
+  k: string;
+  s: string;
+  h: string;
+}
+
+function SearchBox({
+  query,
+  onQueryChange,
+  results,
+  showResults,
+  loading,
+  onPick,
+  inputClassName,
+  resultsClassName,
+  inputRef,
+  autoFocus,
+}: {
+  query: string;
+  onQueryChange: (v: string) => void;
+  results: SearchHit[];
+  showResults: boolean;
+  loading: boolean;
+  onPick: (href: string) => void;
+  inputClassName: string;
+  resultsClassName: string;
+  inputRef?: React.Ref<HTMLInputElement>;
+  autoFocus?: boolean;
+}) {
+  return (
+    <>
+      <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
+      <input
+        ref={inputRef}
+        type="search"
+        inputMode="search"
+        enterKeyHint="search"
+        autoFocus={autoFocus}
+        value={query}
+        onChange={(e) => onQueryChange(e.target.value)}
+        placeholder="Search products, countries..."
+        aria-label="Search across dashboard"
+        className={inputClassName}
+      />
+      {query && (
+        <button
+          type="button"
+          onClick={() => onQueryChange("")}
+          aria-label="Clear search"
+          className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+        >
+          <X className="h-3.5 w-3.5" />
+        </button>
+      )}
+
+      <AnimatePresence>
+        {showResults && (
+          <motion.div
+            initial={{ opacity: 0, y: 5, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 3, scale: 0.98 }}
+            transition={{ duration: 0.13 }}
+            className={`liquid-glass-modal absolute z-50 mt-2 max-h-[60vh] overflow-y-auto rounded-2xl p-1.5 ${resultsClassName}`}
+          >
+            {results.length === 0 ? (
+              <p className="px-3 py-4 text-center text-xs text-[var(--text-secondary)]">
+                {loading
+                  ? "Loading search index..."
+                  : `No matching results for "${query.trim()}"`}
+              </p>
+            ) : (
+              results.map((hit, i) => (
+                <button
+                  key={`${hit.t}-${hit.k}-${i}`}
+                  type="button"
+                  onClick={() => onPick(hit.h)}
+                  className="flex w-full items-center justify-between gap-2 rounded-xl px-3 py-2.5 text-left text-xs transition hover:bg-white/60 active:bg-white/70"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate font-medium text-[#20232B]">{hit.k}</p>
+                    <p className="truncate text-[10.5px] text-[#4B5563]">{hit.s}</p>
+                  </div>
+                  <span className="shrink-0 rounded-md border border-[#20232B]/10 bg-white/70 px-1.5 py-0.5 text-[10px] font-medium text-[#4B5563]">
+                    {hit.t}
+                  </span>
+                </button>
+              ))
+            )}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  );
+}
+
 const BrandMark = React.memo(function BrandMark({ compact }: { compact: boolean }) {
   return (
     <Link href="/" prefetch className="flex items-center gap-2.5 min-w-0">
@@ -201,12 +297,15 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const debouncedQuery = useDebouncedValue(query, 130);
   const [searchFocused, setSearchFocused] = useState(false);
   const [searchIndex, setSearchIndex] = useState<SearchEntry[] | null>(null);
   const searchLoadingRef = useRef(false);
   const searchWrapRef = useRef<HTMLDivElement>(null);
+  const mobileSearchRef = useRef<HTMLDivElement>(null);
+  const mobileSearchInputRef = useRef<HTMLInputElement>(null);
 
   const toggleSidebar = useCallback(() => {
     setCollapsed((prev) => !prev);
@@ -214,13 +313,31 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     setMobileOpen(false);
+    setMobileSearchOpen(false);
     setSearchFocused(false);
   }, [pathname]);
 
+  // Lock page scroll while the mobile drawer or mobile search is open
+  useEffect(() => {
+    if (!mobileOpen && !mobileSearchOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [mobileOpen, mobileSearchOpen]);
+
   useEffect(() => {
     const onOutside = (e: MouseEvent) => {
-      if (searchWrapRef.current && !searchWrapRef.current.contains(e.target as Node)) {
+      const target = e.target as Node;
+      if (searchWrapRef.current && !searchWrapRef.current.contains(target)) {
         setSearchFocused(false);
+      }
+      if (mobileSearchRef.current && !mobileSearchRef.current.contains(target)) {
+        // Keep open when tapping the toggle button itself
+        if (!(target instanceof Element && target.closest("[data-mobile-search-toggle]"))) {
+          setMobileSearchOpen(false);
+        }
       }
     };
     document.addEventListener("mousedown", onOutside);
@@ -247,7 +364,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   const searchResults = useMemo(() => {
     const q = debouncedQuery.trim().toLowerCase();
     if (!q) return [];
-    const hits: { t: string; k: string; s: string; h: string }[] = [];
+    const hits: SearchHit[] = [];
     for (const nav of NAV_ITEMS) {
       if (nav.label.toLowerCase().includes(q)) {
         hits.push({ t: "Page", k: nav.label, s: `Open ${nav.label}`, h: nav.href });
@@ -268,6 +385,18 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   const { department, category } = useGlobalFilters();
   const exportScope = `${activeItem.label} · ${department === "all" ? "All departments" : department} · ${category === "all" ? "All categories" : category}`;
 
+  const handlePick = useCallback(
+    (href: string) => {
+      setSearchFocused(false);
+      setMobileSearchOpen(false);
+      setQuery("");
+      router.push(href);
+    },
+    [router]
+  );
+
+  const showSearchResults = searchFocused && debouncedQuery.trim().length > 0;
+
   return (
     <div className="app-shell relative min-h-screen w-full">
       {/* Persistent Light Pearl ambient backdrop */}
@@ -277,7 +406,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
       </div>
 
       {/* Independent Flexbox Shell: Sidebar + Main Content side-by-side */}
-      <div className="relative z-10 flex min-h-screen w-full items-start gap-4 p-3 sm:p-4 lg:gap-5 lg:p-5">
+      <div className="relative z-10 flex min-h-screen w-full items-start gap-3 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pl-[max(0.75rem,env(safe-area-inset-left))] pr-[max(0.75rem,env(safe-area-inset-right))] sm:gap-4 sm:p-4 lg:gap-5 lg:p-5">
         <DesktopSidebar pathname={pathname} collapsed={collapsed} onToggle={toggleSidebar} />
 
         {/* Mobile Drawer */}
@@ -297,7 +426,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 exit={{ x: -268 }}
                 transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
                 onClick={(e) => e.stopPropagation()}
-                className="liquid-glass-drawer m-3 flex w-64 flex-col justify-between rounded-[24px] p-4"
+                className="liquid-glass-drawer m-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col justify-between overflow-y-auto rounded-[24px] p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
               >
                 <div className="space-y-6">
                   <div className="flex items-center justify-between">
@@ -325,21 +454,22 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
         {/* Main Content Column — ALWAYS mounted, ALWAYS occupies remaining width */}
         <div className="flex min-w-0 flex-1 flex-col gap-5">
           {/* Persistent Floating Glass Top Toolbar */}
-          <header className="liquid-glass-chrome sticky top-3 z-50 flex items-center justify-between gap-3 rounded-[18px] px-4 py-2.5 sm:top-4 sm:px-5 lg:top-5">
-            <div className="flex items-center gap-2.5 min-w-0">
+          <header className="liquid-glass-chrome sticky top-2 z-50 rounded-[18px] px-3.5 py-2.5 sm:top-4 sm:px-5 lg:top-5">
+            <div className="flex items-center justify-between gap-2 sm:gap-3">
+            <div className="flex items-center gap-2 min-w-0 sm:gap-2.5">
               <button
                 type="button"
                 onClick={() => setMobileOpen(true)}
                 aria-label="Open menu"
-                className="glass-btn inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/60 bg-white/35 text-[var(--text-primary)] lg:hidden"
+                className="glass-btn inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/60 bg-white/35 text-[var(--text-primary)] lg:hidden"
               >
                 <Menu className="h-4 w-4" />
               </button>
               <span
-                className="h-2.5 w-2.5 shrink-0 rounded-full shadow-sm"
+                className="hidden h-2.5 w-2.5 shrink-0 rounded-full shadow-sm sm:block"
                 style={{ backgroundColor: activeItem.color }}
               />
-              <h1 className="truncate text-base font-semibold tracking-tight text-[var(--text-primary)] sm:text-[17px]">
+              <h1 className="truncate text-[15px] font-semibold tracking-tight text-[var(--text-primary)] sm:text-[17px]">
                 {activeItem.label}
               </h1>
               <Link
@@ -360,83 +490,74 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 prefetch
                 aria-label="Open 3D Showcase"
                 title="Open 3D Showcase"
-                className="glass-btn inline-flex h-8.5 items-center gap-1.5 rounded-xl border border-white/75 bg-white/48 px-2.5 sm:px-3 text-xs font-semibold text-[var(--text-primary)] shadow-[0_2px_10px_rgba(60,72,98,0.06)] transition hover:bg-white/75 hover:-translate-y-[1px] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4F83F1]"
+                className="glass-btn inline-flex h-9 items-center gap-1.5 rounded-xl border border-white/75 bg-white/48 px-2.5 sm:h-8.5 sm:px-3 text-xs font-semibold text-[var(--text-primary)] shadow-[0_2px_10px_rgba(60,72,98,0.06)] transition hover:bg-white/75 hover:-translate-y-[1px] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4F83F1]"
               >
                 <Box className="h-3.5 w-3.5 shrink-0 text-[#4F83F1]" />
                 <span className="hidden sm:inline">3D Showcase</span>
               </Link>
 
-              <div ref={searchWrapRef} className="relative shrink-0">
-              <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
-              <input
-                type="text"
-                value={query}
-                onFocus={() => {
-                  setSearchFocused(true);
-                  ensureSearchIndex();
+              {/* Mobile search toggle */}
+              <button
+                type="button"
+                data-mobile-search-toggle
+                onClick={() => {
+                  setMobileSearchOpen((v) => {
+                    const next = !v;
+                    if (next) {
+                      window.requestAnimationFrame(() => {
+                        mobileSearchInputRef.current?.focus();
+                      });
+                      ensureSearchIndex();
+                    }
+                    return next;
+                  });
                 }}
-                onChange={(e) => {
-                  setQuery(e.target.value);
-                  setSearchFocused(true);
-                  ensureSearchIndex();
-                }}
-                placeholder="Search products, countries..."
-                aria-label="Search across dashboard"
-                className="liquid-glass-subtle w-44 rounded-xl py-1.5 pl-8 pr-7 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none sm:w-64"
-              />
-              {query && (
-                <button
-                  type="button"
-                  onClick={() => setQuery("")}
-                  aria-label="Clear search"
-                  className="absolute right-2 top-1/2 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-                >
-                  <X className="h-3 w-3" />
-                </button>
-              )}
+                aria-label={mobileSearchOpen ? "Close search" : "Open search"}
+                aria-expanded={mobileSearchOpen}
+                className="glass-btn inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/75 bg-white/48 text-[var(--text-primary)] sm:hidden"
+              >
+                <Search className="h-4 w-4" />
+              </button>
 
-              <AnimatePresence>
-                {searchFocused && debouncedQuery.trim().length > 0 && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 5, scale: 0.98 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: 3, scale: 0.98 }}
-                    transition={{ duration: 0.13 }}
-                    className="liquid-glass-modal absolute right-0 top-full z-50 mt-2 w-80 overflow-hidden rounded-2xl p-1.5"
-                  >
-                    {searchResults.length === 0 ? (
-                      <p className="px-3 py-4 text-center text-xs text-[var(--text-secondary)]">
-                        {searchIndex === null
-                          ? "Loading search index..."
-                          : `No matching results for "${debouncedQuery}"`}
-                      </p>
-                    ) : (
-                      searchResults.map((hit, i) => (
-                        <button
-                          key={`${hit.t}-${hit.k}-${i}`}
-                          type="button"
-                          onClick={() => {
-                            setSearchFocused(false);
-                            setQuery("");
-                            router.push(hit.h);
-                          }}
-                          className="flex w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs transition hover:bg-white/60"
-                        >
-                          <div className="min-w-0">
-                            <p className="truncate font-medium text-[#20232B]">{hit.k}</p>
-                            <p className="truncate text-[10.5px] text-[#4B5563]">{hit.s}</p>
-                          </div>
-                          <span className="shrink-0 rounded-md border border-[#20232B]/10 bg-white/70 px-1.5 py-0.5 text-[10px] font-medium text-[#4B5563]">
-                            {hit.t}
-                          </span>
-                        </button>
-                      ))
-                    )}
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <div ref={searchWrapRef} className="relative hidden shrink-0 sm:block">
+                <SearchBox
+                  query={query}
+                  onQueryChange={(v) => {
+                    setQuery(v);
+                    setSearchFocused(true);
+                    ensureSearchIndex();
+                  }}
+                  results={searchResults}
+                  showResults={showSearchResults}
+                  loading={searchIndex === null}
+                  onPick={handlePick}
+                  inputClassName="liquid-glass-subtle w-44 rounded-xl py-1.5 pl-8 pr-7 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none md:w-64"
+                  resultsClassName="right-0 top-full w-80"
+                />
               </div>
             </div>
+            </div>
+
+            {/* Mobile full-width search row */}
+            {mobileSearchOpen && (
+              <div ref={mobileSearchRef} className="relative mt-2.5 sm:hidden">
+                <SearchBox
+                  query={query}
+                  onQueryChange={(v) => {
+                    setQuery(v);
+                    ensureSearchIndex();
+                  }}
+                  results={searchResults}
+                  showResults={debouncedQuery.trim().length > 0}
+                  loading={searchIndex === null}
+                  onPick={handlePick}
+                  inputRef={mobileSearchInputRef}
+                  autoFocus
+                  inputClassName="liquid-glass-subtle w-full rounded-xl py-2.5 pl-9 pr-9 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
+                  resultsClassName="left-0 right-0 top-full w-full"
+                />
+              </div>
+            )}
           </header>
 
           {/* Route Content */}

@@ -209,7 +209,7 @@ export function AiInsightsView() {
               onChange={(v) => { setSourceFilter(v); setPage(1); }}
               options={sourceOptions}
             />
-            <div className="liquid-glass-subtle rounded-xl px-3.5 py-2">
+            <div className="liquid-glass-subtle w-full rounded-xl px-3.5 py-2 sm:w-auto">
               <DualRangeSlider
                 label="Est. 12-mo. spend"
                 min={AI_MIN_EST}
@@ -225,7 +225,6 @@ export function AiInsightsView() {
                 accent="amber"
                 ariaLabelStart="Minimum estimated spending"
                 ariaLabelEnd="Maximum estimated spending"
-                className="min-w-[190px]"
               />
             </div>
             <FilterInfoButton

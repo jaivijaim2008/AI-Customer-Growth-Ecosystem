@@ -144,7 +144,7 @@ export function DualRangeSlider({
   const endPct = ((value[1] - min) / span) * 100;
 
   return (
-    <div className={`min-w-[210px] select-none ${className}`}>
+    <div className={`w-full min-w-0 select-none sm:w-auto sm:min-w-[210px] ${className}`}>
       <div className="mb-1.5 flex items-center justify-between gap-2 text-[11px]">
         <span className="font-medium text-[var(--text-secondary)]">{label}</span>
         <span className="font-mono-tech font-semibold text-[var(--text-primary)] whitespace-nowrap">
@@ -158,7 +158,7 @@ export function DualRangeSlider({
         onPointerMove={onTrackPointerMove}
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
-        className="relative flex h-6 cursor-pointer items-center touch-none"
+        className="relative flex h-9 cursor-pointer items-center touch-none sm:h-6"
       >
         {/* Rail */}
         <div className="h-1.5 w-full rounded-full bg-[#20232B]/12 shadow-[inset_0_1px_2px_rgba(32,35,43,0.12)]" />
@@ -194,7 +194,7 @@ export function DualRangeSlider({
                 : "0 2px 6px rgba(32,35,43,0.2), inset 0 1px 0 rgba(255,255,255,0.95)",
             transition: dragging === 0 ? "transform 90ms ease" : "left 140ms ease, transform 120ms ease",
           }}
-          className="absolute top-1/2 z-10 h-4 w-4 rounded-full border border-white bg-white/95 hover:scale-110 focus-visible:outline-2 focus-visible:outline-[#4F83F1] focus-visible:outline-offset-2"
+          className="absolute top-1/2 z-10 h-5 w-5 rounded-full border border-white bg-white/95 hover:scale-110 focus-visible:outline-2 focus-visible:outline-[#4F83F1] focus-visible:outline-offset-2 sm:h-4 sm:w-4"
         />
 
         {/* End handle */}
@@ -216,7 +216,7 @@ export function DualRangeSlider({
                 : "0 2px 6px rgba(32,35,43,0.2), inset 0 1px 0 rgba(255,255,255,0.95)",
             transition: dragging === 1 ? "transform 90ms ease" : "left 140ms ease, transform 120ms ease",
           }}
-          className="absolute top-1/2 z-20 h-4 w-4 rounded-full border border-white bg-white/95 hover:scale-110 focus-visible:outline-2 focus-visible:outline-[#4F83F1] focus-visible:outline-offset-2"
+          className="absolute top-1/2 z-20 h-5 w-5 rounded-full border border-white bg-white/95 hover:scale-110 focus-visible:outline-2 focus-visible:outline-[#4F83F1] focus-visible:outline-offset-2 sm:h-4 sm:w-4"
         />
       </div>
     </div>

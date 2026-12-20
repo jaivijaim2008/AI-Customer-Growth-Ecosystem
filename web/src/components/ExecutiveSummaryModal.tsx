@@ -69,7 +69,7 @@ export function ExecutiveSummaryModal({
           role="dialog"
           aria-modal="true"
           aria-label="Executive Summary Report"
-          className="modal-scrim fixed inset-0 z-[100] flex items-center justify-center p-4"
+          className="modal-scrim fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-4"
         >
           <motion.div
             onClick={(e) => e.stopPropagation()}
@@ -77,10 +77,10 @@ export function ExecutiveSummaryModal({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.975, y: 6 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="liquid-glass-modal flex max-h-[86vh] w-full max-w-2xl flex-col overflow-hidden rounded-[24px]"
+            className="liquid-glass-modal flex max-h-[86dvh] w-full max-w-2xl flex-col overflow-hidden rounded-[24px]"
           >
-            <div className="flex items-start justify-between gap-3 border-b border-[#20232B]/10 bg-white/55 px-6 py-4">
-              <div>
+            <div className="flex items-start justify-between gap-3 border-b border-[#20232B]/10 bg-white/55 px-4 py-4 sm:px-6">
+              <div className="min-w-0">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#4F83F1]">
                   <FileText className="h-3.5 w-3.5" />
                   Management Report
@@ -100,7 +100,7 @@ export function ExecutiveSummaryModal({
               </button>
             </div>
 
-            <div className="flex-1 space-y-3.5 overflow-y-auto px-6 py-5">
+            <div className="flex-1 space-y-3.5 overflow-y-auto overscroll-contain px-4 py-5 sm:px-6">
               <div className="rounded-xl border border-[#E6B34D]/45 bg-[#FEF6E2]/90 px-4 py-2.5 text-xs text-[#6E4D0E]">
                 {report.datasetNotice}
               </div>
@@ -128,7 +128,7 @@ export function ExecutiveSummaryModal({
               ))}
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#20232B]/10 bg-white/60 px-6 py-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#20232B]/10 bg-white/60 px-4 py-3.5 pb-[max(0.875rem,env(safe-area-inset-bottom))] sm:px-6">
               <button
                 type="button"
                 onClick={handleCopy}

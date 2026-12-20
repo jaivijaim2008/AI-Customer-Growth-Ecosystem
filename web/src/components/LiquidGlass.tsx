@@ -145,7 +145,7 @@ export const GlassKpiCard = React.memo(function GlassKpiCard({
       onClick={onExplain}
       whileHover={{ y: -1.5, transition: { duration: 0.14, ease: EASE_FAST } }}
       whileTap={{ scale: 0.99, transition: { duration: 0.1 } }}
-      className="pearl-surface pearl-surface-interactive group relative flex h-full w-full flex-col justify-between rounded-[20px] p-5 text-left cursor-pointer"
+      className="pearl-surface pearl-surface-interactive group relative flex h-full w-full flex-col justify-between rounded-[20px] p-4 text-left cursor-pointer sm:p-5"
     >
       <div className="flex w-full items-start justify-between gap-2.5">
         <span className="truncate text-[12.5px] font-medium text-[var(--text-secondary)]">
@@ -222,7 +222,7 @@ export function GlassChartCard({
   children: React.ReactNode;
 }) {
   return (
-    <section className={`pearl-surface flex flex-col rounded-[20px] p-5 sm:p-6 ${className}`}>
+    <section className={`pearl-surface flex flex-col rounded-[20px] p-4 sm:p-6 ${className}`}>
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
@@ -421,7 +421,7 @@ export function GlassTable({
   className?: string;
 }) {
   return (
-    <div className={`overflow-x-auto rounded-2xl border border-[#20232B]/[0.07] bg-white/55 ${className}`}>
+    <div className={`overflow-x-auto overscroll-x-contain rounded-2xl border border-[#20232B]/[0.07] bg-white/55 [-webkit-overflow-scrolling:touch] ${className}`}>
       <table className="w-full text-left text-xs">{children}</table>
     </div>
   );

@@ -70,7 +70,7 @@ export function MethodologyModal({ open, onClose }: { open: boolean; onClose: ()
           role="dialog"
           aria-modal="true"
           aria-label="Data and Methodology"
-          className="modal-scrim fixed inset-0 z-[100] flex items-center justify-center p-4"
+          className="modal-scrim fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-4"
         >
           <motion.div
             onClick={(e) => e.stopPropagation()}
@@ -78,9 +78,9 @@ export function MethodologyModal({ open, onClose }: { open: boolean; onClose: ()
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.975, y: 6 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="liquid-glass-modal flex max-h-[85vh] w-full max-w-2xl flex-col overflow-hidden rounded-[24px]"
+            className="liquid-glass-modal flex max-h-[85dvh] w-full max-w-2xl flex-col overflow-hidden rounded-[24px]"
           >
-            <div className="flex items-center justify-between border-b border-[#20232B]/10 bg-white/55 px-6 py-4">
+            <div className="flex items-center justify-between border-b border-[#20232B]/10 bg-white/55 px-4 py-4 sm:px-6">
               <div className="flex items-center gap-2.5">
                 <BookOpen className="h-4 w-4 text-[#4F83F1]" />
                 <h2 className="text-[17px] font-semibold text-[#20232B]">
@@ -97,7 +97,7 @@ export function MethodologyModal({ open, onClose }: { open: boolean; onClose: ()
               </button>
             </div>
 
-            <div className="flex-1 space-y-3 overflow-y-auto px-6 py-5">
+            <div className="flex-1 space-y-3 overflow-y-auto overscroll-contain px-4 py-5 sm:px-6">
               {METHODOLOGY_ITEMS.map((item) => (
                 <div
                   key={item.title}
@@ -109,14 +109,14 @@ export function MethodologyModal({ open, onClose }: { open: boolean; onClose: ()
               ))}
             </div>
 
-            <div className="flex items-center justify-between border-t border-[#20232B]/10 bg-white/60 px-6 py-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#20232B]/10 bg-white/60 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6">
               <span className="text-[11px] text-[#64748B]">
                 Actuals, estimates, forecasts, and experimental outputs are always distinguished.
               </span>
               <button
                 type="button"
                 onClick={onClose}
-                className="glass-btn rounded-xl border border-[#20232B]/12 bg-white px-4 py-1.5 text-xs font-semibold text-[#20232B]"
+                className="glass-btn rounded-xl border border-[#20232B]/12 bg-white px-4 py-2 text-xs font-semibold text-[#20232B]"
               >
                 Done
               </button>

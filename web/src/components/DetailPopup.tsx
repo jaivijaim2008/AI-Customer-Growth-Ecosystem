@@ -177,11 +177,11 @@ export function DetailProvider({ children }: { children: React.ReactNode }) {
               className={`flex flex-col overflow-hidden rounded-[24px] ${
                 isDrawer
                   ? "liquid-glass-drawer h-full w-full max-w-lg"
-                  : "liquid-glass-modal max-h-[86vh] w-full max-w-xl"
+                  : "liquid-glass-modal max-h-[86dvh] w-full max-w-xl"
               }`}
             >
               {/* Fixed Header */}
-              <div className="shrink-0 flex items-start justify-between gap-3 border-b border-[#20232B]/10 bg-white/50 px-6 py-4">
+              <div className="shrink-0 flex items-start justify-between gap-3 border-b border-[#20232B]/10 bg-white/50 px-4 py-4 sm:px-6">
                 <div className="min-w-0 space-y-1">
                   {detail.category && (
                     <span
@@ -199,7 +199,7 @@ export function DetailProvider({ children }: { children: React.ReactNode }) {
                       {detail.category}
                     </span>
                   )}
-                  <h3 className="text-[18px] font-semibold leading-snug text-[#20232B]">
+                  <h3 className="text-[17px] font-semibold leading-snug text-[#20232B] sm:text-[18px]">
                     {detail.title}
                   </h3>
                 </div>
@@ -215,7 +215,7 @@ export function DetailProvider({ children }: { children: React.ReactNode }) {
               </div>
 
               {/* Scrollable body — high-contrast 15px readable text */}
-              <div className="flex-1 space-y-4 overflow-y-auto px-6 py-5 text-[15px] leading-[1.6] text-[#303744]">
+              <div className="flex-1 space-y-4 overflow-y-auto overscroll-contain px-4 py-5 text-[15px] leading-[1.6] text-[#303744] sm:px-6">
                 {/* 3. Current result */}
                 {detail.value && (
                   <div className="rounded-2xl border border-white/90 bg-white/76 px-4.5 py-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.95),0_4px_14px_rgba(55,68,90,0.06)]">
@@ -259,7 +259,7 @@ export function DetailProvider({ children }: { children: React.ReactNode }) {
 
                 {/* 7. Breakdown stats grid */}
                 {detail.stats && detail.stats.length > 0 && (
-                  <div className="grid grid-cols-2 gap-2.5">
+                  <div className="grid grid-cols-1 gap-2.5 min-[420px]:grid-cols-2">
                     {detail.stats.map((st) => (
                       <div
                         key={st.label}
@@ -414,8 +414,8 @@ export function DetailProvider({ children }: { children: React.ReactNode }) {
               </div>
 
               {/* Fixed Footer */}
-              <div className="shrink-0 flex items-center justify-between gap-3 border-t border-[#20232B]/10 bg-white/58 px-6 py-3.5">
-                <span className="text-[12px] text-[#64748B]">
+              <div className="shrink-0 flex flex-wrap items-center justify-between gap-3 border-t border-[#20232B]/10 bg-white/58 px-4 py-3.5 pb-[max(0.875rem,env(safe-area-inset-bottom))] sm:px-6">
+                <span className="hidden text-[12px] text-[#64748B] sm:inline">
                   Press Esc or click outside to close
                 </span>
                 {detail.action ? (

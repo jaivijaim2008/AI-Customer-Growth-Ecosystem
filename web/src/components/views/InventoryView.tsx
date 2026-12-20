@@ -882,7 +882,7 @@ export function InventoryView() {
         title="Product inventory detail"
         subtitle={`Top 151 notable products (highest cost, volume, aging & demand) · click any row for full warehouse & aging breakdown`}
         controls={
-          <label className="relative">
+          <label className="relative w-full sm:w-auto">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
             <input
               type="text"
@@ -890,7 +890,7 @@ export function InventoryView() {
               onChange={(e) => { setSearch(e.target.value); setPage(1); }}
               placeholder="Search product, brand, center..."
               aria-label="Search inventory products"
-              className="liquid-glass-subtle w-56 rounded-xl py-1.5 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
+              className="liquid-glass-subtle w-full rounded-xl py-2 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none sm:w-56 sm:py-1.5"
             />
           </label>
         }

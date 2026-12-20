@@ -772,8 +772,8 @@ export function CustomersView() {
         title="Highest-spending customers (past purchases)"
         subtitle="Click any row for a full explanation of that buyer"
         controls={
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="liquid-glass-subtle rounded-xl px-3 py-1.5">
+          <div className="flex w-full flex-wrap items-center gap-3 sm:w-auto">
+            <div className="liquid-glass-subtle w-full rounded-xl px-3 py-1.5 sm:w-auto">
               <DualRangeSlider
                 label="Past spend"
                 min={CUST_MIN_SPEND}
@@ -789,10 +789,9 @@ export function CustomersView() {
                 accent="violet"
                 ariaLabelStart="Minimum past spend"
                 ariaLabelEnd="Maximum past spend"
-                className="min-w-[185px]"
               />
             </div>
-            <label className="relative">
+            <label className="relative w-full sm:w-auto">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
               <input
                 type="text"
@@ -803,13 +802,13 @@ export function CustomersView() {
                 }}
                 placeholder="Search country or account..."
                 aria-label="Search customers by country or account ID"
-                className="liquid-glass-subtle w-52 rounded-xl py-1.5 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
+                className="liquid-glass-subtle w-full rounded-xl py-2 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none sm:w-52 sm:py-1.5"
               />
             </label>
           </div>
         }
         footer={
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span>
               {filteredTop.length === 0
                 ? "0 matching buyers"

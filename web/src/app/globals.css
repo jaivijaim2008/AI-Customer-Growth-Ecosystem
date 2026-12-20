@@ -82,6 +82,13 @@
     scroll-behavior: smooth;
     background-color: var(--bg-main);
     color: var(--text-primary);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  button, a, select, summary, [role="button"], [role="tab"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
@@ -472,6 +479,40 @@
 :focus-visible {
   outline: 2px solid var(--c-blue);
   outline-offset: 2px;
+}
+
+/* =====================================================================
+   MOBILE OPTIMIZATION (<= 640px)
+   - Safe-area padding for notched phones
+   - Lighter blur for smooth scrolling on phones
+   - 16px form fields so iOS does not zoom on focus
+   ===================================================================== */
+@media (max-width: 640px) {
+  .liquid-glass-chrome {
+    backdrop-filter: blur(16px) saturate(145%);
+    -webkit-backdrop-filter: blur(16px) saturate(145%);
+  }
+  .pearl-surface {
+    backdrop-filter: blur(10px) saturate(125%);
+    -webkit-backdrop-filter: blur(10px) saturate(125%);
+  }
+  .liquid-glass,
+  .liquid-glass-modal,
+  .liquid-glass-drawer {
+    backdrop-filter: blur(14px) saturate(130%);
+    -webkit-backdrop-filter: blur(14px) saturate(130%);
+  }
+  .liquid-glass::after,
+  .liquid-glass-chrome::after,
+  .pearl-surface::after,
+  .glass-btn::after {
+    display: none;
+  }
+  .app-shell input,
+  .app-shell select,
+  .app-shell textarea {
+    font-size: 16px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -13,12 +13,12 @@ export function ShowcaseNavigation({
   onSelectChapter: (idx: number) => void;
 }) {
   return (
-    <header className="fixed left-0 right-0 top-0 z-40 flex items-center justify-between px-5 py-4 sm:px-8 sm:py-5 pointer-events-none">
+    <header className="fixed left-0 right-0 top-0 z-40 flex items-center justify-between gap-2 px-3.5 py-3 sm:px-8 sm:py-5 pointer-events-none">
       {/* Left Brand Mark */}
       <button
         type="button"
         onClick={() => onSelectChapter(0)}
-        className="pointer-events-auto inline-flex items-center gap-2.5 rounded-full border border-white/75 bg-white/50 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#1F232C] shadow-[0_8px_24px_rgba(40,50,70,0.06)] backdrop-blur-xl transition hover:bg-white/75"
+        className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/75 bg-white/50 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1F232C] shadow-[0_8px_24px_rgba(40,50,70,0.06)] backdrop-blur-xl transition hover:bg-white/75 sm:gap-2.5 sm:px-4 sm:text-[11px] sm:tracking-[0.2em]"
       >
         <span className="h-1.5 w-1.5 rounded-full bg-[#1F232C]" />
         THE COLLECTION
@@ -60,7 +60,7 @@ export function ShowcaseNavigation({
       <Link
         href="/"
         prefetch
-        className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full border border-white/75 bg-white/55 px-4 py-2 text-xs font-semibold text-[#1F232C] shadow-[0_8px_24px_rgba(40,50,70,0.06)] backdrop-blur-xl transition hover:bg-white/85"
+        className="pointer-events-auto inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/75 bg-white/55 px-3.5 py-2 text-xs font-semibold text-[#1F232C] shadow-[0_8px_24px_rgba(40,50,70,0.06)] backdrop-blur-xl transition hover:bg-white/85 sm:px-4"
       >
         Dashboard
         <ArrowUpRight className="h-3.5 w-3.5 text-[#5C6472]" />
