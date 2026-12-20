@@ -1,0 +1,590 @@
+{
+ "generatedAt": "2026-12-19T19:15:36.837067+00:00",
+ "dataStart": "2019-01-06",
+ "dataEnd": "2026-12-18",
+ "snapshotDate": "2026-12-20",
+ "kpis": {
+  "grossCompletedRevenue": 2677985.75,
+  "returnedRevenue": 1101511.52,
+  "netRevenue": 1576474.23,
+  "completedItems": 45118,
+  "returnedItems": 18454,
+  "estimatedGrossProfit": 1388741.92,
+  "totalCustomers": 100000,
+  "qualifyingBuyers": 66088,
+  "qualifyingOrders": 88148,
+  "repeatCustomers": 18904,
+  "repeatRate": 30.24,
+  "avgOrdersPerCustomer": 1.41,
+  "totalHistoricalValue": 8137573.65,
+  "last12Gross": 953212.46,
+  "partialMonth": {
+   "month": "2026-12",
+   "recordedDays": 18,
+   "gross": 165695.81,
+   "net": 102452.31
+  },
+  "returnShareOfGross": 41.13
+ },
+ "monthly": [
+  {
+   "month": "2023-12",
+   "label": "Dec 2023",
+   "gross": 27333.66,
+   "returned": 13620.91,
+   "net": 13712.75,
+   "orders": 1310,
+   "completedOrders": 443
+  },
+  {
+   "month": "2024-01",
+   "label": "Jan 2024",
+   "gross": 32731.92,
+   "returned": 13552.28,
+   "net": 19179.64,
+   "orders": 1326,
+   "completedOrders": 511
+  },
+  {
+   "month": "2024-02",
+   "label": "Feb 2024",
+   "gross": 29259.71,
+   "returned": 11904.21,
+   "net": 17355.5,
+   "orders": 1244,
+   "completedOrders": 464
+  },
+  {
+   "month": "2024-03",
+   "label": "Mar 2024",
+   "gross": 29651.36,
+   "returned": 12560.41,
+   "net": 17090.95,
+   "orders": 1425,
+   "completedOrders": 488
+  },
+  {
+   "month": "2024-04",
+   "label": "Apr 2024",
+   "gross": 28710.23,
+   "returned": 14033.18,
+   "net": 14677.05,
+   "orders": 1330,
+   "completedOrders": 476
+  },
+  {
+   "month": "2024-05",
+   "label": "May 2024",
+   "gross": 28406.0,
+   "returned": 10583.42,
+   "net": 17822.58,
+   "orders": 1444,
+   "completedOrders": 494
+  },
+  {
+   "month": "2024-06",
+   "label": "Jun 2024",
+   "gross": 30317.57,
+   "returned": 12346.23,
+   "net": 17971.34,
+   "orders": 1494,
+   "completedOrders": 531
+  },
+  {
+   "month": "2024-07",
+   "label": "Jul 2024",
+   "gross": 34772.87,
+   "returned": 14596.11,
+   "net": 20176.76,
+   "orders": 1572,
+   "completedOrders": 569
+  },
+  {
+   "month": "2024-08",
+   "label": "Aug 2024",
+   "gross": 32689.84,
+   "returned": 13805.4,
+   "net": 18884.44,
+   "orders": 1606,
+   "completedOrders": 557
+  },
+  {
+   "month": "2024-09",
+   "label": "Sep 2024",
+   "gross": 36827.87,
+   "returned": 14451.72,
+   "net": 22376.15,
+   "orders": 1639,
+   "completedOrders": 608
+  },
+  {
+   "month": "2024-10",
+   "label": "Oct 2024",
+   "gross": 34338.36,
+   "returned": 17294.35,
+   "net": 17044.01,
+   "orders": 1698,
+   "completedOrders": 589
+  },
+  {
+   "month": "2024-11",
+   "label": "Nov 2024",
+   "gross": 35281.69,
+   "returned": 16396.47,
+   "net": 18885.22,
+   "orders": 1714,
+   "completedOrders": 598
+  },
+  {
+   "month": "2024-12",
+   "label": "Dec 2024",
+   "gross": 41021.12,
+   "returned": 17026.02,
+   "net": 23995.1,
+   "orders": 1884,
+   "completedOrders": 683
+  },
+  {
+   "month": "2025-01",
+   "label": "Jan 2025",
+   "gross": 38677.35,
+   "returned": 15581.5,
+   "net": 23095.85,
+   "orders": 1845,
+   "completedOrders": 679
+  },
+  {
+   "month": "2025-02",
+   "label": "Feb 2025",
+   "gross": 38764.66,
+   "returned": 14143.6,
+   "net": 24621.06,
+   "orders": 1640,
+   "completedOrders": 570
+  },
+  {
+   "month": "2025-03",
+   "label": "Mar 2025",
+   "gross": 43564.19,
+   "returned": 18089.85,
+   "net": 25474.34,
+   "orders": 1919,
+   "completedOrders": 665
+  },
+  {
+   "month": "2025-04",
+   "label": "Apr 2025",
+   "gross": 35017.15,
+   "returned": 18200.27,
+   "net": 16816.88,
+   "orders": 1885,
+   "completedOrders": 641
+  },
+  {
+   "month": "2025-05",
+   "label": "May 2025",
+   "gross": 41429.21,
+   "returned": 18790.89,
+   "net": 22638.32,
+   "orders": 2033,
+   "completedOrders": 732
+  },
+  {
+   "month": "2025-06",
+   "label": "Jun 2025",
+   "gross": 45745.48,
+   "returned": 16006.72,
+   "net": 29738.76,
+   "orders": 2097,
+   "completedOrders": 723
+  },
+  {
+   "month": "2025-07",
+   "label": "Jul 2025",
+   "gross": 47663.86,
+   "returned": 20069.2,
+   "net": 27594.66,
+   "orders": 2232,
+   "completedOrders": 788
+  },
+  {
+   "month": "2025-08",
+   "label": "Aug 2025",
+   "gross": 43083.01,
+   "returned": 21264.29,
+   "net": 21818.72,
+   "orders": 2250,
+   "completedOrders": 765
+  },
+  {
+   "month": "2025-09",
+   "label": "Sep 2025",
+   "gross": 49028.83,
+   "returned": 19347.22,
+   "net": 29681.61,
+   "orders": 2305,
+   "completedOrders": 795
+  },
+  {
+   "month": "2025-10",
+   "label": "Oct 2025",
+   "gross": 59974.93,
+   "returned": 19725.63,
+   "net": 40249.3,
+   "orders": 2554,
+   "completedOrders": 897
+  },
+  {
+   "month": "2025-11",
+   "label": "Nov 2025",
+   "gross": 56655.75,
+   "returned": 21897.28,
+   "net": 34758.47,
+   "orders": 2493,
+   "completedOrders": 882
+  },
+  {
+   "month": "2025-12",
+   "label": "Dec 2025",
+   "gross": 61447.86,
+   "returned": 24533.47,
+   "net": 36914.39,
+   "orders": 2746,
+   "completedOrders": 964
+  },
+  {
+   "month": "2026-01",
+   "label": "Jan 2026",
+   "gross": 67582.19,
+   "returned": 23042.64,
+   "net": 44539.55,
+   "orders": 2848,
+   "completedOrders": 1039
+  },
+  {
+   "month": "2026-02",
+   "label": "Feb 2026",
+   "gross": 58299.48,
+   "returned": 26253.75,
+   "net": 32045.73,
+   "orders": 2681,
+   "completedOrders": 957
+  },
+  {
+   "month": "2026-03",
+   "label": "Mar 2026",
+   "gross": 65551.43,
+   "returned": 22631.94,
+   "net": 42919.49,
+   "orders": 3008,
+   "completedOrders": 1066
+  },
+  {
+   "month": "2026-04",
+   "label": "Apr 2026",
+   "gross": 73568.98,
+   "returned": 27222.09,
+   "net": 46346.89,
+   "orders": 3123,
+   "completedOrders": 1131
+  },
+  {
+   "month": "2026-05",
+   "label": "May 2026",
+   "gross": 66548.34,
+   "returned": 31350.03,
+   "net": 35198.31,
+   "orders": 3342,
+   "completedOrders": 1170
+  },
+  {
+   "month": "2026-06",
+   "label": "Jun 2026",
+   "gross": 66020.34,
+   "returned": 29818.53,
+   "net": 36201.81,
+   "orders": 3493,
+   "completedOrders": 1183
+  },
+  {
+   "month": "2026-07",
+   "label": "Jul 2026",
+   "gross": 86159.92,
+   "returned": 35599.46,
+   "net": 50560.46,
+   "orders": 3781,
+   "completedOrders": 1318
+  },
+  {
+   "month": "2026-08",
+   "label": "Aug 2026",
+   "gross": 93123.21,
+   "returned": 35616.74,
+   "net": 57506.47,
+   "orders": 4113,
+   "completedOrders": 1412
+  },
+  {
+   "month": "2026-09",
+   "label": "Sep 2026",
+   "gross": 87007.37,
+   "returned": 38737.79,
+   "net": 48269.58,
+   "orders": 4198,
+   "completedOrders": 1445
+  },
+  {
+   "month": "2026-10",
+   "label": "Oct 2026",
+   "gross": 104292.53,
+   "returned": 42600.57,
+   "net": 61691.96,
+   "orders": 5121,
+   "completedOrders": 1731
+  },
+  {
+   "month": "2026-11",
+   "label": "Nov 2026",
+   "gross": 123610.81,
+   "returned": 52938.23,
+   "net": 70672.58,
+   "orders": 5842,
+   "completedOrders": 2037
+  }
+ ],
+ "forecast": [
+  {
+   "month": "2027-01",
+   "label": "January 2027",
+   "forecast": 135589.98,
+   "model": "Exponential Smoothing"
+  },
+  {
+   "month": "2027-02",
+   "label": "February 2027",
+   "forecast": 142343.06,
+   "model": "Exponential Smoothing"
+  },
+  {
+   "month": "2027-03",
+   "label": "March 2027",
+   "forecast": 154134.39,
+   "model": "Exponential Smoothing"
+  },
+  {
+   "month": "2027-04",
+   "label": "April 2027",
+   "forecast": 163140.57,
+   "model": "Exponential Smoothing"
+  },
+  {
+   "month": "2027-05",
+   "label": "May 2027",
+   "forecast": 171926.71,
+   "model": "Exponential Smoothing"
+  },
+  {
+   "month": "2027-06",
+   "label": "June 2027",
+   "forecast": 181479.7,
+   "model": "Exponential Smoothing"
+  }
+ ],
+ "segments": [
+  {
+   "cluster": 0,
+   "label": "Occasional buyers",
+   "customers": 45668,
+   "share": 69.1,
+   "avgRecency": 717.9,
+   "medianRecency": 532.0,
+   "avgFrequency": 1.01,
+   "medianFrequency": 1.0,
+   "avgMonetary": 81.53,
+   "medianMonetary": 54.5,
+   "totalValue": 3723394.63,
+   "avgValue": 81.53,
+   "medianValue": 54.5,
+   "valueShare": 45.76,
+   "repeatCustomers": 533,
+   "repeatShare": 1.17
+  },
+  {
+   "cluster": 1,
+   "label": "Loyal repeat buyers",
+   "customers": 20420,
+   "share": 30.9,
+   "avgRecency": 413.8,
+   "medianRecency": 252.0,
+   "avgFrequency": 2.34,
+   "medianFrequency": 2.0,
+   "avgMonetary": 216.17,
+   "medianMonetary": 173.0,
+   "totalValue": 4414179.01,
+   "avgValue": 216.17,
+   "medianValue": 173.0,
+   "valueShare": 54.24,
+   "repeatCustomers": 19892,
+   "repeatShare": 97.41
+  }
+ ],
+ "deciles": [
+  {
+   "decile": 1,
+   "customers": 6608,
+   "totalValue": 91991.1,
+   "avgValue": 13.92,
+   "medianValue": 14.0,
+   "avgFrequency": 1.01,
+   "avgOrderValue": 13.86,
+   "repeatCustomers": 48,
+   "valueShare": 1.13,
+   "repeatShare": 0.73
+  },
+  {
+   "decile": 2,
+   "customers": 6609,
+   "totalValue": 174401.92,
+   "avgValue": 26.39,
+   "medianValue": 25.0,
+   "avgFrequency": 1.04,
+   "avgOrderValue": 25.83,
+   "repeatCustomers": 270,
+   "valueShare": 2.14,
+   "repeatShare": 4.09
+  },
+  {
+   "decile": 3,
+   "customers": 6609,
+   "totalValue": 255898.3,
+   "avgValue": 38.72,
+   "medianValue": 39.0,
+   "avgFrequency": 1.09,
+   "avgOrderValue": 36.9,
+   "repeatCustomers": 605,
+   "valueShare": 3.14,
+   "repeatShare": 9.15
+  },
+  {
+   "decile": 4,
+   "customers": 6609,
+   "totalValue": 349230.47,
+   "avgValue": 52.84,
+   "medianValue": 52.54,
+   "avgFrequency": 1.17,
+   "avgOrderValue": 48.53,
+   "repeatCustomers": 1052,
+   "valueShare": 4.29,
+   "repeatShare": 15.92
+  },
+  {
+   "decile": 5,
+   "customers": 6609,
+   "totalValue": 462912.53,
+   "avgValue": 70.04,
+   "medianValue": 69.5,
+   "avgFrequency": 1.28,
+   "avgOrderValue": 60.82,
+   "repeatCustomers": 1687,
+   "valueShare": 5.69,
+   "repeatShare": 25.53
+  },
+  {
+   "decile": 6,
+   "customers": 6608,
+   "totalValue": 611570.53,
+   "avgValue": 92.55,
+   "medianValue": 92.0,
+   "avgFrequency": 1.39,
+   "avgOrderValue": 76.12,
+   "repeatCustomers": 2239,
+   "valueShare": 7.52,
+   "repeatShare": 33.88
+  },
+  {
+   "decile": 7,
+   "customers": 6609,
+   "totalValue": 812899.37,
+   "avgValue": 123.0,
+   "medianValue": 122.75,
+   "avgFrequency": 1.52,
+   "avgOrderValue": 95.26,
+   "repeatCustomers": 2763,
+   "valueShare": 9.99,
+   "repeatShare": 41.81
+  },
+  {
+   "decile": 8,
+   "customers": 6609,
+   "totalValue": 1093755.0,
+   "avgValue": 165.49,
+   "medianValue": 164.99,
+   "avgFrequency": 1.66,
+   "avgOrderValue": 120.6,
+   "repeatCustomers": 3220,
+   "valueShare": 13.44,
+   "repeatShare": 48.72
+  },
+  {
+   "decile": 9,
+   "customers": 6609,
+   "totalValue": 1513462.72,
+   "avgValue": 229.0,
+   "medianValue": 226.85,
+   "avgFrequency": 1.85,
+   "avgOrderValue": 152.55,
+   "repeatCustomers": 3845,
+   "valueShare": 18.6,
+   "repeatShare": 58.18
+  },
+  {
+   "decile": 10,
+   "customers": 6609,
+   "totalValue": 2771451.7,
+   "avgValue": 419.35,
+   "medianValue": 363.99,
+   "avgFrequency": 2.22,
+   "avgOrderValue": 236.17,
+   "repeatCustomers": 4696,
+   "valueShare": 34.06,
+   "repeatShare": 71.05
+  }
+ ],
+ "insights": [
+  {
+   "id": "concentration",
+   "title": "Revenue is concentrated in a small buyer group",
+   "body": "The top 10% of buyers by historical value (6,609 customers) hold 34.1% of total historical customer value.",
+   "source": "Rule-based",
+   "tone": "neutral"
+  },
+  {
+   "id": "repeat",
+   "title": "Repeat buyers drive most retention value",
+   "body": "18,904 of 66,088 buyers are repeat customers (30.2%). The loyal cluster holds 97.4% of repeat-customer records.",
+   "source": "Rule-based",
+   "tone": "positive"
+  },
+  {
+   "id": "forecast",
+   "title": "Forecast growth continues but with wide error",
+   "body": "The Exponential Smoothing model projects $948,614 in completed revenue over the next six months. Backtest WAPE is 29.4%, so treat each month as a range, not a promise.",
+   "source": "Model output",
+   "tone": "warning"
+  },
+  {
+   "id": "clv",
+   "title": "Predictive CLV is directional only",
+   "body": "On 2025 test customers the expected-sales model explains little variance (R\u00b2 0.029, WAPE 131.9%). Use rankings for prioritisation, not for booked revenue.",
+   "source": "Model output",
+   "tone": "warning"
+  },
+  {
+   "id": "returns",
+   "title": "Returns materially reduce net revenue",
+   "body": "Returned revenue is $1,101,512, or 41.1% of gross completed revenue.",
+   "source": "Rule-based",
+   "tone": "negative"
+  }
+ ]
+}

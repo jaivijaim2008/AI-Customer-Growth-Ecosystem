@@ -1,0 +1,15 @@
+metric,value
+total_customers,100000.0
+qualifying_buyers,66088.0
+customers_without_qualifying_purchases,33912.0
+buyer_penetration_pct,66.09
+total_historical_customer_value,8137573.65
+average_historical_value_per_buyer,123.13
+median_historical_value_per_buyer,79.99
+repeat_buyers,20425.0
+repeat_buyer_share_pct,30.91
+average_observed_order_frequency,1.42
+average_order_value,86.67
+average_return_rate,0.04
+top_10_pct_customer_value_share,34.06
+top_20_pct_customer_value_share,52.66

@@ -1,0 +1,12 @@
+session_origin,sequence_type,event_path,sequence_count,average_events
+anonymous,cancelled_browsing,product -> cart -> cancel,125488,3.0
+anonymous,viewed_product,product,125290,1.0
+anonymous,abandoned_cart,department -> product -> cart,124984,3.0
+anonymous,viewed_department,department -> product,124238,2.0
+identified,single_item_sequence,home -> department -> product -> cart -> purchase,87724,5.0
+identified,multi_item_sequence,department -> product -> cart -> department -> product -> cart -> purchase,49484,7.0
+identified,multi_item_sequence,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,25104,13.0
+identified,multi_item_sequence,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,18548,10.0
+identified,other_sequence,department -> product -> cart -> department -> product -> cart,714,6.0
+identified,other_sequence,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart,396,12.0
+identified,other_sequence,department -> product -> cart -> department -> product -> cart -> department -> product -> cart,325,9.0

@@ -1,0 +1,7 @@
+date,forecasted_gross_completed_revenue,model,forecast_month
+2027-01-01,135589.98,Exponential Smoothing,January 2027
+2027-02-01,142343.06,Exponential Smoothing,February 2027
+2027-03-01,154134.39,Exponential Smoothing,March 2027
+2027-04-01,163140.57,Exponential Smoothing,April 2027
+2027-05-01,171926.71,Exponential Smoothing,May 2027
+2027-06-01,181479.7,Exponential Smoothing,June 2027

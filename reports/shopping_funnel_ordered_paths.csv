@@ -1,0 +1,13 @@
+journey,stage_number,stage,sessions_reached_in_order,previous_ordered_stage_sessions,conversion_from_previous_pct,conversion_from_entry_stage_pct
+full_site_journey,1,home,87724,682295,12.86,100.0
+full_site_journey,2,department,87234,87724,99.44,99.44
+full_site_journey,3,product,86721,87234,99.41,98.86
+full_site_journey,4,cart,86239,86721,99.44,98.31
+full_site_journey,5,purchase,85750,86239,99.43,97.75
+department_entry_journey,1,department,431517,682295,63.24,100.0
+department_entry_journey,2,product,422666,431517,97.95,97.95
+department_entry_journey,3,cart,298064,422666,70.52,69.07
+department_entry_journey,4,purchase,179307,298064,60.16,41.55
+commerce_journey,1,product,682295,682295,100.0,100.0
+commerce_journey,2,cart,423958,682295,62.14,62.14
+commerce_journey,3,purchase,179821,423958,42.41,26.36

@@ -1,0 +1,290 @@
+support,itemset_length,categories,support_count
+0.0006414985405908202,3,Men - Jeans | Men - Pants | Men - Underwear,20
+0.005741411938287841,2,Women - Dresses | Women - Intimates,179
+0.005484812522051513,2,Women - Intimates | Women - Maternity,171
+0.005035763543637938,2,Women - Intimates | Women - Jeans,157
+0.004843313981460692,2,Men - Pants | Men - Underwear,151
+0.00477916412740161,2,Men - Jeans | Men - Pants,149
+0.00477916412740161,2,Women - Intimates | Women - Swim,149
+0.004747089200372069,2,Women - Fashion Hoodies & Sweatshirts | Women - Intimates,148
+0.004650864419283446,2,Men - Jeans | Men - Underwear,145
+0.004394265003047118,2,Men - Jeans | Men - Sweaters,137
+0.004362190076017577,2,Men - Tops & Tees | Men - Underwear,136
+0.004233890367899413,2,Women - Intimates | Women - Socks & Hosiery,132
+0.004201815440869872,2,Women - Intimates | Women - Shorts,131
+0.004169740513840331,2,Men - Jeans | Men - Tops & Tees,130
+0.00413766558681079,2,Women - Intimates | Women - Tops & Tees,129
+0.004041440805722167,2,Men - Sleep & Lounge | Men - Underwear,126
+0.004009365878692626,2,Women - Intimates | Women - Sweaters,125
+0.003913141097604003,2,Men - Jeans | Men - Socks,122
+0.003913141097604003,2,Women - Intimates | Women - Sleep & Lounge,122
+0.00381691631651538,2,Men - Jeans | Men - Sleep & Lounge,119
+0.00381691631651538,2,Men - Pants | Men - Tops & Tees,119
+0.0037848413894858387,2,Men - Pants | Men - Sweaters,118
+0.0037848413894858387,2,Women - Intimates | Women - Plus,118
+0.003720691535426757,2,Women - Active | Women - Intimates,116
+0.003624466754338134,2,Men - Shorts | Men - Underwear,113
+0.003624466754338134,2,Women - Accessories | Women - Intimates,113
+0.003592391827308593,2,Men - Sleep & Lounge | Men - Tops & Tees,112
+0.003592391827308593,2,Men - Sweaters | Men - Tops & Tees,112
+0.003528241973249511,2,Men - Fashion Hoodies & Sweatshirts | Men - Pants,110
+0.003528241973249511,2,Men - Pants | Men - Sleep & Lounge,110
+0.00349616704621997,2,Men - Fashion Hoodies & Sweatshirts | Men - Underwear,109
+0.003399942265131347,2,Men - Fashion Hoodies & Sweatshirts | Men - Jeans,106
+0.003399942265131347,2,Women - Intimates | Women - Pants & Capris,106
+0.0033678673381018057,2,Men - Socks | Men - Underwear,105
+0.003335792411072265,2,Men - Outerwear & Coats | Men - Underwear,104
+0.0033037174840427237,2,Men - Pants | Men - Swim,103
+0.0033037174840427237,2,Men - Shorts | Men - Sweaters,103
+0.0033037174840427237,2,Men - Sleep & Lounge | Men - Sweaters,103
+0.0033037174840427237,2,Men - Socks | Men - Tops & Tees,103
+0.0033037174840427237,2,Women - Blazers & Jackets | Women - Intimates,103
+0.0033037174840427237,2,Women - Intimates | Women - Outerwear & Coats,103
+0.003271642557013183,2,Men - Jeans | Men - Outerwear & Coats,102
+0.003271642557013183,2,Men - Socks | Men - Sweaters,102
+0.003207492702954101,2,Men - Accessories | Men - Fashion Hoodies & Sweatshirts,100
+0.003207492702954101,2,Men - Pants | Men - Shorts,100
+0.003143342848895019,2,Men - Shorts | Men - Tops & Tees,98
+0.003143342848895019,2,Men - Suits & Sport Coats | Men - Tops & Tees,98
+0.003143342848895019,2,Men - Swim | Men - Underwear,98
+0.0031112679218654776,2,Men - Fashion Hoodies & Sweatshirts | Men - Shorts,97
+0.003079192994835937,2,Men - Fashion Hoodies & Sweatshirts | Men - Tops & Tees,96
+0.0030471180678063956,2,Men - Accessories | Men - Pants,95
+0.003015043140776855,2,Men - Accessories | Men - Swim,94
+0.003015043140776855,2,Men - Fashion Hoodies & Sweatshirts | Men - Socks,94
+0.003015043140776855,2,Men - Outerwear & Coats | Men - Tops & Tees,94
+0.003015043140776855,2,Men - Sleep & Lounge | Men - Socks,94
+0.003015043140776855,2,Men - Sweaters | Men - Underwear,94
+0.0029829682137473136,2,Men - Fashion Hoodies & Sweatshirts | Men - Sweaters,93
+0.0029829682137473136,2,Men - Jeans | Men - Swim,93
+0.0029829682137473136,2,Men - Socks | Men - Swim,93
+0.002950893286717773,2,Men - Active | Men - Jeans,92
+0.002950893286717773,2,Men - Jeans | Men - Shorts,92
+0.002950893286717773,2,Men - Pants | Men - Socks,92
+0.002950893286717773,2,Men - Swim | Men - Tops & Tees,92
+0.0029188183596882316,2,Men - Accessories | Men - Socks,91
+0.0029188183596882316,2,Men - Shorts | Men - Sleep & Lounge,91
+0.0028867434326586908,2,Men - Accessories | Men - Sleep & Lounge,90
+0.0028867434326586908,2,Men - Jeans | Men - Suits & Sport Coats,90
+0.0028867434326586908,2,Men - Outerwear & Coats | Men - Swim,90
+0.0028546685056291495,2,Men - Accessories | Men - Jeans,89
+0.0028546685056291495,2,Men - Accessories | Men - Tops & Tees,89
+0.0027905186515700675,2,Men - Active | Men - Shorts,87
+0.0027905186515700675,2,Men - Active | Men - Tops & Tees,87
+0.0027905186515700675,2,Men - Sweaters | Men - Swim,87
+0.0027584437245405267,2,Men - Shorts | Men - Swim,86
+0.0027263687975109855,2,Men - Fashion Hoodies & Sweatshirts | Men - Sleep & Lounge,85
+0.0026942938704814447,2,Men - Pants | Men - Suits & Sport Coats,84
+0.0026622189434519035,2,Men - Active | Men - Underwear,83
+0.0026622189434519035,2,Men - Outerwear & Coats | Men - Pants,83
+0.0026301440164223627,2,Men - Fashion Hoodies & Sweatshirts | Men - Swim,82
+0.0026301440164223627,2,Men - Outerwear & Coats | Men - Sweaters,82
+0.0025980690893928214,2,Men - Accessories | Men - Shorts,81
+0.0025980690893928214,2,Men - Active | Men - Sweaters,81
+0.0025980690893928214,2,Men - Outerwear & Coats | Men - Socks,81
+0.0025018443083041986,2,Men - Accessories | Men - Sweaters,78
+0.0025018443083041986,2,Men - Accessories | Men - Underwear,78
+0.0025018443083041986,2,Men - Active | Men - Pants,78
+0.0025018443083041986,2,Men - Shorts | Men - Socks,78
+0.002469769381274658,2,Men - Suits & Sport Coats | Men - Underwear,77
+0.002469769381274658,2,Women - Intimates | Women - Leggings,77
+0.0024376944542451166,2,Men - Fashion Hoodies & Sweatshirts | Men - Outerwear & Coats,76
+0.0024376944542451166,2,Men - Fashion Hoodies & Sweatshirts | Men - Suits & Sport Coats,76
+0.0024376944542451166,2,Men - Outerwear & Coats | Men - Shorts,76
+0.002405619527215576,2,Men - Active | Men - Sleep & Lounge,75
+0.0023735446001860346,2,Men - Suits & Sport Coats | Men - Sweaters,74
+0.0023414696731564938,2,Men - Active | Men - Outerwear & Coats,73
+0.0023414696731564938,2,Men - Suits & Sport Coats | Men - Swim,73
+0.0023093947461269525,2,Men - Accessories | Men - Outerwear & Coats,72
+0.0022773198190974117,2,Women - Fashion Hoodies & Sweatshirts | Women - Swim,71
+0.0022452448920678705,2,Men - Shorts | Men - Suits & Sport Coats,70
+0.0022452448920678705,2,Men - Socks | Men - Suits & Sport Coats,70
+0.0022452448920678705,2,Women - Fashion Hoodies & Sweatshirts | Women - Shorts,70
+0.0022131699650383297,2,Men - Active | Men - Fashion Hoodies & Sweatshirts,69
+0.0021810950380087885,2,Men - Sleep & Lounge | Men - Swim,68
+0.0021810950380087885,2,Women - Dresses | Women - Fashion Hoodies & Sweatshirts,68
+0.0021169451839497064,2,Men - Active | Men - Swim,66
+0.0021169451839497064,2,Women - Dresses | Women - Maternity,66
+0.0020527953298906244,2,Women - Jeans | Women - Swim,64
+0.0020527953298906244,2,Women - Shorts | Women - Sleep & Lounge,64
+0.0020527953298906244,2,Women - Shorts | Women - Swim,64
+0.0020207204028610836,2,Women - Dresses | Women - Swim,63
+0.0019886454758315424,2,Men - Active | Men - Socks,62
+0.0019886454758315424,2,Women - Accessories | Women - Jeans,62
+0.0019886454758315424,2,Women - Active | Women - Tops & Tees,62
+0.0019886454758315424,2,Women - Intimates | Women - Skirts,62
+0.0019886454758315424,2,Women - Jeans | Women - Shorts,62
+0.0019886454758315424,2,Women - Maternity | Women - Shorts,62
+0.0019565705488020016,2,Men - Outerwear & Coats | Men - Suits & Sport Coats,61
+0.0019565705488020016,2,Men - Sleep & Lounge | Men - Suits & Sport Coats,61
+0.0019244956217724604,2,Men - Outerwear & Coats | Men - Sleep & Lounge,60
+0.0019244956217724604,2,Women - Dresses | Women - Jeans,60
+0.0018924206947429194,2,Women - Sleep & Lounge | Women - Socks & Hosiery,59
+0.0018603457677133786,2,Women - Fashion Hoodies & Sweatshirts | Women - Tops & Tees,58
+0.0018603457677133786,2,Women - Socks & Hosiery | Women - Swim,58
+0.0018282708406838375,2,Women - Active | Women - Swim,57
+0.0018282708406838375,2,Women - Fashion Hoodies & Sweatshirts | Women - Sleep & Lounge,57
+0.0018282708406838375,2,Women - Maternity | Women - Swim,57
+0.0017961959136542965,2,Women - Maternity | Women - Sweaters,56
+0.0017641209866247555,2,Women - Active | Women - Dresses,55
+0.0017641209866247555,2,Women - Maternity | Women - Plus,55
+0.0017641209866247555,2,Women - Maternity | Women - Socks & Hosiery,55
+0.0017320460595952145,2,Men - Accessories | Men - Active,54
+0.0017320460595952145,2,Women - Accessories | Women - Swim,54
+0.0017320460595952145,2,Women - Active | Women - Jeans,54
+0.0017320460595952145,2,Women - Dresses | Women - Sleep & Lounge,54
+0.0017320460595952145,2,Women - Dresses | Women - Sweaters,54
+0.0017320460595952145,2,Women - Jeans | Women - Plus,54
+0.0017320460595952145,2,Women - Sleep & Lounge | Women - Sweaters,54
+0.0017320460595952145,2,Women - Sweaters | Women - Tops & Tees,54
+0.0017320460595952145,2,Women - Swim | Women - Tops & Tees,54
+0.0016999711325656735,2,Men - Accessories | Men - Suits & Sport Coats,53
+0.0016999711325656735,2,Women - Accessories | Women - Dresses,53
+0.0016999711325656735,2,Women - Jeans | Women - Socks & Hosiery,53
+0.0016999711325656735,2,Women - Sleep & Lounge | Women - Swim,53
+0.0016999711325656735,2,Women - Sleep & Lounge | Women - Tops & Tees,53
+0.0016678962055361325,2,Women - Accessories | Women - Maternity,52
+0.0016678962055361325,2,Women - Fashion Hoodies & Sweatshirts | Women - Jeans,52
+0.0016678962055361325,2,Women - Jeans | Women - Sleep & Lounge,52
+0.0016358212785065915,2,Women - Accessories | Women - Socks & Hosiery,51
+0.0016358212785065915,2,Women - Active | Women - Fashion Hoodies & Sweatshirts,51
+0.0016358212785065915,2,Women - Active | Women - Sleep & Lounge,51
+0.0016358212785065915,2,Women - Dresses | Women - Plus,51
+0.0016037463514770505,2,Women - Dresses | Women - Tops & Tees,50
+0.0016037463514770505,2,Women - Plus | Women - Shorts,50
+0.0015716714244475094,2,Women - Dresses | Women - Shorts,49
+0.0015716714244475094,2,Women - Fashion Hoodies & Sweatshirts | Women - Plus,49
+0.0015716714244475094,2,Women - Maternity | Women - Tops & Tees,49
+0.0015716714244475094,2,Women - Plus | Women - Sweaters,49
+0.0015395964974179684,2,Women - Fashion Hoodies & Sweatshirts | Women - Maternity,48
+0.0015395964974179684,2,Women - Fashion Hoodies & Sweatshirts | Women - Pants & Capris,48
+0.0015395964974179684,2,Women - Intimates | Women - Suits,48
+0.0015395964974179684,2,Women - Jeans | Women - Tops & Tees,48
+0.0015075215703884274,2,Women - Jeans | Women - Sweaters,47
+0.0014754466433588864,2,Women - Accessories | Women - Shorts,46
+0.0014754466433588864,2,Women - Dresses | Women - Socks & Hosiery,46
+0.0014754466433588864,2,Women - Jeans | Women - Maternity,46
+0.0014754466433588864,2,Women - Pants & Capris | Women - Plus,46
+0.0014754466433588864,2,Women - Plus | Women - Swim,46
+0.0014433717163293454,2,Women - Active | Women - Shorts,45
+0.0014433717163293454,2,Women - Active | Women - Sweaters,45
+0.0014433717163293454,2,Women - Plus | Women - Tops & Tees,45
+0.0014112967892998044,2,Women - Accessories | Women - Sweaters,44
+0.0014112967892998044,2,Women - Active | Women - Maternity,44
+0.0014112967892998044,2,Women - Active | Women - Plus,44
+0.0014112967892998044,2,Women - Blazers & Jackets | Women - Pants & Capris,44
+0.0014112967892998044,2,Women - Maternity | Women - Sleep & Lounge,44
+0.0013792218622702634,2,Women - Fashion Hoodies & Sweatshirts | Women - Outerwear & Coats,43
+0.0013792218622702634,2,Women - Maternity | Women - Outerwear & Coats,43
+0.0013792218622702634,2,Women - Maternity | Women - Pants & Capris,43
+0.0013471469352407223,2,Women - Accessories | Women - Sleep & Lounge,42
+0.0013471469352407223,2,Women - Blazers & Jackets | Women - Fashion Hoodies & Sweatshirts,42
+0.0013471469352407223,2,Women - Fashion Hoodies & Sweatshirts | Women - Socks & Hosiery,42
+0.0013471469352407223,2,Women - Socks & Hosiery | Women - Sweaters,42
+0.0013150720082111813,2,Women - Accessories | Women - Fashion Hoodies & Sweatshirts,41
+0.0013150720082111813,2,Women - Blazers & Jackets | Women - Sweaters,41
+0.0013150720082111813,2,Women - Fashion Hoodies & Sweatshirts | Women - Sweaters,41
+0.0013150720082111813,2,Women - Leggings | Women - Maternity,41
+0.0013150720082111813,2,Women - Sweaters | Women - Swim,41
+0.0012829970811816403,2,Women - Pants & Capris | Women - Swim,40
+0.0012829970811816403,2,Women - Plus | Women - Sleep & Lounge,40
+0.0012829970811816403,2,Women - Plus | Women - Socks & Hosiery,40
+0.0012509221541520993,2,Women - Blazers & Jackets | Women - Jeans,39
+0.0012509221541520993,2,Women - Blazers & Jackets | Women - Maternity,39
+0.0012509221541520993,2,Women - Leggings | Women - Sleep & Lounge,39
+0.0012509221541520993,2,Women - Outerwear & Coats | Women - Shorts,39
+0.0012509221541520993,2,Women - Shorts | Women - Tops & Tees,39
+0.0012188472271225583,2,Women - Dresses | Women - Outerwear & Coats,38
+0.0012188472271225583,2,Women - Jeans | Women - Pants & Capris,38
+0.0011867723000930173,2,Women - Dresses | Women - Pants & Capris,37
+0.0011867723000930173,2,Women - Fashion Hoodies & Sweatshirts | Women - Leggings,37
+0.0011867723000930173,2,Women - Leggings | Women - Swim,37
+0.0011867723000930173,2,Women - Pants & Capris | Women - Tops & Tees,37
+0.0011867723000930173,2,Women - Socks & Hosiery | Women - Tops & Tees,37
+0.0011546973730634763,2,Women - Blazers & Jackets | Women - Tops & Tees,36
+0.0011546973730634763,2,Women - Dresses | Women - Leggings,36
+0.0011546973730634763,2,Women - Pants & Capris | Women - Shorts,36
+0.0011226224460339352,2,Women - Accessories | Women - Plus,35
+0.0011226224460339352,2,Women - Active | Women - Outerwear & Coats,35
+0.0011226224460339352,2,Women - Blazers & Jackets | Women - Dresses,35
+0.0011226224460339352,2,Women - Leggings | Women - Shorts,35
+0.0011226224460339352,2,Women - Outerwear & Coats | Women - Swim,35
+0.0010905475190043942,2,Men - Active | Men - Suits & Sport Coats,34
+0.0010905475190043942,2,Women - Accessories | Women - Tops & Tees,34
+0.0010905475190043942,2,Women - Active | Women - Blazers & Jackets,34
+0.0010905475190043942,2,Women - Blazers & Jackets | Women - Plus,34
+0.0010905475190043942,2,Women - Jeans | Women - Skirts,34
+0.0010905475190043942,2,Women - Leggings | Women - Socks & Hosiery,34
+0.0010905475190043942,2,Women - Pants & Capris | Women - Sleep & Lounge,34
+0.0010905475190043942,2,Women - Pants & Capris | Women - Sweaters,34
+0.0010584725919748532,2,Women - Accessories | Women - Active,33
+0.0010584725919748532,2,Women - Active | Women - Leggings,33
+0.0010584725919748532,2,Women - Blazers & Jackets | Women - Shorts,33
+0.0010584725919748532,2,Women - Jeans | Women - Leggings,33
+0.0010263976649453122,2,Women - Accessories | Women - Outerwear & Coats,32
+0.0010263976649453122,2,Women - Active | Women - Pants & Capris,32
+0.0010263976649453122,2,Women - Blazers & Jackets | Women - Swim,32
+0.0010263976649453122,2,Women - Leggings | Women - Sweaters,32
+0.0010263976649453122,2,Women - Shorts | Women - Sweaters,32
+0.0009943227379157712,2,Women - Accessories | Women - Pants & Capris,31
+0.0009943227379157712,2,Women - Active | Women - Socks & Hosiery,31
+0.0009943227379157712,2,Women - Blazers & Jackets | Women - Sleep & Lounge,31
+0.0009943227379157712,2,Women - Blazers & Jackets | Women - Socks & Hosiery,31
+0.0009943227379157712,2,Women - Pants & Capris | Women - Socks & Hosiery,31
+0.0009943227379157712,2,Women - Shorts | Women - Skirts,31
+0.0009943227379157712,2,Women - Shorts | Women - Socks & Hosiery,31
+0.0009622478108862302,2,Women - Outerwear & Coats | Women - Sleep & Lounge,30
+0.0009301728838566893,2,Women - Intimates | Women - Jumpsuits & Rompers,29
+0.0008980979568271483,2,Women - Outerwear & Coats | Women - Plus,28
+0.0008980979568271483,2,Women - Outerwear & Coats | Women - Socks & Hosiery,28
+0.0008980979568271483,2,Women - Outerwear & Coats | Women - Sweaters,28
+0.0008980979568271483,2,Women - Outerwear & Coats | Women - Tops & Tees,28
+0.0008660230297976073,2,Women - Leggings | Women - Tops & Tees,27
+0.0008339481027680662,2,Women - Accessories | Women - Blazers & Jackets,26
+0.0008339481027680662,2,Women - Dresses | Women - Skirts,26
+0.0008339481027680662,2,Women - Leggings | Women - Plus,26
+0.0008018731757385252,2,Women - Accessories | Women - Leggings,25
+0.0008018731757385252,2,Women - Blazers & Jackets | Women - Leggings,25
+0.0008018731757385252,2,Women - Fashion Hoodies & Sweatshirts | Women - Skirts,25
+0.0007697982487089842,2,Women - Leggings | Women - Pants & Capris,24
+0.0007697982487089842,2,Women - Skirts | Women - Sleep & Lounge,24
+0.0007697982487089842,2,Women - Skirts | Women - Socks & Hosiery,24
+0.0007697982487089842,2,Women - Skirts | Women - Swim,24
+0.0007377233216794432,2,Women - Blazers & Jackets | Women - Outerwear & Coats,23
+0.0006735734676203612,2,Women - Maternity | Women - Skirts,21
+0.09920774930237033,1,Women - Intimates,3093
+0.06081406164800975,1,Men - Jeans,1896
+0.05888956602623729,1,Men - Underwear,1836
+0.05648394649902171,1,Men - Pants,1761
+0.0560028225935786,1,Men - Tops & Tees,1746
+0.05228213105815184,1,Men - Sweaters,1630
+0.050518010071527085,1,Men - Shorts,1575
+0.050229335728261215,1,Men - Fashion Hoodies & Sweatshirts,1566
+0.049235012990345446,1,Men - Sleep & Lounge,1535
+0.04865766430381371,1,Men - Socks,1517
+0.04852936459569555,1,Men - Swim,1513
+0.04342945119799852,1,Men - Outerwear & Coats,1354
+0.04330115148988036,1,Men - Accessories,1350
+0.04073515732751708,1,Women - Dresses,1270
+0.04054270776533983,1,Women - Swim,1264
+0.04038233313019213,1,Women - Maternity,1259
+0.04009365878692626,1,Women - Fashion Hoodies & Sweatshirts,1250
+0.039291785611187735,1,Men - Active,1225
+0.039291785611187735,1,Women - Jeans,1225
+0.038778586778715075,1,Men - Suits & Sport Coats,1209
+0.037848413894858386,1,Women - Shorts,1180
+0.03733521506238573,1,Women - Sleep & Lounge,1164
+0.034544696410815666,1,Women - Plus,1077
+0.0335503736728999,1,Women - Sweaters,1046
+0.03342207396478173,1,Women - Tops & Tees,1042
+0.03242775122686596,1,Women - Accessories,1011
+0.030663630240241203,1,Women - Active,956
+0.030342880969945793,1,Women - Socks & Hosiery,946
+0.027905186515700675,1,Women - Pants & Capris,870
+0.02646181479937133,1,Women - Outerwear & Coats,825
+0.024954293228982904,1,Women - Leggings,778
+0.024344869615421625,1,Women - Blazers & Jackets,759
+0.01680726176347949,1,Women - Skirts,524
+0.008852679860153319,1,Women - Suits,276
+0.00699233409243994,1,Women - Jumpsuits & Rompers,218
+0.0018603457677133786,1,Women - Clothing Sets,58

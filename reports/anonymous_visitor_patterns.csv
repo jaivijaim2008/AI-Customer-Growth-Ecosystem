@@ -1,0 +1,16 @@
+event_path,session_count,average_events,share_pct
+product,125290,1.0,25.06
+department -> product,122142,2.0,24.43
+product -> cart -> cancel,121167,3.0,24.23
+department -> product -> cart,120816,3.0,24.16
+product -> cancel -> cart,2154,3.0,0.43
+product -> department,2096,2.0,0.42
+cart -> product -> cancel,2092,3.0,0.42
+product -> department -> cart,2050,3.0,0.41
+department -> cart -> product,2042,3.0,0.41
+cancel -> product -> cart,35,3.0,0.01
+cart -> department -> product,30,3.0,0.01
+product -> cart -> department,24,3.0,0.0
+cancel -> cart -> product,22,3.0,0.0
+cart -> product -> department,22,3.0,0.0
+cart -> cancel -> product,18,3.0,0.0

@@ -1,0 +1,1376 @@
+{
+ "kpis": {
+  "completedRevenue": 2677985.75,
+  "returnedRevenue": 1101511.52,
+  "netRevenue": 1576474.23,
+  "estGrossProfit": 1388741.92,
+  "grossMarginPct": 51.86,
+  "returnedUnitShare": 29.03,
+  "categories": 26,
+  "brands": 2757,
+  "products": 29120
+ },
+ "departments": [
+  {
+   "department": "Men",
+   "products": 13131,
+   "sellingProducts": 10752,
+   "units": 22417,
+   "returnedUnits": 9281,
+   "completedRevenue": 1419041.56,
+   "returnedRevenue": 578707.69,
+   "netRevenue": 840333.87,
+   "estGrossProfit": 734070.44,
+   "marginPct": 51.73,
+   "returnedUnitShare": 29.28,
+   "revenueShare": 52.99,
+   "completedOrders": 15557,
+   "returnedOrders": 6367
+  },
+  {
+   "department": "Women",
+   "products": 15989,
+   "sellingProducts": 12185,
+   "units": 22701,
+   "returnedUnits": 9173,
+   "completedRevenue": 1258944.19,
+   "returnedRevenue": 522803.83,
+   "netRevenue": 736140.36,
+   "estGrossProfit": 654671.48,
+   "marginPct": 52.0,
+   "returnedUnitShare": 28.78,
+   "revenueShare": 47.01,
+   "completedOrders": 15620,
+   "returnedOrders": 6345
+  }
+ ],
+ "categories": [
+  {
+   "department": "Men",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 211416.82,
+   "returnedRevenue": 78786.31,
+   "netRevenue": 132630.51,
+   "estGrossProfit": 118289.31,
+   "marginPct": 55.95,
+   "returnedUnitShare": 28.49,
+   "revenueShare": 7.89,
+   "products": 828,
+   "units": 1398
+  },
+  {
+   "department": "Men",
+   "category": "Jeans",
+   "completedRevenue": 203212.1,
+   "returnedRevenue": 80721.16,
+   "netRevenue": 122490.94,
+   "estGrossProfit": 95019.71,
+   "marginPct": 46.76,
+   "returnedUnitShare": 29.15,
+   "revenueShare": 7.59,
+   "products": 1117,
+   "units": 1971
+  },
+  {
+   "department": "Men",
+   "category": "Suits & Sport Coats",
+   "completedRevenue": 155686.19,
+   "returnedRevenue": 61741.03,
+   "netRevenue": 93945.16,
+   "estGrossProfit": 93028.26,
+   "marginPct": 59.75,
+   "returnedUnitShare": 29.26,
+   "revenueShare": 5.81,
+   "products": 739,
+   "units": 1240
+  },
+  {
+   "department": "Men",
+   "category": "Sweaters",
+   "completedRevenue": 128381.1,
+   "returnedRevenue": 55605.85,
+   "netRevenue": 72775.25,
+   "estGrossProfit": 63923.43,
+   "marginPct": 49.79,
+   "returnedUnitShare": 29.95,
+   "revenueShare": 4.79,
+   "products": 999,
+   "units": 1679
+  },
+  {
+   "department": "Women",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 117719.15,
+   "returnedRevenue": 48058.37,
+   "netRevenue": 69660.78,
+   "estGrossProfit": 64565.83,
+   "marginPct": 54.85,
+   "returnedUnitShare": 28.03,
+   "revenueShare": 4.4,
+   "products": 592,
+   "units": 837
+  },
+  {
+   "department": "Women",
+   "category": "Jeans",
+   "completedRevenue": 113891.78,
+   "returnedRevenue": 46690.33,
+   "netRevenue": 67201.45,
+   "estGrossProfit": 52417.76,
+   "marginPct": 46.02,
+   "returnedUnitShare": 28.44,
+   "revenueShare": 4.25,
+   "products": 882,
+   "units": 1258
+  },
+  {
+   "department": "Women",
+   "category": "Intimates",
+   "completedRevenue": 107871.04,
+   "returnedRevenue": 45766.53,
+   "netRevenue": 62104.51,
+   "estGrossProfit": 50460.04,
+   "marginPct": 46.78,
+   "returnedUnitShare": 29.06,
+   "revenueShare": 4.03,
+   "products": 2363,
+   "units": 3283
+  },
+  {
+   "department": "Men",
+   "category": "Pants",
+   "completedRevenue": 107747.43,
+   "returnedRevenue": 47648.36,
+   "netRevenue": 60099.07,
+   "estGrossProfit": 58252.04,
+   "marginPct": 54.06,
+   "returnedUnitShare": 29.69,
+   "revenueShare": 4.02,
+   "products": 1041,
+   "units": 1816
+  },
+  {
+   "department": "Women",
+   "category": "Dresses",
+   "completedRevenue": 105239.17,
+   "returnedRevenue": 47966.75,
+   "netRevenue": 57272.42,
+   "estGrossProfit": 57893.67,
+   "marginPct": 55.01,
+   "returnedUnitShare": 29.07,
+   "revenueShare": 3.93,
+   "products": 955,
+   "units": 1303
+  },
+  {
+   "department": "Men",
+   "category": "Fashion Hoodies & Sweatshirts",
+   "completedRevenue": 93617.54,
+   "returnedRevenue": 37897.81,
+   "netRevenue": 55719.73,
+   "estGrossProfit": 42036.81,
+   "marginPct": 44.9,
+   "returnedUnitShare": 29.39,
+   "revenueShare": 3.5,
+   "products": 971,
+   "units": 1619
+  },
+  {
+   "department": "Men",
+   "category": "Shorts",
+   "completedRevenue": 83090.41,
+   "returnedRevenue": 34263.66,
+   "netRevenue": 48826.75,
+   "estGrossProfit": 41417.49,
+   "marginPct": 49.85,
+   "returnedUnitShare": 29.94,
+   "revenueShare": 3.1,
+   "products": 939,
+   "units": 1624
+  },
+  {
+   "department": "Women",
+   "category": "Swim",
+   "completedRevenue": 82748.13,
+   "returnedRevenue": 36020.39,
+   "netRevenue": 46727.74,
+   "estGrossProfit": 47956.4,
+   "marginPct": 57.95,
+   "returnedUnitShare": 29.66,
+   "revenueShare": 3.09,
+   "products": 892,
+   "units": 1288
+  },
+  {
+   "department": "Men",
+   "category": "Sleep & Lounge",
+   "completedRevenue": 80670.07,
+   "returnedRevenue": 31943.54,
+   "netRevenue": 48726.53,
+   "estGrossProfit": 48348.55,
+   "marginPct": 59.93,
+   "returnedUnitShare": 28.75,
+   "revenueShare": 3.01,
+   "products": 941,
+   "units": 1581
+  },
+  {
+   "department": "Women",
+   "category": "Sweaters",
+   "completedRevenue": 80272.53,
+   "returnedRevenue": 32239.38,
+   "netRevenue": 48033.15,
+   "estGrossProfit": 44265.52,
+   "marginPct": 55.14,
+   "returnedUnitShare": 29.56,
+   "revenueShare": 3.0,
+   "products": 738,
+   "units": 1070
+  },
+  {
+   "department": "Men",
+   "category": "Swim",
+   "completedRevenue": 77414.01,
+   "returnedRevenue": 30308.59,
+   "netRevenue": 47105.42,
+   "estGrossProfit": 30917.07,
+   "marginPct": 39.94,
+   "returnedUnitShare": 27.8,
+   "revenueShare": 2.89,
+   "products": 906,
+   "units": 1574
+  },
+  {
+   "department": "Men",
+   "category": "Tops & Tees",
+   "completedRevenue": 76775.76,
+   "returnedRevenue": 32623.36,
+   "netRevenue": 44152.4,
+   "estGrossProfit": 33755.86,
+   "marginPct": 43.97,
+   "returnedUnitShare": 29.46,
+   "revenueShare": 2.87,
+   "products": 1084,
+   "units": 1813
+  },
+  {
+   "department": "Women",
+   "category": "Blazers & Jackets",
+   "completedRevenue": 71668.47,
+   "returnedRevenue": 34627.62,
+   "netRevenue": 37040.85,
+   "estGrossProfit": 44539.06,
+   "marginPct": 62.15,
+   "returnedUnitShare": 30.43,
+   "revenueShare": 2.68,
+   "products": 561,
+   "units": 766
+  },
+  {
+   "department": "Women",
+   "category": "Maternity",
+   "completedRevenue": 65516.0,
+   "returnedRevenue": 24831.57,
+   "netRevenue": 40684.43,
+   "estGrossProfit": 36549.32,
+   "marginPct": 55.79,
+   "returnedUnitShare": 28.45,
+   "revenueShare": 2.45,
+   "products": 898,
+   "units": 1290
+  },
+  {
+   "department": "Women",
+   "category": "Fashion Hoodies & Sweatshirts",
+   "completedRevenue": 63240.74,
+   "returnedRevenue": 26244.67,
+   "netRevenue": 36996.07,
+   "estGrossProfit": 33568.36,
+   "marginPct": 53.08,
+   "returnedUnitShare": 28.54,
+   "revenueShare": 2.36,
+   "products": 895,
+   "units": 1287
+  },
+  {
+   "department": "Men",
+   "category": "Active",
+   "completedRevenue": 60671.19,
+   "returnedRevenue": 24271.86,
+   "netRevenue": 36399.33,
+   "estGrossProfit": 35241.87,
+   "marginPct": 58.09,
+   "returnedUnitShare": 29.18,
+   "revenueShare": 2.27,
+   "products": 753,
+   "units": 1257
+  },
+  {
+   "department": "Men",
+   "category": "Accessories",
+   "completedRevenue": 56503.42,
+   "returnedRevenue": 27600.66,
+   "netRevenue": 28902.76,
+   "estGrossProfit": 33872.67,
+   "marginPct": 59.95,
+   "returnedUnitShare": 30.31,
+   "revenueShare": 2.11,
+   "products": 820,
+   "units": 1382
+  },
+  {
+   "department": "Women",
+   "category": "Sleep & Lounge",
+   "completedRevenue": 55344.1,
+   "returnedRevenue": 21645.28,
+   "netRevenue": 33698.82,
+   "estGrossProfit": 22075.58,
+   "marginPct": 39.89,
+   "returnedUnitShare": 27.55,
+   "revenueShare": 2.07,
+   "products": 830,
+   "units": 1191
+  },
+  {
+   "department": "Women",
+   "category": "Active",
+   "completedRevenue": 53817.76,
+   "returnedRevenue": 18744.18,
+   "netRevenue": 35073.58,
+   "estGrossProfit": 31246.06,
+   "marginPct": 58.06,
+   "returnedUnitShare": 28.12,
+   "revenueShare": 2.01,
+   "products": 679,
+   "units": 974
+  },
+  {
+   "department": "Men",
+   "category": "Underwear",
+   "completedRevenue": 50569.77,
+   "returnedRevenue": 21419.66,
+   "netRevenue": 29150.11,
+   "estGrossProfit": 26784.38,
+   "marginPct": 52.97,
+   "returnedUnitShare": 28.35,
+   "revenueShare": 1.89,
+   "products": 1088,
+   "units": 1903
+  },
+  {
+   "department": "Women",
+   "category": "Shorts",
+   "completedRevenue": 50204.45,
+   "returnedRevenue": 19847.07,
+   "netRevenue": 30357.38,
+   "estGrossProfit": 25065.03,
+   "marginPct": 49.93,
+   "returnedUnitShare": 28.81,
+   "revenueShare": 1.87,
+   "products": 826,
+   "units": 1216
+  },
+  {
+   "department": "Women",
+   "category": "Pants & Capris",
+   "completedRevenue": 48452.09,
+   "returnedRevenue": 21437.83,
+   "netRevenue": 27014.26,
+   "estGrossProfit": 22807.73,
+   "marginPct": 47.07,
+   "returnedUnitShare": 29.86,
+   "revenueShare": 1.81,
+   "products": 613,
+   "units": 883
+  },
+  {
+   "department": "Women",
+   "category": "Accessories",
+   "completedRevenue": 46114.39,
+   "returnedRevenue": 19156.68,
+   "netRevenue": 26957.71,
+   "estGrossProfit": 27617.3,
+   "marginPct": 59.89,
+   "returnedUnitShare": 27.16,
+   "revenueShare": 1.72,
+   "products": 739,
+   "units": 1043
+  },
+  {
+   "department": "Women",
+   "category": "Tops & Tees",
+   "completedRevenue": 43873.36,
+   "returnedRevenue": 16351.49,
+   "netRevenue": 27521.87,
+   "estGrossProfit": 19339.01,
+   "marginPct": 44.08,
+   "returnedUnitShare": 28.73,
+   "revenueShare": 1.64,
+   "products": 784,
+   "units": 1069
+  },
+  {
+   "department": "Women",
+   "category": "Plus",
+   "completedRevenue": 40081.71,
+   "returnedRevenue": 18181.72,
+   "netRevenue": 21899.99,
+   "estGrossProfit": 20013.43,
+   "marginPct": 49.93,
+   "returnedUnitShare": 29.89,
+   "revenueShare": 1.5,
+   "products": 758,
+   "units": 1098
+  },
+  {
+   "department": "Men",
+   "category": "Socks",
+   "completedRevenue": 33285.75,
+   "returnedRevenue": 13875.84,
+   "netRevenue": 19409.91,
+   "estGrossProfit": 13182.98,
+   "marginPct": 39.61,
+   "returnedUnitShare": 30.17,
+   "revenueShare": 1.24,
+   "products": 905,
+   "units": 1560
+  },
+  {
+   "department": "Women",
+   "category": "Suits",
+   "completedRevenue": 31436.97,
+   "returnedRevenue": 12631.02,
+   "netRevenue": 18805.95,
+   "estGrossProfit": 12482.17,
+   "marginPct": 39.71,
+   "returnedUnitShare": 27.53,
+   "revenueShare": 1.17,
+   "products": 188,
+   "units": 279
+  },
+  {
+   "department": "Women",
+   "category": "Skirts",
+   "completedRevenue": 26760.64,
+   "returnedRevenue": 12004.5,
+   "netRevenue": 14756.14,
+   "estGrossProfit": 16101.05,
+   "marginPct": 60.17,
+   "returnedUnitShare": 26.91,
+   "revenueShare": 1.0,
+   "products": 367,
+   "units": 527
+  },
+  {
+   "department": "Women",
+   "category": "Leggings",
+   "completedRevenue": 23211.27,
+   "returnedRevenue": 9802.44,
+   "netRevenue": 13408.83,
+   "estGrossProfit": 9291.79,
+   "marginPct": 40.03,
+   "returnedUnitShare": 30.62,
+   "revenueShare": 0.87,
+   "products": 564,
+   "units": 793
+  },
+  {
+   "department": "Women",
+   "category": "Socks & Hosiery",
+   "completedRevenue": 16222.56,
+   "returnedRevenue": 6352.52,
+   "netRevenue": 9870.04,
+   "estGrossProfit": 9690.03,
+   "marginPct": 59.73,
+   "returnedUnitShare": 28.35,
+   "revenueShare": 0.61,
+   "products": 666,
+   "units": 968
+  },
+  {
+   "department": "Women",
+   "category": "Jumpsuits & Rompers",
+   "completedRevenue": 11022.81,
+   "returnedRevenue": 2913.5,
+   "netRevenue": 8109.31,
+   "estGrossProfit": 5119.37,
+   "marginPct": 46.44,
+   "returnedUnitShare": 25.68,
+   "revenueShare": 0.41,
+   "products": 162,
+   "units": 220
+  },
+  {
+   "department": "Women",
+   "category": "Clothing Sets",
+   "completedRevenue": 4235.07,
+   "returnedRevenue": 1289.99,
+   "netRevenue": 2945.08,
+   "estGrossProfit": 1606.96,
+   "marginPct": 37.94,
+   "returnedUnitShare": 20.55,
+   "revenueShare": 0.16,
+   "products": 37,
+   "units": 58
+  }
+ ],
+ "brands": [
+  {
+   "department": "Men",
+   "brand": "Diesel",
+   "completedRevenue": 44268.58,
+   "returnedRevenue": 16743.72,
+   "estGrossProfit": 21783.61,
+   "marginPct": 49.21,
+   "products": 196
+  },
+  {
+   "department": "Men",
+   "brand": "Carhartt",
+   "completedRevenue": 39001.91,
+   "returnedRevenue": 13424.39,
+   "estGrossProfit": 20724.52,
+   "marginPct": 53.14,
+   "products": 289
+  },
+  {
+   "department": "Men",
+   "brand": "Calvin Klein",
+   "completedRevenue": 34455.06,
+   "returnedRevenue": 13696.67,
+   "estGrossProfit": 18330.35,
+   "marginPct": 53.2,
+   "products": 314
+  },
+  {
+   "department": "Men",
+   "brand": "7 For All Mankind",
+   "completedRevenue": 29981.49,
+   "returnedRevenue": 11689.36,
+   "estGrossProfit": 14440.66,
+   "marginPct": 48.17,
+   "products": 98
+  },
+  {
+   "department": "Men",
+   "brand": "Quiksilver",
+   "completedRevenue": 27204.03,
+   "returnedRevenue": 9467.52,
+   "estGrossProfit": 12502.16,
+   "marginPct": 45.96,
+   "products": 247
+  },
+  {
+   "department": "Men",
+   "brand": "True Religion",
+   "completedRevenue": 26375.7,
+   "returnedRevenue": 11876.4,
+   "estGrossProfit": 12538.3,
+   "marginPct": 47.54,
+   "products": 78
+  },
+  {
+   "department": "Men",
+   "brand": "Tommy Hilfiger",
+   "completedRevenue": 21948.93,
+   "returnedRevenue": 9415.16,
+   "estGrossProfit": 12217.53,
+   "marginPct": 55.66,
+   "products": 169
+  },
+  {
+   "department": "Men",
+   "brand": "Volcom",
+   "completedRevenue": 21410.04,
+   "returnedRevenue": 8652.42,
+   "estGrossProfit": 10168.12,
+   "marginPct": 47.49,
+   "products": 191
+  },
+  {
+   "department": "Men",
+   "brand": "The North Face",
+   "completedRevenue": 18676.35,
+   "returnedRevenue": 4136.9,
+   "estGrossProfit": 10547.7,
+   "marginPct": 56.48,
+   "products": 18
+  },
+  {
+   "department": "Men",
+   "brand": "Columbia",
+   "completedRevenue": 17789.57,
+   "returnedRevenue": 9745.92,
+   "estGrossProfit": 9556.23,
+   "marginPct": 53.72,
+   "products": 158
+  },
+  {
+   "department": "Men",
+   "brand": "Orvis",
+   "completedRevenue": 17504.0,
+   "returnedRevenue": 7538.0,
+   "estGrossProfit": 9549.17,
+   "marginPct": 54.55,
+   "products": 75
+  },
+  {
+   "department": "Men",
+   "brand": "G-Star",
+   "completedRevenue": 17102.81,
+   "returnedRevenue": 7024.3,
+   "estGrossProfit": 8460.54,
+   "marginPct": 49.47,
+   "products": 64
+  },
+  {
+   "department": "Women",
+   "brand": "Calvin Klein",
+   "completedRevenue": 19034.31,
+   "returnedRevenue": 8625.31,
+   "estGrossProfit": 9984.29,
+   "marginPct": 52.45,
+   "products": 183
+  },
+  {
+   "department": "Women",
+   "brand": "Jones New York",
+   "completedRevenue": 18427.49,
+   "returnedRevenue": 9299.7,
+   "estGrossProfit": 10072.8,
+   "marginPct": 54.66,
+   "products": 142
+  },
+  {
+   "department": "Women",
+   "brand": "7 For All Mankind",
+   "completedRevenue": 15717.11,
+   "returnedRevenue": 5007.99,
+   "estGrossProfit": 7533.03,
+   "marginPct": 47.93,
+   "products": 78
+  },
+  {
+   "department": "Women",
+   "brand": "True Religion",
+   "completedRevenue": 14931.19,
+   "returnedRevenue": 7683.93,
+   "estGrossProfit": 7263.59,
+   "marginPct": 48.65,
+   "products": 63
+  },
+  {
+   "department": "Women",
+   "brand": "Ray-Ban",
+   "completedRevenue": 14772.88,
+   "returnedRevenue": 6251.68,
+   "estGrossProfit": 8263.74,
+   "marginPct": 55.94,
+   "products": 82
+  },
+  {
+   "department": "Women",
+   "brand": "Anne Klein",
+   "completedRevenue": 14233.11,
+   "returnedRevenue": 6860.77,
+   "estGrossProfit": 7806.84,
+   "marginPct": 54.85,
+   "products": 113
+  },
+  {
+   "department": "Women",
+   "brand": "Allegra K",
+   "completedRevenue": 14105.43,
+   "returnedRevenue": 5445.99,
+   "estGrossProfit": 7508.98,
+   "marginPct": 53.23,
+   "products": 785
+  },
+  {
+   "department": "Women",
+   "brand": "BCBGMAXAZRIA",
+   "completedRevenue": 13472.75,
+   "returnedRevenue": 3370.77,
+   "estGrossProfit": 7491.82,
+   "marginPct": 55.61,
+   "products": 51
+  },
+  {
+   "department": "Women",
+   "brand": "Not Your Daughter's Jeans",
+   "completedRevenue": 13152.47,
+   "returnedRevenue": 4573.81,
+   "estGrossProfit": 5971.4,
+   "marginPct": 45.4,
+   "products": 89
+  },
+  {
+   "department": "Women",
+   "brand": "Sutton Studio",
+   "completedRevenue": 10793.95,
+   "returnedRevenue": 5456.54,
+   "estGrossProfit": 6021.97,
+   "marginPct": 55.79,
+   "products": 75
+  },
+  {
+   "department": "Women",
+   "brand": "Levi's",
+   "completedRevenue": 10645.96,
+   "returnedRevenue": 3669.25,
+   "estGrossProfit": 4985.54,
+   "marginPct": 46.83,
+   "products": 166
+  },
+  {
+   "department": "Women",
+   "brand": "Carhartt",
+   "completedRevenue": 10462.29,
+   "returnedRevenue": 3635.92,
+   "estGrossProfit": 5594.76,
+   "marginPct": 53.48,
+   "products": 99
+  }
+ ],
+ "products": [
+  {
+   "department": "Men",
+   "rank": 1,
+   "productId": 24053,
+   "name": "The North Face Denali Down Mens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 4515.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 3612.0,
+   "estGrossProfit": 2334.25,
+   "marginPct": 51.7,
+   "returnedUnitShare": 16.67,
+   "completedUnits": 5
+  },
+  {
+   "department": "Men",
+   "rank": 2,
+   "productId": 23838,
+   "name": "Arc'teryx Men's Alpha SV Jacket",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 4375.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 4375.0,
+   "estGrossProfit": 2638.13,
+   "marginPct": 60.3,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 7
+  },
+  {
+   "department": "Men",
+   "rank": 3,
+   "productId": 23546,
+   "name": "Alpha Industries Rip Stop Short",
+   "brand": "Alpha Industries",
+   "category": "Shorts",
+   "completedRevenue": 3996.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3996.0,
+   "estGrossProfit": 2065.93,
+   "marginPct": 51.7,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 4
+  },
+  {
+   "department": "Men",
+   "rank": 4,
+   "productId": 24283,
+   "name": "The North Face Nuptse 2 Jacket - Noah Green/TNF Black",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 3612.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3612.0,
+   "estGrossProfit": 2131.08,
+   "marginPct": 59.0,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 4
+  },
+  {
+   "department": "Men",
+   "rank": 5,
+   "productId": 20366,
+   "name": "Robert Graham Men's Barbican Velvet Blazer",
+   "brand": "Robert Graham",
+   "category": "Suits & Sport Coats",
+   "completedRevenue": 3490.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3490.0,
+   "estGrossProfit": 1964.87,
+   "marginPct": 56.3,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 5
+  },
+  {
+   "department": "Men",
+   "rank": 6,
+   "productId": 22812,
+   "name": "Quiksilver Men's Rockefeller Walkshort",
+   "brand": "Quiksilver",
+   "category": "Shorts",
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2709.0,
+   "estGrossProfit": 1292.19,
+   "marginPct": 47.7,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Men",
+   "rank": 7,
+   "productId": 18062,
+   "name": "The North Face Apex Bionic Soft Shell Jacket - Men's",
+   "brand": "The North Face",
+   "category": "Active",
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1533.29,
+   "marginPct": 56.6,
+   "returnedUnitShare": 25.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Men",
+   "rank": 8,
+   "productId": 23951,
+   "name": "The North Face Nuptse 2 Jacket Deep Water Blue Mens",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2709.0,
+   "estGrossProfit": 1606.44,
+   "marginPct": 59.3,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Men",
+   "rank": 9,
+   "productId": 21574,
+   "name": "Evisu European edition Vintage cut denim jeans",
+   "brand": "Evisu",
+   "category": "Jeans",
+   "completedRevenue": 2444.19,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2444.19,
+   "estGrossProfit": 1180.54,
+   "marginPct": 48.3,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 7
+  },
+  {
+   "department": "Men",
+   "rank": 10,
+   "productId": 23784,
+   "name": "Faconnable Men's Reversible Trench Coat",
+   "brand": "Faconnable",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2300.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2300.0,
+   "estGrossProfit": 1327.1,
+   "marginPct": 57.7,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 4
+  },
+  {
+   "department": "Men",
+   "rank": 11,
+   "productId": 24447,
+   "name": "Darla",
+   "brand": "Alpha Industries",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 1998.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1998.0,
+   "estGrossProfit": 1188.81,
+   "marginPct": 59.5,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 2
+  },
+  {
+   "department": "Men",
+   "rank": 12,
+   "productId": 24110,
+   "name": "Woolrich Arctic Parka DF",
+   "brand": "Woolrich",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 1980.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1980.0,
+   "estGrossProfit": 1023.66,
+   "marginPct": 51.7,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 2
+  },
+  {
+   "department": "Women",
+   "rank": 1,
+   "productId": 1052,
+   "name": "Magaschoni Women's 100% Cashmere Cable Sweater Jacket",
+   "brand": "Magaschoni",
+   "category": "Sweaters",
+   "completedRevenue": 2940.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2940.0,
+   "estGrossProfit": 1702.26,
+   "marginPct": 57.9,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 5
+  },
+  {
+   "department": "Women",
+   "rank": 2,
+   "productId": 8398,
+   "name": "The North Face Denali Down Womens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1397.84,
+   "marginPct": 51.6,
+   "returnedUnitShare": 25.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 3,
+   "productId": 2796,
+   "name": "ASCIS Cushion Low Socks (Pack of 3)",
+   "brand": "ASICS",
+   "category": "Active",
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 1806.0,
+   "netRevenue": 903.0,
+   "estGrossProfit": 1587.47,
+   "marginPct": 58.6,
+   "returnedUnitShare": 40.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 4,
+   "productId": 8774,
+   "name": "Nobis Tula Parka",
+   "brand": "Nobis",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2475.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2475.0,
+   "estGrossProfit": 1381.05,
+   "marginPct": 55.8,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 5,
+   "productId": 8300,
+   "name": "Canada Goose Women's Expedition Parka",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2385.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2385.0,
+   "estGrossProfit": 1197.27,
+   "marginPct": 50.2,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 6,
+   "productId": 7617,
+   "name": "Parker Women's Zip Jacket",
+   "brand": "Parker",
+   "category": "Blazers & Jackets",
+   "completedRevenue": 2112.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2112.0,
+   "estGrossProfit": 1317.89,
+   "marginPct": 62.4,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 6
+  },
+  {
+   "department": "Women",
+   "rank": 7,
+   "productId": 8435,
+   "name": "Arc'teryx Women's Caliber Cardigan",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 2097.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2097.0,
+   "estGrossProfit": 1069.47,
+   "marginPct": 51.0,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 8,
+   "productId": 2793,
+   "name": "adidas Women's adiFIT Slim Pant",
+   "brand": "adidas",
+   "category": "Active",
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1054.7,
+   "marginPct": 58.4,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 2
+  },
+  {
+   "department": "Women",
+   "rank": 9,
+   "productId": 2723,
+   "name": "The North Face Denali Down Womens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Active",
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1014.97,
+   "marginPct": 56.2,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 2
+  },
+  {
+   "department": "Women",
+   "rank": 10,
+   "productId": 8429,
+   "name": "The North Face Women's S-XL Oso Jacket",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 903.0,
+   "estGrossProfit": 1049.29,
+   "marginPct": 58.1,
+   "returnedUnitShare": 33.33,
+   "completedUnits": 2
+  },
+  {
+   "department": "Women",
+   "rank": 11,
+   "productId": 4191,
+   "name": "Nicole Miller Women's Halter Jumpsuit",
+   "brand": "Nicole Miller",
+   "category": "Jumpsuits & Rompers",
+   "completedRevenue": 1650.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1650.0,
+   "estGrossProfit": 730.95,
+   "marginPct": 44.3,
+   "returnedUnitShare": 0.0,
+   "completedUnits": 3
+  },
+  {
+   "department": "Women",
+   "rank": 12,
+   "productId": 7801,
+   "name": "Rebecca Minkoff Women's Ponte Ryder Jacket",
+   "brand": "Rebecca Minkoff",
+   "category": "Blazers & Jackets",
+   "completedRevenue": 1592.0,
+   "returnedRevenue": 398.0,
+   "netRevenue": 1194.0,
+   "estGrossProfit": 963.16,
+   "marginPct": 60.5,
+   "returnedUnitShare": 20.0,
+   "completedUnits": 4
+  }
+ ],
+ "rules": [
+  {
+   "antecedent": "Women - Suits",
+   "recommended": "Women - Intimates",
+   "supportCount": 48,
+   "confidencePct": 17.39,
+   "lift": 1.753
+  },
+  {
+   "antecedent": "Women - Dresses",
+   "recommended": "Women - Intimates",
+   "supportCount": 179,
+   "confidencePct": 14.09,
+   "lift": 1.421
+  },
+  {
+   "antecedent": "Women - Socks & Hosiery",
+   "recommended": "Women - Intimates",
+   "supportCount": 132,
+   "confidencePct": 13.95,
+   "lift": 1.407
+  },
+  {
+   "antecedent": "Women - Maternity",
+   "recommended": "Women - Intimates",
+   "supportCount": 171,
+   "confidencePct": 13.58,
+   "lift": 1.369
+  },
+  {
+   "antecedent": "Women - Blazers & Jackets",
+   "recommended": "Women - Intimates",
+   "supportCount": 103,
+   "confidencePct": 13.57,
+   "lift": 1.368
+  },
+  {
+   "antecedent": "Women - Jumpsuits & Rompers",
+   "recommended": "Women - Intimates",
+   "supportCount": 29,
+   "confidencePct": 13.3,
+   "lift": 1.341
+  },
+  {
+   "antecedent": "Women - Jeans",
+   "recommended": "Women - Intimates",
+   "supportCount": 157,
+   "confidencePct": 12.82,
+   "lift": 1.292
+  },
+  {
+   "antecedent": "Women - Outerwear & Coats",
+   "recommended": "Women - Intimates",
+   "supportCount": 103,
+   "confidencePct": 12.48,
+   "lift": 1.258
+  },
+  {
+   "antecedent": "Women - Tops & Tees",
+   "recommended": "Women - Intimates",
+   "supportCount": 129,
+   "confidencePct": 12.38,
+   "lift": 1.248
+  },
+  {
+   "antecedent": "Women - Pants & Capris",
+   "recommended": "Women - Intimates",
+   "supportCount": 106,
+   "confidencePct": 12.18,
+   "lift": 1.228
+  },
+  {
+   "antecedent": "Women - Active",
+   "recommended": "Women - Intimates",
+   "supportCount": 116,
+   "confidencePct": 12.13,
+   "lift": 1.223
+  },
+  {
+   "antecedent": "Women - Sweaters",
+   "recommended": "Women - Intimates",
+   "supportCount": 125,
+   "confidencePct": 11.95,
+   "lift": 1.205
+  },
+  {
+   "antecedent": "Women - Fashion Hoodies & Sweatshirts",
+   "recommended": "Women - Intimates",
+   "supportCount": 148,
+   "confidencePct": 11.84,
+   "lift": 1.194
+  },
+  {
+   "antecedent": "Women - Skirts",
+   "recommended": "Women - Intimates",
+   "supportCount": 62,
+   "confidencePct": 11.83,
+   "lift": 1.193
+  },
+  {
+   "antecedent": "Women - Swim",
+   "recommended": "Women - Intimates",
+   "supportCount": 149,
+   "confidencePct": 11.79,
+   "lift": 1.188
+  }
+ ],
+ "recommendations": [
+  {
+   "bought": "Women - Suits",
+   "recommend": "Women - Intimates",
+   "confidencePct": 17.39,
+   "lift": 1.753,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Dresses",
+   "recommend": "Women - Intimates",
+   "confidencePct": 14.09,
+   "lift": 1.421,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Socks & Hosiery",
+   "recommend": "Women - Intimates",
+   "confidencePct": 13.95,
+   "lift": 1.407,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Maternity",
+   "recommend": "Women - Intimates",
+   "confidencePct": 13.58,
+   "lift": 1.369,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Blazers & Jackets",
+   "recommend": "Women - Intimates",
+   "confidencePct": 13.57,
+   "lift": 1.368,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Jumpsuits & Rompers",
+   "recommend": "Women - Intimates",
+   "confidencePct": 13.3,
+   "lift": 1.341,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Jeans",
+   "recommend": "Women - Intimates",
+   "confidencePct": 12.82,
+   "lift": 1.292,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Outerwear & Coats",
+   "recommend": "Women - Intimates",
+   "confidencePct": 12.48,
+   "lift": 1.258,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Tops & Tees",
+   "recommend": "Women - Intimates",
+   "confidencePct": 12.38,
+   "lift": 1.248,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Pants & Capris",
+   "recommend": "Women - Intimates",
+   "confidencePct": 12.18,
+   "lift": 1.228,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Active",
+   "recommend": "Women - Intimates",
+   "confidencePct": 12.13,
+   "lift": 1.223,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Sweaters",
+   "recommend": "Women - Intimates",
+   "confidencePct": 11.95,
+   "lift": 1.205,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Fashion Hoodies & Sweatshirts",
+   "recommend": "Women - Intimates",
+   "confidencePct": 11.84,
+   "lift": 1.194,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Skirts",
+   "recommend": "Women - Intimates",
+   "confidencePct": 11.83,
+   "lift": 1.193,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Swim",
+   "recommend": "Women - Intimates",
+   "confidencePct": 11.79,
+   "lift": 1.188,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  }
+ ],
+ "notes": [
+  "Estimated gross profit = completed revenue - completed item cost.",
+  "Returned revenue is not profit; it is the value of returned items.",
+  "Category association rules use basket co-occurrence across completed orders."
+ ]
+}

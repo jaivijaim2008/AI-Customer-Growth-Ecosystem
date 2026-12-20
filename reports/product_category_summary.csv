@@ -1,0 +1,37 @@
+department,category,product_count,average_price,median_price,minimum_price,maximum_price,product_percentage
+Women,Intimates,2363,33.71,28.0,1.75,903.0,8.11
+Men,Jeans,1117,101.16,77.95,9.99,389.0,3.84
+Men,Underwear,1088,27.16,25.0,5.99,283.34,3.74
+Men,Tops & Tees,1084,42.25,33.95,5.0,268.0,3.72
+Men,Pants,1041,59.81,49.99,9.99,293.33,3.57
+Men,Sweaters,999,77.59,59.99,9.0,349.98,3.43
+Men,Fashion Hoodies & Sweatshirts,971,58.32,51.95,10.43,903.0,3.33
+Women,Dresses,955,84.2,59.0,7.99,498.0,3.28
+Men,Sleep & Lounge,941,50.16,36.88,6.99,399.95,3.23
+Men,Shorts,939,50.14,44.45,7.9,999.0,3.22
+Men,Swim,906,50.09,49.5,12.9,274.99,3.11
+Men,Socks,905,20.42,15.08,2.99,903.0,3.11
+Women,Maternity,898,50.8,39.98,1.98,275.0,3.08
+Women,Fashion Hoodies & Sweatshirts,895,49.14,44.5,8.88,288.0,3.07
+Women,Swim,892,65.66,53.55,5.95,288.0,3.06
+Women,Jeans,882,93.66,79.0,12.0,326.0,3.03
+Women,Sleep & Lounge,830,48.15,37.95,2.99,360.0,2.85
+Men,Outerwear & Coats,828,149.27,109.99,11.99,999.0,2.84
+Women,Shorts,826,40.8,32.0,4.99,246.0,2.84
+Men,Accessories,820,41.68,24.99,1.5,296.45,2.82
+Women,Tops & Tees,784,40.08,29.73,3.11,285.0,2.69
+Women,Plus,758,38.43,24.99,1.82,903.0,2.6
+Men,Active,753,47.63,35.0,5.0,903.0,2.59
+Men,Suits & Sport Coats,739,126.56,99.5,9.99,698.0,2.54
+Women,Accessories,739,43.55,22.99,0.02,299.0,2.54
+Women,Sweaters,738,72.24,54.0,5.99,588.0,2.53
+Women,Active,679,53.93,32.98,1.95,903.0,2.33
+Women,Socks & Hosiery,666,16.76,14.0,1.95,159.95,2.29
+Women,Pants & Capris,613,54.71,40.0,7.92,895.0,2.11
+Women,Outerwear & Coats,592,141.47,105.56,10.51,903.0,2.03
+Women,Leggings,564,27.15,16.95,4.99,528.81,1.94
+Women,Blazers & Jackets,561,92.6,59.99,7.68,698.0,1.93
+Women,Skirts,367,52.33,36.99,6.49,598.0,1.26
+Women,Suits,188,116.16,122.71,13.99,239.72,0.65
+Women,Jumpsuits & Rompers,162,45.42,24.94,8.74,550.0,0.56
+Women,Clothing Sets,37,84.84,70.0,19.99,199.95,0.13

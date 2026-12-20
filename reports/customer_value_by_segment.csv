@@ -1,0 +1,3 @@
+cluster,customer_segment_status,customers,total_historical_value,average_value,median_value,average_frequency,average_order_value,repeat_customers,historical_value_share_pct,repeat_customer_share_pct
+0,Clustered buyer,45668,3723394.63,81.53,54.5,1.01,81.34,533,45.76,1.17
+1,Clustered buyer,20420,4414179.01,216.17,173.0,2.34,98.58,19892,54.24,97.41

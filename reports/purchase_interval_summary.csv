@@ -1,0 +1,6 @@
+metric,value
+repeat_order_intervals,25628.0
+mean_days_between_orders,425.74
+median_days_between_orders,277.18
+p75_days_between_orders,612.31
+p90_days_between_orders,1048.66

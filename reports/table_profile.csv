@@ -1,0 +1,9 @@
+table,rows,columns,missing_cells,duplicate_rows,null_key_rows,duplicate_key_rows
+customer_event_features,80140,8,0,0,0,0
+customers,100000,8,0,0,0,0
+distribution_centers,10,4,0,0,0,0
+events_daily_summary,81929,8,0,0,0,0
+inventory_items,492061,6,309766,0,0,0
+order_items,182295,11,346368,0,0,0
+orders,125489,8,238206,0,0,0
+products,29120,8,26,0,0,0

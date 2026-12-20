@@ -1,0 +1,4 @@
+transition,sessions_with_timing,mean_minutes,median_minutes,p75_minutes,p90_minutes
+product_to_cart,423958,9.21,4.0,17.0,24.0
+cart_to_purchase,179821,1486.66,5.03,2888.93,5762.92
+product_to_purchase,179821,1488.17,6.43,2890.53,5764.15

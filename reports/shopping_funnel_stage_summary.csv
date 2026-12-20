@@ -1,0 +1,7 @@
+event_type,total_events,unique_sessions,percentage_of_all_sessions
+home,87724,87724,12.86
+department,595961,431517,63.24
+product,846739,682295,100.0
+cart,597211,432767,63.43
+purchase,180802,180802,26.5
+cancel,125488,125488,18.39

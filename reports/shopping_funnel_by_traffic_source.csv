@@ -1,0 +1,6 @@
+traffic_source,total_sessions,sessions_with_product,sessions_with_cart,sessions_with_purchase,ordered_product_then_cart,ordered_product_cart_purchase,product_to_cart_conversion_pct,cart_to_purchase_conversion_pct,product_to_purchase_conversion_pct,purchase_session_share_pct
+Email,306176,306176,194155,81255,190123,80812,62.1,42.51,26.39,26.54
+Adwords,204495,204495,130008,54278,127434,53983,62.32,42.36,26.4,26.54
+YouTube,68900,68900,43565,18221,42660,18132,61.92,42.5,26.32,26.45
+Facebook,68502,68502,43471,18078,42617,17974,62.21,42.18,26.24,26.39
+Organic,34222,34222,21568,8970,21124,8920,61.73,42.23,26.07,26.21

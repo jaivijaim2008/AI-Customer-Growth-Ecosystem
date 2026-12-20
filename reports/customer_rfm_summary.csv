@@ -1,0 +1,2 @@
+snapshot_date,total_customers,customers_with_purchases,customers_without_purchases,total_retained_sales,total_returned_value,average_recency_days,average_frequency
+2026-12-20 00:00:00+00:00,100000,66088,33912,8137573.648248967,1102026.181117773,623.934087882823,1.421907154097567

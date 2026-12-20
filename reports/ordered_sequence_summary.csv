@@ -1,0 +1,8 @@
+session_origin,sequence_type,sequence_count,average_events,median_duration_minutes,purchase_sequences,cancellation_sequences,share_within_origin_pct
+anonymous,cancelled_browsing,125488,3.0,29.0,0,125488,25.1
+anonymous,viewed_product,125290,1.0,0.0,0,0,25.06
+anonymous,abandoned_cart,124984,3.0,29.0,0,0,25.0
+anonymous,viewed_department,124238,2.0,14.0,0,0,24.85
+identified,multi_item_sequence,93136,9.21,2890.98,93136,0,51.09
+identified,single_item_sequence,87724,5.0,5.98,87724,0,48.12
+identified,other_sequence,1435,8.34,10.03,0,0,0.79

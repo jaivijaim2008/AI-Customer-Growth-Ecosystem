@@ -1,0 +1,81 @@
+sequence_type,event_path,session_count,average_events,median_duration_minutes,purchase_sessions
+single_item_style,home -> department -> product -> cart -> purchase,86757,5.0,6.0,86757
+multi_item_style,department -> product -> cart -> department -> product -> cart -> purchase,48740,7.0,2888.87,48740
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,24346,13.0,2897.67,24346
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,18113,10.0,2893.5,18113
+multi_item_style,department -> product -> cart -> department -> product -> cart,732,6.0,7.5,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart,406,12.0,16.36,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart,328,9.0,11.99,0
+multi_item_style,department -> home -> product -> cart -> purchase,251,5.0,4.4,251
+single_item_style,home -> department -> cart -> product -> purchase,239,5.0,4.72,239
+single_item_style,home -> department -> product -> purchase -> cart,238,5.0,4.4,238
+single_item_style,home -> product -> department -> cart -> purchase,233,5.0,4.48,233
+multi_item_style,department -> product -> cart -> department -> cart -> product -> purchase,156,7.0,2887.2,156
+other_identified_sequence,product -> department -> cart -> department -> product -> cart -> purchase,145,7.0,2889.3,145
+multi_item_style,department -> cart -> product -> department -> product -> cart -> purchase,133,7.0,2889.18,133
+multi_item_style,department -> product -> department -> cart -> product -> cart -> purchase,128,7.0,2889.6,128
+multi_item_style,department -> product -> cart -> product -> department -> cart -> purchase,123,7.0,2887.6,123
+multi_item_style,department -> product -> department -> cart -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,82,13.0,2897.81,82
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> product -> department -> cart -> purchase,75,13.0,2897.07,75
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> department -> cart -> product -> cart -> purchase,74,13.0,2891.72,74
+multi_item_style,department -> product -> cart -> department -> product -> department -> cart -> product -> cart -> department -> product -> cart -> purchase,72,13.0,2896.27,72
+multi_item_style,department -> product -> cart -> department -> cart -> product -> department -> product -> cart -> department -> product -> cart -> purchase,70,13.0,2897.32,70
+multi_item_style,department -> product -> department -> cart -> product -> cart -> department -> product -> cart -> purchase,64,10.0,2896.68,64
+multi_item_style,department -> product -> cart -> department -> product -> cart -> product -> department -> cart -> department -> product -> cart -> purchase,63,13.0,2895.62,63
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> cart -> product -> department -> product -> cart -> purchase,62,13.0,2891.93,62
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> cart -> product -> purchase,59,13.0,4331.63,59
+multi_item_style,department -> product -> cart -> department -> product -> cart -> product -> department -> cart -> purchase,59,10.0,2893.38,59
+multi_item_style,department -> product -> cart -> product -> department -> cart -> department -> product -> cart -> purchase,58,10.0,2891.99,58
+multi_item_style,department -> cart -> product -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,58,13.0,2900.39,58
+other_identified_sequence,product -> department -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,56,10.0,2890.85,56
+multi_item_style,department -> product -> cart -> product -> department -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,54,13.0,2894.66,54
+other_identified_sequence,product -> department -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,48,13.0,2896.93,48
+multi_item_style,department -> cart -> product -> department -> product -> cart -> department -> product -> cart -> purchase,46,10.0,1452.22,46
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> cart -> product -> purchase,46,10.0,2172.72,46
+multi_item_style,department -> product -> cart -> department -> cart -> product -> department -> product -> cart -> purchase,46,10.0,2890.11,46
+multi_item_style,department -> product -> cart -> department -> product -> department -> cart -> product -> cart -> purchase,41,10.0,2893.37,41
+multi_item_style,department -> product -> cart -> department -> product -> purchase -> cart,26,7.0,7.93,26
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> product -> purchase -> cart,12,13.0,16.47,12
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> purchase -> cart,4,10.0,12.7,4
+other_identified_sequence,product -> department -> cart -> department -> product -> cart,3,6.0,5.43,0
+multi_item_style,department -> product -> cart -> product -> department -> cart,3,6.0,7.65,0
+multi_item_style,department -> cart -> product -> department -> product -> cart -> department -> product -> cart,3,9.0,10.5,0
+multi_item_style,department -> product -> cart -> product -> department -> cart -> department -> product -> cart -> department -> product -> cart,2,12.0,19.41,0
+multi_item_style,department -> cart -> product -> department -> product -> cart -> department -> product -> cart -> department -> product -> cart,2,12.0,15.4,0
+multi_item_style,department -> home -> cart -> product -> purchase,2,5.0,3.52,2
+multi_item_style,department -> product -> cart -> department -> cart -> product -> department -> product -> cart -> department -> product -> cart,2,12.0,17.27,0
+multi_item_style,department -> cart -> product -> department -> product -> cart,1,6.0,4.15,0
+multi_item_style,department -> cart -> department -> product -> product -> cart -> purchase,1,7.0,4326.05,1
+multi_item_style,department -> cart -> product -> department -> product -> department -> cart -> product -> cart -> department -> product -> cart -> purchase,1,13.0,1452.93,1
+multi_item_style,department -> product -> cart -> department -> cart -> product -> department -> product -> cart,1,9.0,9.25,0
+multi_item_style,department -> product -> cart -> department -> cart -> product,1,6.0,7.2,0
+multi_item_style,department -> department -> product -> cart -> product -> cart -> department -> product -> cart,1,9.0,11.03,0
+multi_item_style,department -> department -> product -> cart -> product -> cart -> purchase,1,7.0,1445.38,1
+multi_item_style,department -> department -> cart -> product -> product -> cart -> purchase,1,7.0,5.8,1
+multi_item_style,department -> cart -> product -> product -> department -> cart -> department -> product -> cart -> department -> product -> cart -> purchase,1,13.0,4337.9,1
+multi_item_style,department -> product -> cart -> department -> product -> department -> cart -> product -> department -> cart -> product -> cart -> purchase,1,13.0,4333.15,1
+multi_item_style,department -> product -> cart -> department -> product -> department -> product -> cart -> cart -> department -> product -> cart -> purchase,1,13.0,4338.4,1
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> cart -> product,1,9.0,11.13,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> cart -> department -> product -> product -> cart -> purchase,1,13.0,5775.68,1
+multi_item_style,department -> product -> cart -> department -> cart -> product -> department -> product -> department -> cart -> product -> cart -> purchase,1,13.0,1455.88,1
+multi_item_style,department -> product -> cart -> department -> product -> department -> cart -> product -> cart -> department -> product -> cart,1,12.0,14.97,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> product -> department -> cart,1,9.0,10.25,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> product -> department -> cart -> department -> product -> cart,1,12.0,15.27,0
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> cart -> product -> department -> purchase,1,13.0,4334.72,1
+multi_item_style,department -> product -> cart -> department -> product -> cart -> department -> product -> cart -> department -> cart -> product,1,12.0,12.53,0
+multi_item_style,department -> product -> cart -> department -> product -> product -> cart -> department -> cart -> purchase,1,10.0,5768.87,1
+other_identified_sequence,cart -> product -> department -> department -> product -> cart -> purchase,1,7.0,5764.25,1
+multi_item_style,department -> product -> department -> cart -> product -> cart -> department -> product -> cart,1,9.0,11.03,0
+multi_item_style,department -> product -> home -> cart -> purchase,1,5.0,3.78,1
+multi_item_style,department -> product -> department -> cart -> cart -> product -> purchase,1,7.0,2886.35,1
+multi_item_style,department -> product -> cart -> product -> department -> cart -> product -> department -> cart -> purchase,1,10.0,1451.62,1
+multi_item_style,department -> product -> cart -> product -> department -> cart -> department -> product -> department -> cart -> product -> cart -> purchase,1,13.0,1454.62,1
+multi_item_style,department -> product -> department -> cart -> product -> cart -> department -> product -> cart -> department -> product -> cart,1,12.0,12.08,0
+other_identified_sequence,product -> department -> cart -> product -> department -> cart -> department -> product -> cart -> purchase,1,10.0,4329.48,1
+other_identified_sequence,product -> department -> cart -> department -> product -> cart -> department -> product -> cart -> product -> department -> cart -> purchase,1,13.0,2891.17,1
+other_identified_sequence,product -> department -> cart -> department -> cart -> product -> purchase,1,7.0,1447.95,1
+other_identified_sequence,product -> department -> cart -> department -> product -> cart -> department -> product -> cart,1,9.0,13.23,0
+single_item_style,home -> department -> cart -> purchase -> product,1,5.0,2.67,1
+single_item_style,home -> cart -> product -> department -> purchase,1,5.0,4.05,1
+other_identified_sequence,product -> department -> cart -> product -> department -> cart -> purchase,1,7.0,4325.63,1
+single_item_style,home -> department -> purchase -> product -> cart,1,5.0,1.63,1

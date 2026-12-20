@@ -1,0 +1,145 @@
+{
+ "generatedAt": "2026-12-19T19:15:36.844064+00:00",
+ "dataStart": "2019-01-06",
+ "dataEnd": "2026-12-18",
+ "snapshotDate": "2026-12-20",
+ "forecastHorizon": "2027-01 to 2027-06",
+ "sources": {
+  "orders": "data/processed/orders.parquet",
+  "orderItems": "data/processed/order_items.parquet",
+  "dailySales": "data/processed/daily_sales.parquet",
+  "customers": "data/processed/customers.parquet",
+  "customerSegments": "data/processed/customer_segments.parquet",
+  "historicalValue": "data/processed/customer_historical_value_profiles.parquet",
+  "clvSnapshots": "data/processed/clv_training_snapshots.parquet",
+  "forecast": "reports/monthly_sales_forecast_next_6_months.csv",
+  "models": "reports/predictive_clv_model_metrics.csv"
+ },
+ "notes": [
+  "Revenue is gross completed item value. Returned revenue is subtracted to get net revenue.",
+  "The December 2026 month is partial (18 recorded days) and is excluded from trend comparisons.",
+  "Anonymous website sessions are synthetic; identified order sequences come from real order events.",
+  "Predictive CLV is experimental 12-month expected sales, not proven lifetime profitability.",
+  "Estimated gross profit uses product cost and sale price, not accounting profit."
+ ],
+ "funnel": {
+  "stages": [
+   {
+    "event": "Home",
+    "events": 87724,
+    "sessions": 87724,
+    "pct": 12.86
+   },
+   {
+    "event": "Department",
+    "events": 595961,
+    "sessions": 431517,
+    "pct": 63.24
+   },
+   {
+    "event": "Product",
+    "events": 846739,
+    "sessions": 682295,
+    "pct": 100.0
+   },
+   {
+    "event": "Cart",
+    "events": 597211,
+    "sessions": 432767,
+    "pct": 63.43
+   },
+   {
+    "event": "Purchase",
+    "events": 180802,
+    "sessions": 180802,
+    "pct": 26.5
+   },
+   {
+    "event": "Cancel",
+    "events": 125488,
+    "sessions": 125488,
+    "pct": 18.39
+   }
+  ],
+  "bySource": [
+   {
+    "source": "Email",
+    "sessions": 306176,
+    "purchaseSessions": 81255,
+    "productToCart": 62.1,
+    "cartToPurchase": 42.51,
+    "productToPurchase": 26.39
+   },
+   {
+    "source": "Adwords",
+    "sessions": 204495,
+    "purchaseSessions": 54278,
+    "productToCart": 62.32,
+    "cartToPurchase": 42.36,
+    "productToPurchase": 26.4
+   },
+   {
+    "source": "YouTube",
+    "sessions": 68900,
+    "purchaseSessions": 18221,
+    "productToCart": 61.92,
+    "cartToPurchase": 42.5,
+    "productToPurchase": 26.32
+   },
+   {
+    "source": "Facebook",
+    "sessions": 68502,
+    "purchaseSessions": 18078,
+    "productToCart": 62.21,
+    "cartToPurchase": 42.18,
+    "productToPurchase": 26.24
+   },
+   {
+    "source": "Organic",
+    "sessions": 34222,
+    "purchaseSessions": 8970,
+    "productToCart": 61.73,
+    "cartToPurchase": 42.23,
+    "productToPurchase": 26.07
+   }
+  ]
+ },
+ "dataset": {
+  "customers": 100000,
+  "orders": 125489,
+  "orderItems": 182295,
+  "products": 29120,
+  "days": 2904,
+  "syntheticSessions": 500000,
+  "syntheticEvents": 1125182,
+  "identifiedSessions": 182295,
+  "identifiedEvents": 1308743
+ },
+ "kmeans": [
+  {
+   "k": 2,
+   "silhouette_score": 0.40589895084508454,
+   "inertia": 123272.22723494841
+  },
+  {
+   "k": 3,
+   "silhouette_score": 0.4007749536952,
+   "inertia": 91950.06521243557
+  },
+  {
+   "k": 4,
+   "silhouette_score": 0.35559812302587546,
+   "inertia": 69241.02707063379
+  },
+  {
+   "k": 5,
+   "silhouette_score": 0.35511022541101794,
+   "inertia": 58859.059515968314
+  },
+  {
+   "k": 6,
+   "silhouette_score": 0.36705614634555783,
+   "inertia": 51795.94039904666
+  }
+ ]
+}

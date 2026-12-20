@@ -1,0 +1,62 @@
+table,column,data_type,null_count,null_percentage
+customer_event_features,user_id,Int64,0,0.0
+customer_event_features,total_events,Int64,0,0.0
+customer_event_features,total_sessions,Int64,0,0.0
+customer_event_features,product_views,Int64,0,0.0
+customer_event_features,cart_events,Int64,0,0.0
+customer_event_features,purchase_events,Int64,0,0.0
+customer_event_features,future_event_count,Int64,0,0.0
+customer_event_features,last_activity_at,"datetime64[us, UTC]",0,0.0
+customers,customer_id,Int64,0,0.0
+customers,age,Int64,0,0.0
+customers,gender,str,0,0.0
+customers,city,str,0,0.0
+customers,state,str,0,0.0
+customers,country,str,0,0.0
+customers,traffic_source,str,0,0.0
+customers,created_at,"datetime64[us, UTC]",0,0.0
+distribution_centers,distribution_center_id,Int64,0,0.0
+distribution_centers,name,str,0,0.0
+distribution_centers,latitude,float64,0,0.0
+distribution_centers,longitude,float64,0,0.0
+events_daily_summary,activity_date,dbdate,0,0.0
+events_daily_summary,event_type,str,0,0.0
+events_daily_summary,traffic_source,str,0,0.0
+events_daily_summary,event_count,Int64,0,0.0
+events_daily_summary,unique_sessions,Int64,0,0.0
+events_daily_summary,identified_users,Int64,0,0.0
+events_daily_summary,anonymous_events,Int64,0,0.0
+events_daily_summary,future_dated_events,Int64,0,0.0
+inventory_items,inventory_item_id,Int64,0,0.0
+inventory_items,product_id,Int64,0,0.0
+inventory_items,created_at,"datetime64[us, UTC]",0,0.0
+inventory_items,sold_at,"datetime64[us, UTC]",309766,62.953
+inventory_items,cost,float64,0,0.0
+inventory_items,product_distribution_center_id,Int64,0,0.0
+order_items,order_item_id,Int64,0,0.0
+order_items,order_id,Int64,0,0.0
+order_items,user_id,Int64,0,0.0
+order_items,product_id,Int64,0,0.0
+order_items,inventory_item_id,Int64,0,0.0
+order_items,status,str,0,0.0
+order_items,created_at,"datetime64[us, UTC]",0,0.0
+order_items,shipped_at,"datetime64[us, UTC]",63839,35.02
+order_items,delivered_at,"datetime64[us, UTC]",118698,65.113
+order_items,returned_at,"datetime64[us, UTC]",163831,89.871
+order_items,sale_price,float64,0,0.0
+orders,order_id,Int64,0,0.0
+orders,user_id,Int64,0,0.0
+orders,status,str,0,0.0
+orders,created_at,"datetime64[us, UTC]",0,0.0
+orders,shipped_at,"datetime64[us, UTC]",43853,34.946
+orders,delivered_at,"datetime64[us, UTC]",81582,65.011
+orders,returned_at,"datetime64[us, UTC]",112771,89.865
+orders,num_of_item,Int64,0,0.0
+products,product_id,Int64,0,0.0
+products,cost,float64,0,0.0
+products,category,str,0,0.0
+products,name,str,2,0.007
+products,brand,str,24,0.082
+products,retail_price,float64,0,0.0
+products,department,str,0,0.0
+products,distribution_center_id,Int64,0,0.0

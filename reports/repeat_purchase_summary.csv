@@ -1,0 +1,7 @@
+metric,value
+qualifying_customers,62520.0
+one_time_customers,43616.0
+repeat_customers,18904.0
+repeat_purchase_rate_pct,30.24
+average_orders_per_customer,1.41
+median_orders_per_customer,1.0

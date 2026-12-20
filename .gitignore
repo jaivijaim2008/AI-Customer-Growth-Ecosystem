@@ -1,0 +1,53 @@
+# Dependencies & build output
+node_modules/
+web/node_modules/
+.next/
+web/.next/
+.vercel/
+web/.vercel/
+out/
+dist/
+*.tsbuildinfo
+
+# Environment variables & secrets (never commit!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production
+.env.production.local
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw datasets (exceeds GitHub 100 MiB limit; kept locally)
+/data/raw/
+/data/processed/
+/models/
+
+# Duplicate / unoptimized 3D backups (kept locally; web/public/models/optimized/ is deployed)
+/public/models/
+/web/public/models copy/
+/web/public/models/*.glb
+!/web/public/models/optimized/
+!/web/public/models/optimized/*.glb
+
+# Keep example env template tracked
+!.env.example
+!web/.env.example

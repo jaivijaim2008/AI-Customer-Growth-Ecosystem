@@ -1,0 +1,4 @@
+sequence_type,sessions,mean_duration_minutes,median_duration_minutes,p90_duration_minutes,purchase_sequences
+multi_item_style,94567,2820.6,2890.48,5771.1,93078
+other,258,2962.69,2890.08,5768.8,254
+single_item_style,87470,5.98,5.98,8.23,87470

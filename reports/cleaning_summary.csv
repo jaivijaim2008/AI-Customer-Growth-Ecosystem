@@ -1,0 +1,8 @@
+table,rows_before,rows_after,columns_after,missing_cells,duplicate_keys,null_keys
+customers,100000,100000,9,0,0,0
+orders,125489,125489,12,238206,0,0
+order_items,182295,182295,15,346368,0,0
+products,29120,29120,12,26,0,0
+inventory_items,492061,492061,9,309766,0,0
+distribution_centers,10,10,4,0,0,0
+customer_event_features,80140,80140,9,0,0,0

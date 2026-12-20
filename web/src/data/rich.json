@@ -1,0 +1,8716 @@
+{
+ "countries": [
+  "Australia",
+  "Belgium",
+  "Brasil",
+  "China",
+  "Colombia",
+  "Deutschland",
+  "Espa\u00f1a",
+  "France",
+  "Germany",
+  "Japan",
+  "Poland",
+  "South Korea",
+  "Spain",
+  "United Kingdom",
+  "United States"
+ ],
+ "sources": [
+  "Display",
+  "Email",
+  "Facebook",
+  "Organic",
+  "Search"
+ ],
+ "customerCube": [
+  {
+   "cluster": 0,
+   "country": "Australia",
+   "source": "Display",
+   "buyers": 53,
+   "repeatBuyers": 2,
+   "totalValue": 6200.3,
+   "sumRecency": 41352.0,
+   "sumFrequency": 55.0,
+   "sumMonetary": 6200.3
+  },
+  {
+   "cluster": 0,
+   "country": "Australia",
+   "source": "Email",
+   "buyers": 45,
+   "repeatBuyers": 1,
+   "totalValue": 4463.91,
+   "sumRecency": 37259.0,
+   "sumFrequency": 46.0,
+   "sumMonetary": 4463.91
+  },
+  {
+   "cluster": 0,
+   "country": "Australia",
+   "source": "Facebook",
+   "buyers": 54,
+   "repeatBuyers": 1,
+   "totalValue": 5075.37,
+   "sumRecency": 40630.0,
+   "sumFrequency": 55.0,
+   "sumMonetary": 5075.37
+  },
+  {
+   "cluster": 0,
+   "country": "Australia",
+   "source": "Organic",
+   "buyers": 161,
+   "repeatBuyers": 0,
+   "totalValue": 11917.64,
+   "sumRecency": 111890.0,
+   "sumFrequency": 161.0,
+   "sumMonetary": 11917.64
+  },
+  {
+   "cluster": 0,
+   "country": "Australia",
+   "source": "Search",
+   "buyers": 719,
+   "repeatBuyers": 14,
+   "totalValue": 58638.82,
+   "sumRecency": 537811.0,
+   "sumFrequency": 733.0,
+   "sumMonetary": 58638.82
+  },
+  {
+   "cluster": 0,
+   "country": "Belgium",
+   "source": "Display",
+   "buyers": 19,
+   "repeatBuyers": 0,
+   "totalValue": 1823.82,
+   "sumRecency": 9101.0,
+   "sumFrequency": 19.0,
+   "sumMonetary": 1823.82
+  },
+  {
+   "cluster": 0,
+   "country": "Belgium",
+   "source": "Email",
+   "buyers": 29,
+   "repeatBuyers": 1,
+   "totalValue": 2245.45,
+   "sumRecency": 22261.0,
+   "sumFrequency": 30.0,
+   "sumMonetary": 2245.45
+  },
+  {
+   "cluster": 0,
+   "country": "Belgium",
+   "source": "Facebook",
+   "buyers": 34,
+   "repeatBuyers": 1,
+   "totalValue": 3312.39,
+   "sumRecency": 26661.0,
+   "sumFrequency": 35.0,
+   "sumMonetary": 3312.39
+  },
+  {
+   "cluster": 0,
+   "country": "Belgium",
+   "source": "Organic",
+   "buyers": 84,
+   "repeatBuyers": 2,
+   "totalValue": 6392.3,
+   "sumRecency": 63808.0,
+   "sumFrequency": 86.0,
+   "sumMonetary": 6392.3
+  },
+  {
+   "cluster": 0,
+   "country": "Belgium",
+   "source": "Search",
+   "buyers": 388,
+   "repeatBuyers": 1,
+   "totalValue": 31171.11,
+   "sumRecency": 290917.0,
+   "sumFrequency": 389.0,
+   "sumMonetary": 31171.11
+  },
+  {
+   "cluster": 0,
+   "country": "Brasil",
+   "source": "Display",
+   "buyers": 274,
+   "repeatBuyers": 5,
+   "totalValue": 22516.36,
+   "sumRecency": 197745.0,
+   "sumFrequency": 279.0,
+   "sumMonetary": 22516.36
+  },
+  {
+   "cluster": 0,
+   "country": "Brasil",
+   "source": "Email",
+   "buyers": 350,
+   "repeatBuyers": 6,
+   "totalValue": 30337.41,
+   "sumRecency": 225068.0,
+   "sumFrequency": 356.0,
+   "sumMonetary": 30337.41
+  },
+  {
+   "cluster": 0,
+   "country": "Brasil",
+   "source": "Facebook",
+   "buyers": 386,
+   "repeatBuyers": 5,
+   "totalValue": 31055.97,
+   "sumRecency": 285058.0,
+   "sumFrequency": 391.0,
+   "sumMonetary": 31055.97
+  },
+  {
+   "cluster": 0,
+   "country": "Brasil",
+   "source": "Organic",
+   "buyers": 976,
+   "repeatBuyers": 6,
+   "totalValue": 77468.26,
+   "sumRecency": 701590.0,
+   "sumFrequency": 982.0,
+   "sumMonetary": 77468.26
+  },
+  {
+   "cluster": 0,
+   "country": "Brasil",
+   "source": "Search",
+   "buyers": 4642,
+   "repeatBuyers": 53,
+   "totalValue": 375450.58,
+   "sumRecency": 3306139.0,
+   "sumFrequency": 4695.0,
+   "sumMonetary": 375450.58
+  },
+  {
+   "cluster": 0,
+   "country": "China",
+   "source": "Display",
+   "buyers": 612,
+   "repeatBuyers": 9,
+   "totalValue": 48997.44,
+   "sumRecency": 435028.0,
+   "sumFrequency": 621.0,
+   "sumMonetary": 48997.44
+  },
+  {
+   "cluster": 0,
+   "country": "China",
+   "source": "Email",
+   "buyers": 798,
+   "repeatBuyers": 14,
+   "totalValue": 65379.43,
+   "sumRecency": 580040.0,
+   "sumFrequency": 812.0,
+   "sumMonetary": 65379.43
+  },
+  {
+   "cluster": 0,
+   "country": "China",
+   "source": "Facebook",
+   "buyers": 955,
+   "repeatBuyers": 15,
+   "totalValue": 76108.53,
+   "sumRecency": 707410.0,
+   "sumFrequency": 970.0,
+   "sumMonetary": 76108.53
+  },
+  {
+   "cluster": 0,
+   "country": "China",
+   "source": "Organic",
+   "buyers": 2283,
+   "repeatBuyers": 22,
+   "totalValue": 181863.11,
+   "sumRecency": 1632879.0,
+   "sumFrequency": 2305.0,
+   "sumMonetary": 181863.11
+  },
+  {
+   "cluster": 0,
+   "country": "China",
+   "source": "Search",
+   "buyers": 10763,
+   "repeatBuyers": 139,
+   "totalValue": 878062.39,
+   "sumRecency": 7704137.0,
+   "sumFrequency": 10902.0,
+   "sumMonetary": 878062.39
+  },
+  {
+   "cluster": 0,
+   "country": "Colombia",
+   "source": "Facebook",
+   "buyers": 1,
+   "repeatBuyers": 0,
+   "totalValue": 21.99,
+   "sumRecency": 372.0,
+   "sumFrequency": 1.0,
+   "sumMonetary": 21.99
+  },
+  {
+   "cluster": 0,
+   "country": "Colombia",
+   "source": "Organic",
+   "buyers": 2,
+   "repeatBuyers": 0,
+   "totalValue": 26.91,
+   "sumRecency": 1683.0,
+   "sumFrequency": 2.0,
+   "sumMonetary": 26.91
+  },
+  {
+   "cluster": 0,
+   "country": "Colombia",
+   "source": "Search",
+   "buyers": 4,
+   "repeatBuyers": 1,
+   "totalValue": 298.97,
+   "sumRecency": 3889.0,
+   "sumFrequency": 5.0,
+   "sumMonetary": 298.97
+  },
+  {
+   "cluster": 0,
+   "country": "Deutschland",
+   "source": "Search",
+   "buyers": 2,
+   "repeatBuyers": 0,
+   "totalValue": 56.84,
+   "sumRecency": 2151.0,
+   "sumFrequency": 2.0,
+   "sumMonetary": 56.84
+  },
+  {
+   "cluster": 0,
+   "country": "Espa\u00f1a",
+   "source": "Facebook",
+   "buyers": 1,
+   "repeatBuyers": 0,
+   "totalValue": 89.99,
+   "sumRecency": 3.0,
+   "sumFrequency": 1.0,
+   "sumMonetary": 89.99
+  },
+  {
+   "cluster": 0,
+   "country": "France",
+   "source": "Display",
+   "buyers": 79,
+   "repeatBuyers": 1,
+   "totalValue": 5265.74,
+   "sumRecency": 58944.0,
+   "sumFrequency": 80.0,
+   "sumMonetary": 5265.74
+  },
+  {
+   "cluster": 0,
+   "country": "France",
+   "source": "Email",
+   "buyers": 106,
+   "repeatBuyers": 1,
+   "totalValue": 7737.97,
+   "sumRecency": 77927.0,
+   "sumFrequency": 107.0,
+   "sumMonetary": 7737.97
+  },
+  {
+   "cluster": 0,
+   "country": "France",
+   "source": "Facebook",
+   "buyers": 128,
+   "repeatBuyers": 2,
+   "totalValue": 8955.38,
+   "sumRecency": 100473.0,
+   "sumFrequency": 130.0,
+   "sumMonetary": 8955.38
+  },
+  {
+   "cluster": 0,
+   "country": "France",
+   "source": "Organic",
+   "buyers": 301,
+   "repeatBuyers": 5,
+   "totalValue": 24619.29,
+   "sumRecency": 206835.0,
+   "sumFrequency": 306.0,
+   "sumMonetary": 24619.29
+  },
+  {
+   "cluster": 0,
+   "country": "France",
+   "source": "Search",
+   "buyers": 1488,
+   "repeatBuyers": 12,
+   "totalValue": 126102.66,
+   "sumRecency": 1025293.0,
+   "sumFrequency": 1500.0,
+   "sumMonetary": 126102.66
+  },
+  {
+   "cluster": 0,
+   "country": "Germany",
+   "source": "Display",
+   "buyers": 72,
+   "repeatBuyers": 0,
+   "totalValue": 6108.97,
+   "sumRecency": 54767.0,
+   "sumFrequency": 72.0,
+   "sumMonetary": 6108.97
+  },
+  {
+   "cluster": 0,
+   "country": "Germany",
+   "source": "Email",
+   "buyers": 70,
+   "repeatBuyers": 0,
+   "totalValue": 5239.23,
+   "sumRecency": 43218.0,
+   "sumFrequency": 70.0,
+   "sumMonetary": 5239.23
+  },
+  {
+   "cluster": 0,
+   "country": "Germany",
+   "source": "Facebook",
+   "buyers": 120,
+   "repeatBuyers": 2,
+   "totalValue": 9897.48,
+   "sumRecency": 79747.0,
+   "sumFrequency": 122.0,
+   "sumMonetary": 9897.48
+  },
+  {
+   "cluster": 0,
+   "country": "Germany",
+   "source": "Organic",
+   "buyers": 287,
+   "repeatBuyers": 3,
+   "totalValue": 24259.72,
+   "sumRecency": 217216.0,
+   "sumFrequency": 290.0,
+   "sumMonetary": 24259.72
+  },
+  {
+   "cluster": 0,
+   "country": "Germany",
+   "source": "Search",
+   "buyers": 1341,
+   "repeatBuyers": 19,
+   "totalValue": 113688.66,
+   "sumRecency": 966149.0,
+   "sumFrequency": 1360.0,
+   "sumMonetary": 113688.66
+  },
+  {
+   "cluster": 0,
+   "country": "Japan",
+   "source": "Display",
+   "buyers": 41,
+   "repeatBuyers": 0,
+   "totalValue": 3160.66,
+   "sumRecency": 31726.0,
+   "sumFrequency": 41.0,
+   "sumMonetary": 3160.66
+  },
+  {
+   "cluster": 0,
+   "country": "Japan",
+   "source": "Email",
+   "buyers": 54,
+   "repeatBuyers": 0,
+   "totalValue": 4031.81,
+   "sumRecency": 47763.0,
+   "sumFrequency": 54.0,
+   "sumMonetary": 4031.81
+  },
+  {
+   "cluster": 0,
+   "country": "Japan",
+   "source": "Facebook",
+   "buyers": 64,
+   "repeatBuyers": 1,
+   "totalValue": 5500.1,
+   "sumRecency": 43803.0,
+   "sumFrequency": 65.0,
+   "sumMonetary": 5500.1
+  },
+  {
+   "cluster": 0,
+   "country": "Japan",
+   "source": "Organic",
+   "buyers": 160,
+   "repeatBuyers": 3,
+   "totalValue": 13715.54,
+   "sumRecency": 130602.0,
+   "sumFrequency": 163.0,
+   "sumMonetary": 13715.54
+  },
+  {
+   "cluster": 0,
+   "country": "Japan",
+   "source": "Search",
+   "buyers": 772,
+   "repeatBuyers": 9,
+   "totalValue": 59808.77,
+   "sumRecency": 526808.0,
+   "sumFrequency": 781.0,
+   "sumMonetary": 59808.77
+  },
+  {
+   "cluster": 0,
+   "country": "Poland",
+   "source": "Display",
+   "buyers": 4,
+   "repeatBuyers": 0,
+   "totalValue": 263.46,
+   "sumRecency": 4038.0,
+   "sumFrequency": 4.0,
+   "sumMonetary": 263.46
+  },
+  {
+   "cluster": 0,
+   "country": "Poland",
+   "source": "Email",
+   "buyers": 4,
+   "repeatBuyers": 0,
+   "totalValue": 297.18,
+   "sumRecency": 1626.0,
+   "sumFrequency": 4.0,
+   "sumMonetary": 297.18
+  },
+  {
+   "cluster": 0,
+   "country": "Poland",
+   "source": "Facebook",
+   "buyers": 6,
+   "repeatBuyers": 0,
+   "totalValue": 431.52,
+   "sumRecency": 2608.0,
+   "sumFrequency": 6.0,
+   "sumMonetary": 431.52
+  },
+  {
+   "cluster": 0,
+   "country": "Poland",
+   "source": "Organic",
+   "buyers": 22,
+   "repeatBuyers": 1,
+   "totalValue": 1672.53,
+   "sumRecency": 14345.0,
+   "sumFrequency": 23.0,
+   "sumMonetary": 1672.53
+  },
+  {
+   "cluster": 0,
+   "country": "Poland",
+   "source": "Search",
+   "buyers": 87,
+   "repeatBuyers": 1,
+   "totalValue": 6640.1,
+   "sumRecency": 64815.0,
+   "sumFrequency": 88.0,
+   "sumMonetary": 6640.1
+  },
+  {
+   "cluster": 0,
+   "country": "South Korea",
+   "source": "Display",
+   "buyers": 109,
+   "repeatBuyers": 0,
+   "totalValue": 9710.87,
+   "sumRecency": 77286.0,
+   "sumFrequency": 109.0,
+   "sumMonetary": 9710.87
+  },
+  {
+   "cluster": 0,
+   "country": "South Korea",
+   "source": "Email",
+   "buyers": 135,
+   "repeatBuyers": 1,
+   "totalValue": 10717.61,
+   "sumRecency": 99654.0,
+   "sumFrequency": 136.0,
+   "sumMonetary": 10717.61
+  },
+  {
+   "cluster": 0,
+   "country": "South Korea",
+   "source": "Facebook",
+   "buyers": 146,
+   "repeatBuyers": 1,
+   "totalValue": 11745.09,
+   "sumRecency": 108750.0,
+   "sumFrequency": 147.0,
+   "sumMonetary": 11745.09
+  },
+  {
+   "cluster": 0,
+   "country": "South Korea",
+   "source": "Organic",
+   "buyers": 376,
+   "repeatBuyers": 2,
+   "totalValue": 33634.68,
+   "sumRecency": 285828.0,
+   "sumFrequency": 378.0,
+   "sumMonetary": 33634.68
+  },
+  {
+   "cluster": 0,
+   "country": "South Korea",
+   "source": "Search",
+   "buyers": 1720,
+   "repeatBuyers": 14,
+   "totalValue": 146128.18,
+   "sumRecency": 1217370.0,
+   "sumFrequency": 1734.0,
+   "sumMonetary": 146128.18
+  },
+  {
+   "cluster": 0,
+   "country": "Spain",
+   "source": "Display",
+   "buyers": 75,
+   "repeatBuyers": 2,
+   "totalValue": 5759.33,
+   "sumRecency": 54324.0,
+   "sumFrequency": 77.0,
+   "sumMonetary": 5759.33
+  },
+  {
+   "cluster": 0,
+   "country": "Spain",
+   "source": "Email",
+   "buyers": 104,
+   "repeatBuyers": 0,
+   "totalValue": 9470.88,
+   "sumRecency": 73943.0,
+   "sumFrequency": 104.0,
+   "sumMonetary": 9470.88
+  },
+  {
+   "cluster": 0,
+   "country": "Spain",
+   "source": "Facebook",
+   "buyers": 102,
+   "repeatBuyers": 2,
+   "totalValue": 8297.82,
+   "sumRecency": 64821.0,
+   "sumFrequency": 104.0,
+   "sumMonetary": 8297.82
+  },
+  {
+   "cluster": 0,
+   "country": "Spain",
+   "source": "Organic",
+   "buyers": 243,
+   "repeatBuyers": 1,
+   "totalValue": 22065.51,
+   "sumRecency": 166078.0,
+   "sumFrequency": 244.0,
+   "sumMonetary": 22065.51
+  },
+  {
+   "cluster": 0,
+   "country": "Spain",
+   "source": "Search",
+   "buyers": 1275,
+   "repeatBuyers": 20,
+   "totalValue": 103578.43,
+   "sumRecency": 893059.0,
+   "sumFrequency": 1295.0,
+   "sumMonetary": 103578.43
+  },
+  {
+   "cluster": 0,
+   "country": "United Kingdom",
+   "source": "Display",
+   "buyers": 107,
+   "repeatBuyers": 1,
+   "totalValue": 7912.18,
+   "sumRecency": 68927.0,
+   "sumFrequency": 108.0,
+   "sumMonetary": 7912.18
+  },
+  {
+   "cluster": 0,
+   "country": "United Kingdom",
+   "source": "Email",
+   "buyers": 114,
+   "repeatBuyers": 0,
+   "totalValue": 8852.05,
+   "sumRecency": 80491.0,
+   "sumFrequency": 114.0,
+   "sumMonetary": 8852.05
+  },
+  {
+   "cluster": 0,
+   "country": "United Kingdom",
+   "source": "Facebook",
+   "buyers": 119,
+   "repeatBuyers": 1,
+   "totalValue": 10437.97,
+   "sumRecency": 85759.0,
+   "sumFrequency": 120.0,
+   "sumMonetary": 10437.97
+  },
+  {
+   "cluster": 0,
+   "country": "United Kingdom",
+   "source": "Organic",
+   "buyers": 340,
+   "repeatBuyers": 2,
+   "totalValue": 27902.87,
+   "sumRecency": 227308.0,
+   "sumFrequency": 342.0,
+   "sumMonetary": 27902.87
+  },
+  {
+   "cluster": 0,
+   "country": "United Kingdom",
+   "source": "Search",
+   "buyers": 1480,
+   "repeatBuyers": 14,
+   "totalValue": 120867.16,
+   "sumRecency": 1071360.0,
+   "sumFrequency": 1494.0,
+   "sumMonetary": 120867.16
+  },
+  {
+   "cluster": 0,
+   "country": "United States",
+   "source": "Display",
+   "buyers": 398,
+   "repeatBuyers": 3,
+   "totalValue": 32537.55,
+   "sumRecency": 284778.0,
+   "sumFrequency": 401.0,
+   "sumMonetary": 32537.55
+  },
+  {
+   "cluster": 0,
+   "country": "United States",
+   "source": "Email",
+   "buyers": 506,
+   "repeatBuyers": 4,
+   "totalValue": 41833.89,
+   "sumRecency": 376050.0,
+   "sumFrequency": 510.0,
+   "sumMonetary": 41833.89
+  },
+  {
+   "cluster": 0,
+   "country": "United States",
+   "source": "Facebook",
+   "buyers": 645,
+   "repeatBuyers": 9,
+   "totalValue": 46375.17,
+   "sumRecency": 503318.0,
+   "sumFrequency": 654.0,
+   "sumMonetary": 46375.17
+  },
+  {
+   "cluster": 0,
+   "country": "United States",
+   "source": "Organic",
+   "buyers": 1532,
+   "repeatBuyers": 18,
+   "totalValue": 125216.64,
+   "sumRecency": 1102117.0,
+   "sumFrequency": 1550.0,
+   "sumMonetary": 125216.64
+  },
+  {
+   "cluster": 0,
+   "country": "United States",
+   "source": "Search",
+   "buyers": 7301,
+   "repeatBuyers": 80,
+   "totalValue": 593978.69,
+   "sumRecency": 5279271.0,
+   "sumFrequency": 7381.0,
+   "sumMonetary": 593978.69
+  },
+  {
+   "cluster": 1,
+   "country": "Australia",
+   "source": "Display",
+   "buyers": 15,
+   "repeatBuyers": 13,
+   "totalValue": 4300.25,
+   "sumRecency": 7793.0,
+   "sumFrequency": 34.0,
+   "sumMonetary": 4300.25
+  },
+  {
+   "cluster": 1,
+   "country": "Australia",
+   "source": "Email",
+   "buyers": 26,
+   "repeatBuyers": 26,
+   "totalValue": 6731.24,
+   "sumRecency": 9325.0,
+   "sumFrequency": 64.0,
+   "sumMonetary": 6731.24
+  },
+  {
+   "cluster": 1,
+   "country": "Australia",
+   "source": "Facebook",
+   "buyers": 30,
+   "repeatBuyers": 30,
+   "totalValue": 7527.94,
+   "sumRecency": 11300.0,
+   "sumFrequency": 76.0,
+   "sumMonetary": 7527.94
+  },
+  {
+   "cluster": 1,
+   "country": "Australia",
+   "source": "Organic",
+   "buyers": 60,
+   "repeatBuyers": 60,
+   "totalValue": 12875.59,
+   "sumRecency": 25143.0,
+   "sumFrequency": 147.0,
+   "sumMonetary": 12875.59
+  },
+  {
+   "cluster": 1,
+   "country": "Australia",
+   "source": "Search",
+   "buyers": 331,
+   "repeatBuyers": 320,
+   "totalValue": 74460.29,
+   "sumRecency": 148802.0,
+   "sumFrequency": 764.0,
+   "sumMonetary": 74460.29
+  },
+  {
+   "cluster": 1,
+   "country": "Belgium",
+   "source": "Display",
+   "buyers": 5,
+   "repeatBuyers": 4,
+   "totalValue": 1222.05,
+   "sumRecency": 3871.0,
+   "sumFrequency": 10.0,
+   "sumMonetary": 1222.05
+  },
+  {
+   "cluster": 1,
+   "country": "Belgium",
+   "source": "Email",
+   "buyers": 12,
+   "repeatBuyers": 11,
+   "totalValue": 3641.68,
+   "sumRecency": 6223.0,
+   "sumFrequency": 26.0,
+   "sumMonetary": 3641.68
+  },
+  {
+   "cluster": 1,
+   "country": "Belgium",
+   "source": "Facebook",
+   "buyers": 10,
+   "repeatBuyers": 10,
+   "totalValue": 2452.8,
+   "sumRecency": 5939.0,
+   "sumFrequency": 24.0,
+   "sumMonetary": 2452.8
+  },
+  {
+   "cluster": 1,
+   "country": "Belgium",
+   "source": "Organic",
+   "buyers": 46,
+   "repeatBuyers": 44,
+   "totalValue": 10436.67,
+   "sumRecency": 17959.0,
+   "sumFrequency": 99.0,
+   "sumMonetary": 10436.67
+  },
+  {
+   "cluster": 1,
+   "country": "Belgium",
+   "source": "Search",
+   "buyers": 188,
+   "repeatBuyers": 184,
+   "totalValue": 39020.87,
+   "sumRecency": 77836.0,
+   "sumFrequency": 447.0,
+   "sumMonetary": 39020.87
+  },
+  {
+   "cluster": 1,
+   "country": "Brasil",
+   "source": "Display",
+   "buyers": 102,
+   "repeatBuyers": 98,
+   "totalValue": 20656.97,
+   "sumRecency": 46768.0,
+   "sumFrequency": 235.0,
+   "sumMonetary": 20656.97
+  },
+  {
+   "cluster": 1,
+   "country": "Brasil",
+   "source": "Email",
+   "buyers": 133,
+   "repeatBuyers": 131,
+   "totalValue": 29348.34,
+   "sumRecency": 50327.0,
+   "sumFrequency": 308.0,
+   "sumMonetary": 29348.34
+  },
+  {
+   "cluster": 1,
+   "country": "Brasil",
+   "source": "Facebook",
+   "buyers": 193,
+   "repeatBuyers": 187,
+   "totalValue": 41946.77,
+   "sumRecency": 80588.0,
+   "sumFrequency": 438.0,
+   "sumMonetary": 41946.77
+  },
+  {
+   "cluster": 1,
+   "country": "Brasil",
+   "source": "Organic",
+   "buyers": 412,
+   "repeatBuyers": 400,
+   "totalValue": 88792.24,
+   "sumRecency": 167017.0,
+   "sumFrequency": 966.0,
+   "sumMonetary": 88792.24
+  },
+  {
+   "cluster": 1,
+   "country": "Brasil",
+   "source": "Search",
+   "buyers": 2065,
+   "repeatBuyers": 2017,
+   "totalValue": 433259.56,
+   "sumRecency": 826663.0,
+   "sumFrequency": 4823.0,
+   "sumMonetary": 433259.56
+  },
+  {
+   "cluster": 1,
+   "country": "China",
+   "source": "Display",
+   "buyers": 318,
+   "repeatBuyers": 310,
+   "totalValue": 76471.66,
+   "sumRecency": 132612.0,
+   "sumFrequency": 760.0,
+   "sumMonetary": 76471.66
+  },
+  {
+   "cluster": 1,
+   "country": "China",
+   "source": "Email",
+   "buyers": 310,
+   "repeatBuyers": 302,
+   "totalValue": 66104.08,
+   "sumRecency": 123742.0,
+   "sumFrequency": 719.0,
+   "sumMonetary": 66104.08
+  },
+  {
+   "cluster": 1,
+   "country": "China",
+   "source": "Facebook",
+   "buyers": 455,
+   "repeatBuyers": 448,
+   "totalValue": 97693.28,
+   "sumRecency": 193307.0,
+   "sumFrequency": 1067.0,
+   "sumMonetary": 97693.28
+  },
+  {
+   "cluster": 1,
+   "country": "China",
+   "source": "Organic",
+   "buyers": 1079,
+   "repeatBuyers": 1046,
+   "totalValue": 238574.42,
+   "sumRecency": 445417.0,
+   "sumFrequency": 2531.0,
+   "sumMonetary": 238574.42
+  },
+  {
+   "cluster": 1,
+   "country": "China",
+   "source": "Search",
+   "buyers": 4811,
+   "repeatBuyers": 4688,
+   "totalValue": 1053677.07,
+   "sumRecency": 1929224.0,
+   "sumFrequency": 11249.0,
+   "sumMonetary": 1053677.07
+  },
+  {
+   "cluster": 1,
+   "country": "Colombia",
+   "source": "Facebook",
+   "buyers": 1,
+   "repeatBuyers": 1,
+   "totalValue": 114.2,
+   "sumRecency": 168.0,
+   "sumFrequency": 2.0,
+   "sumMonetary": 114.2
+  },
+  {
+   "cluster": 1,
+   "country": "Colombia",
+   "source": "Organic",
+   "buyers": 2,
+   "repeatBuyers": 2,
+   "totalValue": 442.82,
+   "sumRecency": 1763.0,
+   "sumFrequency": 6.0,
+   "sumMonetary": 442.82
+  },
+  {
+   "cluster": 1,
+   "country": "Colombia",
+   "source": "Search",
+   "buyers": 1,
+   "repeatBuyers": 1,
+   "totalValue": 155.48,
+   "sumRecency": 24.0,
+   "sumFrequency": 3.0,
+   "sumMonetary": 155.48
+  },
+  {
+   "cluster": 1,
+   "country": "Espa\u00f1a",
+   "source": "Organic",
+   "buyers": 1,
+   "repeatBuyers": 1,
+   "totalValue": 249.07,
+   "sumRecency": 1.0,
+   "sumFrequency": 3.0,
+   "sumMonetary": 249.07
+  },
+  {
+   "cluster": 1,
+   "country": "France",
+   "source": "Display",
+   "buyers": 50,
+   "repeatBuyers": 49,
+   "totalValue": 10503.8,
+   "sumRecency": 15489.0,
+   "sumFrequency": 114.0,
+   "sumMonetary": 10503.8
+  },
+  {
+   "cluster": 1,
+   "country": "France",
+   "source": "Email",
+   "buyers": 44,
+   "repeatBuyers": 44,
+   "totalValue": 9723.69,
+   "sumRecency": 20306.0,
+   "sumFrequency": 100.0,
+   "sumMonetary": 9723.69
+  },
+  {
+   "cluster": 1,
+   "country": "France",
+   "source": "Facebook",
+   "buyers": 53,
+   "repeatBuyers": 50,
+   "totalValue": 13058.63,
+   "sumRecency": 20091.0,
+   "sumFrequency": 120.0,
+   "sumMonetary": 13058.63
+  },
+  {
+   "cluster": 1,
+   "country": "France",
+   "source": "Organic",
+   "buyers": 147,
+   "repeatBuyers": 143,
+   "totalValue": 32182.31,
+   "sumRecency": 54200.0,
+   "sumFrequency": 347.0,
+   "sumMonetary": 32182.31
+  },
+  {
+   "cluster": 1,
+   "country": "France",
+   "source": "Search",
+   "buyers": 689,
+   "repeatBuyers": 668,
+   "totalValue": 149731.45,
+   "sumRecency": 282652.0,
+   "sumFrequency": 1623.0,
+   "sumMonetary": 149731.45
+  },
+  {
+   "cluster": 1,
+   "country": "Germany",
+   "source": "Display",
+   "buyers": 39,
+   "repeatBuyers": 37,
+   "totalValue": 7112.82,
+   "sumRecency": 12812.0,
+   "sumFrequency": 86.0,
+   "sumMonetary": 7112.82
+  },
+  {
+   "cluster": 1,
+   "country": "Germany",
+   "source": "Email",
+   "buyers": 47,
+   "repeatBuyers": 46,
+   "totalValue": 10078.14,
+   "sumRecency": 15098.0,
+   "sumFrequency": 112.0,
+   "sumMonetary": 10078.14
+  },
+  {
+   "cluster": 1,
+   "country": "Germany",
+   "source": "Facebook",
+   "buyers": 49,
+   "repeatBuyers": 45,
+   "totalValue": 9786.0,
+   "sumRecency": 22290.0,
+   "sumFrequency": 106.0,
+   "sumMonetary": 9786.0
+  },
+  {
+   "cluster": 1,
+   "country": "Germany",
+   "source": "Organic",
+   "buyers": 128,
+   "repeatBuyers": 127,
+   "totalValue": 24726.19,
+   "sumRecency": 54081.0,
+   "sumFrequency": 305.0,
+   "sumMonetary": 24726.19
+  },
+  {
+   "cluster": 1,
+   "country": "Germany",
+   "source": "Search",
+   "buyers": 631,
+   "repeatBuyers": 614,
+   "totalValue": 136740.6,
+   "sumRecency": 254174.0,
+   "sumFrequency": 1485.0,
+   "sumMonetary": 136740.6
+  },
+  {
+   "cluster": 1,
+   "country": "Japan",
+   "source": "Display",
+   "buyers": 18,
+   "repeatBuyers": 16,
+   "totalValue": 3821.36,
+   "sumRecency": 8378.0,
+   "sumFrequency": 42.0,
+   "sumMonetary": 3821.36
+  },
+  {
+   "cluster": 1,
+   "country": "Japan",
+   "source": "Email",
+   "buyers": 29,
+   "repeatBuyers": 29,
+   "totalValue": 5681.17,
+   "sumRecency": 11989.0,
+   "sumFrequency": 70.0,
+   "sumMonetary": 5681.17
+  },
+  {
+   "cluster": 1,
+   "country": "Japan",
+   "source": "Facebook",
+   "buyers": 34,
+   "repeatBuyers": 33,
+   "totalValue": 6703.42,
+   "sumRecency": 16215.0,
+   "sumFrequency": 78.0,
+   "sumMonetary": 6703.42
+  },
+  {
+   "cluster": 1,
+   "country": "Japan",
+   "source": "Organic",
+   "buyers": 71,
+   "repeatBuyers": 71,
+   "totalValue": 15836.39,
+   "sumRecency": 28391.0,
+   "sumFrequency": 168.0,
+   "sumMonetary": 15836.39
+  },
+  {
+   "cluster": 1,
+   "country": "Japan",
+   "source": "Search",
+   "buyers": 352,
+   "repeatBuyers": 340,
+   "totalValue": 79249.96,
+   "sumRecency": 146523.0,
+   "sumFrequency": 807.0,
+   "sumMonetary": 79249.96
+  },
+  {
+   "cluster": 1,
+   "country": "Poland",
+   "source": "Email",
+   "buyers": 1,
+   "repeatBuyers": 1,
+   "totalValue": 157.97,
+   "sumRecency": 6.0,
+   "sumFrequency": 2.0,
+   "sumMonetary": 157.97
+  },
+  {
+   "cluster": 1,
+   "country": "Poland",
+   "source": "Facebook",
+   "buyers": 5,
+   "repeatBuyers": 5,
+   "totalValue": 818.18,
+   "sumRecency": 3235.0,
+   "sumFrequency": 11.0,
+   "sumMonetary": 818.18
+  },
+  {
+   "cluster": 1,
+   "country": "Poland",
+   "source": "Organic",
+   "buyers": 8,
+   "repeatBuyers": 8,
+   "totalValue": 840.31,
+   "sumRecency": 3624.0,
+   "sumFrequency": 19.0,
+   "sumMonetary": 840.31
+  },
+  {
+   "cluster": 1,
+   "country": "Poland",
+   "source": "Search",
+   "buyers": 44,
+   "repeatBuyers": 43,
+   "totalValue": 7917.25,
+   "sumRecency": 18443.0,
+   "sumFrequency": 102.0,
+   "sumMonetary": 7917.25
+  },
+  {
+   "cluster": 1,
+   "country": "South Korea",
+   "source": "Display",
+   "buyers": 39,
+   "repeatBuyers": 39,
+   "totalValue": 9243.41,
+   "sumRecency": 22551.0,
+   "sumFrequency": 89.0,
+   "sumMonetary": 9243.41
+  },
+  {
+   "cluster": 1,
+   "country": "South Korea",
+   "source": "Email",
+   "buyers": 70,
+   "repeatBuyers": 67,
+   "totalValue": 15249.84,
+   "sumRecency": 25052.0,
+   "sumFrequency": 168.0,
+   "sumMonetary": 15249.84
+  },
+  {
+   "cluster": 1,
+   "country": "South Korea",
+   "source": "Facebook",
+   "buyers": 69,
+   "repeatBuyers": 68,
+   "totalValue": 13101.62,
+   "sumRecency": 28417.0,
+   "sumFrequency": 158.0,
+   "sumMonetary": 13101.62
+  },
+  {
+   "cluster": 1,
+   "country": "South Korea",
+   "source": "Organic",
+   "buyers": 172,
+   "repeatBuyers": 168,
+   "totalValue": 36547.55,
+   "sumRecency": 68496.0,
+   "sumFrequency": 388.0,
+   "sumMonetary": 36547.55
+  },
+  {
+   "cluster": 1,
+   "country": "South Korea",
+   "source": "Search",
+   "buyers": 746,
+   "repeatBuyers": 730,
+   "totalValue": 162397.7,
+   "sumRecency": 343697.0,
+   "sumFrequency": 1739.0,
+   "sumMonetary": 162397.7
+  },
+  {
+   "cluster": 1,
+   "country": "Spain",
+   "source": "Display",
+   "buyers": 30,
+   "repeatBuyers": 29,
+   "totalValue": 5327.66,
+   "sumRecency": 9591.0,
+   "sumFrequency": 66.0,
+   "sumMonetary": 5327.66
+  },
+  {
+   "cluster": 1,
+   "country": "Spain",
+   "source": "Email",
+   "buyers": 41,
+   "repeatBuyers": 39,
+   "totalValue": 9892.27,
+   "sumRecency": 13397.0,
+   "sumFrequency": 99.0,
+   "sumMonetary": 9892.27
+  },
+  {
+   "cluster": 1,
+   "country": "Spain",
+   "source": "Facebook",
+   "buyers": 56,
+   "repeatBuyers": 52,
+   "totalValue": 11354.17,
+   "sumRecency": 27912.0,
+   "sumFrequency": 124.0,
+   "sumMonetary": 11354.17
+  },
+  {
+   "cluster": 1,
+   "country": "Spain",
+   "source": "Organic",
+   "buyers": 136,
+   "repeatBuyers": 131,
+   "totalValue": 30727.83,
+   "sumRecency": 59465.0,
+   "sumFrequency": 320.0,
+   "sumMonetary": 30727.83
+  },
+  {
+   "cluster": 1,
+   "country": "Spain",
+   "source": "Search",
+   "buyers": 565,
+   "repeatBuyers": 548,
+   "totalValue": 123822.07,
+   "sumRecency": 254893.0,
+   "sumFrequency": 1332.0,
+   "sumMonetary": 123822.07
+  },
+  {
+   "cluster": 1,
+   "country": "United Kingdom",
+   "source": "Display",
+   "buyers": 44,
+   "repeatBuyers": 43,
+   "totalValue": 11380.3,
+   "sumRecency": 19166.0,
+   "sumFrequency": 104.0,
+   "sumMonetary": 11380.3
+  },
+  {
+   "cluster": 1,
+   "country": "United Kingdom",
+   "source": "Email",
+   "buyers": 46,
+   "repeatBuyers": 45,
+   "totalValue": 10407.97,
+   "sumRecency": 17904.0,
+   "sumFrequency": 105.0,
+   "sumMonetary": 10407.97
+  },
+  {
+   "cluster": 1,
+   "country": "United Kingdom",
+   "source": "Facebook",
+   "buyers": 61,
+   "repeatBuyers": 60,
+   "totalValue": 12746.51,
+   "sumRecency": 25433.0,
+   "sumFrequency": 149.0,
+   "sumMonetary": 12746.51
+  },
+  {
+   "cluster": 1,
+   "country": "United Kingdom",
+   "source": "Organic",
+   "buyers": 129,
+   "repeatBuyers": 124,
+   "totalValue": 26023.5,
+   "sumRecency": 45074.0,
+   "sumFrequency": 296.0,
+   "sumMonetary": 26023.5
+  },
+  {
+   "cluster": 1,
+   "country": "United Kingdom",
+   "source": "Search",
+   "buyers": 657,
+   "repeatBuyers": 648,
+   "totalValue": 135252.7,
+   "sumRecency": 291509.0,
+   "sumFrequency": 1544.0,
+   "sumMonetary": 135252.7
+  },
+  {
+   "cluster": 1,
+   "country": "United States",
+   "source": "Display",
+   "buyers": 170,
+   "repeatBuyers": 168,
+   "totalValue": 37824.0,
+   "sumRecency": 74209.0,
+   "sumFrequency": 402.0,
+   "sumMonetary": 37824.0
+  },
+  {
+   "cluster": 1,
+   "country": "United States",
+   "source": "Email",
+   "buyers": 239,
+   "repeatBuyers": 230,
+   "totalValue": 51436.78,
+   "sumRecency": 92850.0,
+   "sumFrequency": 560.0,
+   "sumMonetary": 51436.78
+  },
+  {
+   "cluster": 1,
+   "country": "United States",
+   "source": "Facebook",
+   "buyers": 258,
+   "repeatBuyers": 252,
+   "totalValue": 55248.24,
+   "sumRecency": 100911.0,
+   "sumFrequency": 623.0,
+   "sumMonetary": 55248.24
+  },
+  {
+   "cluster": 1,
+   "country": "United States",
+   "source": "Organic",
+   "buyers": 673,
+   "repeatBuyers": 657,
+   "totalValue": 142245.4,
+   "sumRecency": 282480.0,
+   "sumFrequency": 1599.0,
+   "sumMonetary": 142245.4
+  },
+  {
+   "cluster": 1,
+   "country": "United States",
+   "source": "Search",
+   "buyers": 3174,
+   "repeatBuyers": 3091,
+   "totalValue": 679124.51,
+   "sumRecency": 1347663.0,
+   "sumFrequency": 7407.0,
+   "sumMonetary": 679124.51
+  }
+ ],
+ "nonBuyerCube": [
+  {
+   "country": "Australia",
+   "source": "Display",
+   "nonBuyers": 19
+  },
+  {
+   "country": "Australia",
+   "source": "Email",
+   "nonBuyers": 36
+  },
+  {
+   "country": "Australia",
+   "source": "Facebook",
+   "nonBuyers": 50
+  },
+  {
+   "country": "Australia",
+   "source": "Organic",
+   "nonBuyers": 109
+  },
+  {
+   "country": "Australia",
+   "source": "Search",
+   "nonBuyers": 489
+  },
+  {
+   "country": "Belgium",
+   "source": "Display",
+   "nonBuyers": 30
+  },
+  {
+   "country": "Belgium",
+   "source": "Email",
+   "nonBuyers": 15
+  },
+  {
+   "country": "Belgium",
+   "source": "Facebook",
+   "nonBuyers": 27
+  },
+  {
+   "country": "Belgium",
+   "source": "Organic",
+   "nonBuyers": 52
+  },
+  {
+   "country": "Belgium",
+   "source": "Search",
+   "nonBuyers": 303
+  },
+  {
+   "country": "Brasil",
+   "source": "Display",
+   "nonBuyers": 212
+  },
+  {
+   "country": "Brasil",
+   "source": "Email",
+   "nonBuyers": 252
+  },
+  {
+   "country": "Brasil",
+   "source": "Facebook",
+   "nonBuyers": 294
+  },
+  {
+   "country": "Brasil",
+   "source": "Organic",
+   "nonBuyers": 772
+  },
+  {
+   "country": "Brasil",
+   "source": "Search",
+   "nonBuyers": 3417
+  },
+  {
+   "country": "China",
+   "source": "Display",
+   "nonBuyers": 490
+  },
+  {
+   "country": "China",
+   "source": "Email",
+   "nonBuyers": 549
+  },
+  {
+   "country": "China",
+   "source": "Facebook",
+   "nonBuyers": 688
+  },
+  {
+   "country": "China",
+   "source": "Organic",
+   "nonBuyers": 1780
+  },
+  {
+   "country": "China",
+   "source": "Search",
+   "nonBuyers": 8057
+  },
+  {
+   "country": "Colombia",
+   "source": "Organic",
+   "nonBuyers": 1
+  },
+  {
+   "country": "Colombia",
+   "source": "Search",
+   "nonBuyers": 4
+  },
+  {
+   "country": "Deutschland",
+   "source": "Search",
+   "nonBuyers": 2
+  },
+  {
+   "country": "Espa\u00f1a",
+   "source": "Organic",
+   "nonBuyers": 1
+  },
+  {
+   "country": "Espa\u00f1a",
+   "source": "Search",
+   "nonBuyers": 1
+  },
+  {
+   "country": "France",
+   "source": "Display",
+   "nonBuyers": 65
+  },
+  {
+   "country": "France",
+   "source": "Email",
+   "nonBuyers": 92
+  },
+  {
+   "country": "France",
+   "source": "Facebook",
+   "nonBuyers": 87
+  },
+  {
+   "country": "France",
+   "source": "Organic",
+   "nonBuyers": 225
+  },
+  {
+   "country": "France",
+   "source": "Search",
+   "nonBuyers": 1106
+  },
+  {
+   "country": "Germany",
+   "source": "Display",
+   "nonBuyers": 60
+  },
+  {
+   "country": "Germany",
+   "source": "Email",
+   "nonBuyers": 69
+  },
+  {
+   "country": "Germany",
+   "source": "Facebook",
+   "nonBuyers": 87
+  },
+  {
+   "country": "Germany",
+   "source": "Organic",
+   "nonBuyers": 219
+  },
+  {
+   "country": "Germany",
+   "source": "Search",
+   "nonBuyers": 975
+  },
+  {
+   "country": "Japan",
+   "source": "Display",
+   "nonBuyers": 30
+  },
+  {
+   "country": "Japan",
+   "source": "Email",
+   "nonBuyers": 39
+  },
+  {
+   "country": "Japan",
+   "source": "Facebook",
+   "nonBuyers": 62
+  },
+  {
+   "country": "Japan",
+   "source": "Organic",
+   "nonBuyers": 140
+  },
+  {
+   "country": "Japan",
+   "source": "Search",
+   "nonBuyers": 581
+  },
+  {
+   "country": "Poland",
+   "source": "Display",
+   "nonBuyers": 3
+  },
+  {
+   "country": "Poland",
+   "source": "Email",
+   "nonBuyers": 1
+  },
+  {
+   "country": "Poland",
+   "source": "Facebook",
+   "nonBuyers": 6
+  },
+  {
+   "country": "Poland",
+   "source": "Organic",
+   "nonBuyers": 11
+  },
+  {
+   "country": "Poland",
+   "source": "Search",
+   "nonBuyers": 65
+  },
+  {
+   "country": "South Korea",
+   "source": "Display",
+   "nonBuyers": 65
+  },
+  {
+   "country": "South Korea",
+   "source": "Email",
+   "nonBuyers": 82
+  },
+  {
+   "country": "South Korea",
+   "source": "Facebook",
+   "nonBuyers": 118
+  },
+  {
+   "country": "South Korea",
+   "source": "Organic",
+   "nonBuyers": 259
+  },
+  {
+   "country": "South Korea",
+   "source": "Search",
+   "nonBuyers": 1269
+  },
+  {
+   "country": "Spain",
+   "source": "Display",
+   "nonBuyers": 64
+  },
+  {
+   "country": "Spain",
+   "source": "Email",
+   "nonBuyers": 69
+  },
+  {
+   "country": "Spain",
+   "source": "Facebook",
+   "nonBuyers": 80
+  },
+  {
+   "country": "Spain",
+   "source": "Organic",
+   "nonBuyers": 190
+  },
+  {
+   "country": "Spain",
+   "source": "Search",
+   "nonBuyers": 926
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Display",
+   "nonBuyers": 72
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Email",
+   "nonBuyers": 73
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Facebook",
+   "nonBuyers": 101
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Organic",
+   "nonBuyers": 265
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Search",
+   "nonBuyers": 1059
+  },
+  {
+   "country": "United States",
+   "source": "Display",
+   "nonBuyers": 327
+  },
+  {
+   "country": "United States",
+   "source": "Email",
+   "nonBuyers": 375
+  },
+  {
+   "country": "United States",
+   "source": "Facebook",
+   "nonBuyers": 418
+  },
+  {
+   "country": "United States",
+   "source": "Organic",
+   "nonBuyers": 1127
+  },
+  {
+   "country": "United States",
+   "source": "Search",
+   "nonBuyers": 5400
+  }
+ ],
+ "valueDist": [
+  {
+   "cluster": 0,
+   "bin": "$0-25",
+   "customers": 8678
+  },
+  {
+   "cluster": 0,
+   "bin": "$25-50",
+   "customers": 12848
+  },
+  {
+   "cluster": 0,
+   "bin": "$50-75",
+   "customers": 7230
+  },
+  {
+   "cluster": 0,
+   "bin": "$75-100",
+   "customers": 4841
+  },
+  {
+   "cluster": 0,
+   "bin": "$100-150",
+   "customers": 5251
+  },
+  {
+   "cluster": 0,
+   "bin": "$150-200",
+   "customers": 3149
+  },
+  {
+   "cluster": 0,
+   "bin": "$200-300",
+   "customers": 2556
+  },
+  {
+   "cluster": 0,
+   "bin": "$300-500",
+   "customers": 1023
+  },
+  {
+   "cluster": 0,
+   "bin": "$500+",
+   "customers": 92
+  },
+  {
+   "cluster": 1,
+   "bin": "$0-25",
+   "customers": 12
+  },
+  {
+   "cluster": 1,
+   "bin": "$25-50",
+   "customers": 702
+  },
+  {
+   "cluster": 1,
+   "bin": "$50-75",
+   "customers": 1981
+  },
+  {
+   "cluster": 1,
+   "bin": "$75-100",
+   "customers": 2225
+  },
+  {
+   "cluster": 1,
+   "bin": "$100-150",
+   "customers": 3794
+  },
+  {
+   "cluster": 1,
+   "bin": "$150-200",
+   "customers": 3194
+  },
+  {
+   "cluster": 1,
+   "bin": "$200-300",
+   "customers": 4182
+  },
+  {
+   "cluster": 1,
+   "bin": "$300-500",
+   "customers": 3180
+  },
+  {
+   "cluster": 1,
+   "bin": "$500+",
+   "customers": 1150
+  }
+ ],
+ "freqDist": [
+  {
+   "cluster": 0,
+   "bucket": "1 order",
+   "buyers": 45135
+  },
+  {
+   "cluster": 0,
+   "bucket": "2 orders",
+   "buyers": 533
+  },
+  {
+   "cluster": 0,
+   "bucket": "3 orders",
+   "buyers": 0
+  },
+  {
+   "cluster": 0,
+   "bucket": "4+ orders",
+   "buyers": 0
+  },
+  {
+   "cluster": 1,
+   "bucket": "1 order",
+   "buyers": 528
+  },
+  {
+   "cluster": 1,
+   "bucket": "2 orders",
+   "buyers": 14013
+  },
+  {
+   "cluster": 1,
+   "bucket": "3 orders",
+   "buyers": 4300
+  },
+  {
+   "cluster": 1,
+   "bucket": "4+ orders",
+   "buyers": 1579
+  }
+ ],
+ "weekday": [
+  {
+   "day": "Monday",
+   "avgRevenue": 940.02,
+   "avgNet": 566.88,
+   "avgOrders": 42.7,
+   "days": 415
+  },
+  {
+   "day": "Tuesday",
+   "avgRevenue": 925.11,
+   "avgNet": 547.74,
+   "avgOrders": 42.4,
+   "days": 415
+  },
+  {
+   "day": "Wednesday",
+   "avgRevenue": 916.82,
+   "avgNet": 515.77,
+   "avgOrders": 43.4,
+   "days": 415
+  },
+  {
+   "day": "Thursday",
+   "avgRevenue": 923.02,
+   "avgNet": 549.48,
+   "avgOrders": 44.2,
+   "days": 415
+  },
+  {
+   "day": "Friday",
+   "avgRevenue": 961.61,
+   "avgNet": 570.56,
+   "avgOrders": 45.5,
+   "days": 415
+  },
+  {
+   "day": "Saturday",
+   "avgRevenue": 887.25,
+   "avgNet": 502.56,
+   "avgOrders": 42.2,
+   "days": 414
+  },
+  {
+   "day": "Sunday",
+   "avgRevenue": 901.28,
+   "avgNet": 546.95,
+   "avgOrders": 42.0,
+   "days": 415
+  }
+ ],
+ "daily365": [
+  {
+   "date": "2025-12-01",
+   "gross": 1862.6,
+   "returned": 1043.1,
+   "net": 819.5,
+   "orders": 94
+  },
+  {
+   "date": "2025-12-02",
+   "gross": 2816.62,
+   "returned": 697.37,
+   "net": 2119.25,
+   "orders": 82
+  },
+  {
+   "date": "2025-12-03",
+   "gross": 3841.51,
+   "returned": 505.02,
+   "net": 3336.49,
+   "orders": 94
+  },
+  {
+   "date": "2025-12-04",
+   "gross": 2643.17,
+   "returned": 463.39,
+   "net": 2179.78,
+   "orders": 94
+  },
+  {
+   "date": "2025-12-05",
+   "gross": 860.45,
+   "returned": 607.81,
+   "net": 252.64,
+   "orders": 82
+  },
+  {
+   "date": "2025-12-06",
+   "gross": 1977.21,
+   "returned": 932.64,
+   "net": 1044.57,
+   "orders": 90
+  },
+  {
+   "date": "2025-12-07",
+   "gross": 1317.99,
+   "returned": 773.93,
+   "net": 544.06,
+   "orders": 79
+  },
+  {
+   "date": "2025-12-08",
+   "gross": 1113.94,
+   "returned": 861.83,
+   "net": 252.11,
+   "orders": 71
+  },
+  {
+   "date": "2025-12-09",
+   "gross": 842.29,
+   "returned": 560.9,
+   "net": 281.39,
+   "orders": 84
+  },
+  {
+   "date": "2025-12-10",
+   "gross": 2029.88,
+   "returned": 562.2,
+   "net": 1467.68,
+   "orders": 97
+  },
+  {
+   "date": "2025-12-11",
+   "gross": 1218.73,
+   "returned": 1340.93,
+   "net": -122.2,
+   "orders": 87
+  },
+  {
+   "date": "2025-12-12",
+   "gross": 1734.91,
+   "returned": 295.93,
+   "net": 1438.98,
+   "orders": 65
+  },
+  {
+   "date": "2025-12-13",
+   "gross": 1766.03,
+   "returned": 1149.76,
+   "net": 616.27,
+   "orders": 96
+  },
+  {
+   "date": "2025-12-14",
+   "gross": 1709.52,
+   "returned": 493.65,
+   "net": 1215.87,
+   "orders": 86
+  },
+  {
+   "date": "2025-12-15",
+   "gross": 2249.88,
+   "returned": 572.07,
+   "net": 1677.81,
+   "orders": 75
+  },
+  {
+   "date": "2025-12-16",
+   "gross": 2643.91,
+   "returned": 738.81,
+   "net": 1905.1,
+   "orders": 94
+  },
+  {
+   "date": "2025-12-17",
+   "gross": 1786.16,
+   "returned": 223.99,
+   "net": 1562.17,
+   "orders": 96
+  },
+  {
+   "date": "2025-12-18",
+   "gross": 1661.91,
+   "returned": 2114.44,
+   "net": -452.53,
+   "orders": 92
+  },
+  {
+   "date": "2025-12-19",
+   "gross": 2357.9,
+   "returned": 1076.38,
+   "net": 1281.52,
+   "orders": 92
+  },
+  {
+   "date": "2025-12-20",
+   "gross": 2315.79,
+   "returned": 744.12,
+   "net": 1571.67,
+   "orders": 85
+  },
+  {
+   "date": "2025-12-21",
+   "gross": 1765.03,
+   "returned": 1182.56,
+   "net": 582.47,
+   "orders": 89
+  },
+  {
+   "date": "2025-12-22",
+   "gross": 2263.94,
+   "returned": 639.49,
+   "net": 1624.45,
+   "orders": 86
+  },
+  {
+   "date": "2025-12-23",
+   "gross": 1985.77,
+   "returned": 513.96,
+   "net": 1471.81,
+   "orders": 97
+  },
+  {
+   "date": "2025-12-24",
+   "gross": 2856.63,
+   "returned": 704.04,
+   "net": 2152.59,
+   "orders": 101
+  },
+  {
+   "date": "2025-12-25",
+   "gross": 2202.16,
+   "returned": 578.46,
+   "net": 1623.7,
+   "orders": 85
+  },
+  {
+   "date": "2025-12-26",
+   "gross": 1656.52,
+   "returned": 1226.66,
+   "net": 429.86,
+   "orders": 107
+  },
+  {
+   "date": "2025-12-27",
+   "gross": 1014.36,
+   "returned": 1092.98,
+   "net": -78.62,
+   "orders": 90
+  },
+  {
+   "date": "2025-12-28",
+   "gross": 1779.02,
+   "returned": 340.52,
+   "net": 1438.5,
+   "orders": 79
+  },
+  {
+   "date": "2025-12-29",
+   "gross": 2050.15,
+   "returned": 754.22,
+   "net": 1295.93,
+   "orders": 91
+  },
+  {
+   "date": "2025-12-30",
+   "gross": 2771.58,
+   "returned": 531.93,
+   "net": 2239.65,
+   "orders": 92
+  },
+  {
+   "date": "2025-12-31",
+   "gross": 2352.3,
+   "returned": 1210.38,
+   "net": 1141.92,
+   "orders": 94
+  },
+  {
+   "date": "2026-01-01",
+   "gross": 2709.37,
+   "returned": 392.51,
+   "net": 2316.86,
+   "orders": 94
+  },
+  {
+   "date": "2026-01-02",
+   "gross": 2104.99,
+   "returned": 553.08,
+   "net": 1551.91,
+   "orders": 94
+  },
+  {
+   "date": "2026-01-03",
+   "gross": 2098.69,
+   "returned": 683.82,
+   "net": 1414.87,
+   "orders": 95
+  },
+  {
+   "date": "2026-01-04",
+   "gross": 1826.82,
+   "returned": 502.33,
+   "net": 1324.49,
+   "orders": 77
+  },
+  {
+   "date": "2026-01-05",
+   "gross": 2086.48,
+   "returned": 640.45,
+   "net": 1446.03,
+   "orders": 104
+  },
+  {
+   "date": "2026-01-06",
+   "gross": 1459.99,
+   "returned": 658.08,
+   "net": 801.91,
+   "orders": 95
+  },
+  {
+   "date": "2026-01-07",
+   "gross": 2653.63,
+   "returned": 508.92,
+   "net": 2144.71,
+   "orders": 107
+  },
+  {
+   "date": "2026-01-08",
+   "gross": 2299.4,
+   "returned": 659.22,
+   "net": 1640.18,
+   "orders": 81
+  },
+  {
+   "date": "2026-01-09",
+   "gross": 764.34,
+   "returned": 562.51,
+   "net": 201.83,
+   "orders": 81
+  },
+  {
+   "date": "2026-01-10",
+   "gross": 1436.04,
+   "returned": 433.77,
+   "net": 1002.27,
+   "orders": 91
+  },
+  {
+   "date": "2026-01-11",
+   "gross": 2958.8,
+   "returned": 323.54,
+   "net": 2635.26,
+   "orders": 106
+  },
+  {
+   "date": "2026-01-12",
+   "gross": 1911.3,
+   "returned": 206.48,
+   "net": 1704.82,
+   "orders": 82
+  },
+  {
+   "date": "2026-01-13",
+   "gross": 3724.45,
+   "returned": 1801.38,
+   "net": 1923.07,
+   "orders": 95
+  },
+  {
+   "date": "2026-01-14",
+   "gross": 1485.3,
+   "returned": 940.36,
+   "net": 544.94,
+   "orders": 86
+  },
+  {
+   "date": "2026-01-15",
+   "gross": 2315.0,
+   "returned": 1004.64,
+   "net": 1310.36,
+   "orders": 92
+  },
+  {
+   "date": "2026-01-16",
+   "gross": 2214.51,
+   "returned": 288.0,
+   "net": 1926.51,
+   "orders": 102
+  },
+  {
+   "date": "2026-01-17",
+   "gross": 2479.76,
+   "returned": 940.94,
+   "net": 1538.82,
+   "orders": 82
+  },
+  {
+   "date": "2026-01-18",
+   "gross": 1684.24,
+   "returned": 687.11,
+   "net": 997.13,
+   "orders": 86
+  },
+  {
+   "date": "2026-01-19",
+   "gross": 2306.82,
+   "returned": 727.45,
+   "net": 1579.37,
+   "orders": 83
+  },
+  {
+   "date": "2026-01-20",
+   "gross": 1495.22,
+   "returned": 1072.69,
+   "net": 422.53,
+   "orders": 76
+  },
+  {
+   "date": "2026-01-21",
+   "gross": 1369.77,
+   "returned": 1490.67,
+   "net": -120.9,
+   "orders": 84
+  },
+  {
+   "date": "2026-01-22",
+   "gross": 2633.82,
+   "returned": 728.58,
+   "net": 1905.24,
+   "orders": 108
+  },
+  {
+   "date": "2026-01-23",
+   "gross": 1174.98,
+   "returned": 1448.5,
+   "net": -273.52,
+   "orders": 85
+  },
+  {
+   "date": "2026-01-24",
+   "gross": 2405.32,
+   "returned": 777.4,
+   "net": 1627.92,
+   "orders": 80
+  },
+  {
+   "date": "2026-01-25",
+   "gross": 2591.82,
+   "returned": 779.53,
+   "net": 1812.29,
+   "orders": 94
+  },
+  {
+   "date": "2026-01-26",
+   "gross": 2942.43,
+   "returned": 457.56,
+   "net": 2484.87,
+   "orders": 101
+  },
+  {
+   "date": "2026-01-27",
+   "gross": 4866.36,
+   "returned": 437.24,
+   "net": 4429.12,
+   "orders": 109
+  },
+  {
+   "date": "2026-01-28",
+   "gross": 1426.61,
+   "returned": 1168.82,
+   "net": 257.79,
+   "orders": 97
+  },
+  {
+   "date": "2026-01-29",
+   "gross": 2753.07,
+   "returned": 699.17,
+   "net": 2053.9,
+   "orders": 102
+  },
+  {
+   "date": "2026-01-30",
+   "gross": 1881.4,
+   "returned": 826.44,
+   "net": 1054.96,
+   "orders": 86
+  },
+  {
+   "date": "2026-01-31",
+   "gross": 1521.46,
+   "returned": 641.45,
+   "net": 880.01,
+   "orders": 93
+  },
+  {
+   "date": "2026-02-01",
+   "gross": 2784.16,
+   "returned": 651.08,
+   "net": 2133.08,
+   "orders": 125
+  },
+  {
+   "date": "2026-02-02",
+   "gross": 2153.43,
+   "returned": 1013.79,
+   "net": 1139.64,
+   "orders": 80
+  },
+  {
+   "date": "2026-02-03",
+   "gross": 3167.63,
+   "returned": 539.68,
+   "net": 2627.95,
+   "orders": 94
+  },
+  {
+   "date": "2026-02-04",
+   "gross": 1295.59,
+   "returned": 923.51,
+   "net": 372.08,
+   "orders": 106
+  },
+  {
+   "date": "2026-02-05",
+   "gross": 1943.68,
+   "returned": 781.43,
+   "net": 1162.25,
+   "orders": 90
+  },
+  {
+   "date": "2026-02-06",
+   "gross": 3045.74,
+   "returned": 1364.38,
+   "net": 1681.36,
+   "orders": 90
+  },
+  {
+   "date": "2026-02-07",
+   "gross": 1402.73,
+   "returned": 663.75,
+   "net": 738.98,
+   "orders": 79
+  },
+  {
+   "date": "2026-02-08",
+   "gross": 914.29,
+   "returned": 1061.28,
+   "net": -146.99,
+   "orders": 79
+  },
+  {
+   "date": "2026-02-09",
+   "gross": 3043.4,
+   "returned": 775.57,
+   "net": 2267.83,
+   "orders": 97
+  },
+  {
+   "date": "2026-02-10",
+   "gross": 1531.31,
+   "returned": 505.38,
+   "net": 1025.93,
+   "orders": 89
+  },
+  {
+   "date": "2026-02-11",
+   "gross": 2904.07,
+   "returned": 786.05,
+   "net": 2118.02,
+   "orders": 94
+  },
+  {
+   "date": "2026-02-12",
+   "gross": 1414.09,
+   "returned": 1097.0,
+   "net": 317.09,
+   "orders": 94
+  },
+  {
+   "date": "2026-02-13",
+   "gross": 1686.77,
+   "returned": 1193.42,
+   "net": 493.35,
+   "orders": 90
+  },
+  {
+   "date": "2026-02-14",
+   "gross": 1245.98,
+   "returned": 886.23,
+   "net": 359.75,
+   "orders": 100
+  },
+  {
+   "date": "2026-02-15",
+   "gross": 1384.0,
+   "returned": 962.67,
+   "net": 421.33,
+   "orders": 104
+  },
+  {
+   "date": "2026-02-16",
+   "gross": 2312.79,
+   "returned": 1681.06,
+   "net": 631.73,
+   "orders": 91
+  },
+  {
+   "date": "2026-02-17",
+   "gross": 2526.71,
+   "returned": 663.82,
+   "net": 1862.89,
+   "orders": 99
+  },
+  {
+   "date": "2026-02-18",
+   "gross": 2169.61,
+   "returned": 673.05,
+   "net": 1496.56,
+   "orders": 82
+  },
+  {
+   "date": "2026-02-19",
+   "gross": 2395.05,
+   "returned": 808.5,
+   "net": 1586.55,
+   "orders": 104
+  },
+  {
+   "date": "2026-02-20",
+   "gross": 1460.81,
+   "returned": 1207.87,
+   "net": 252.94,
+   "orders": 103
+  },
+  {
+   "date": "2026-02-21",
+   "gross": 2825.1,
+   "returned": 1427.59,
+   "net": 1397.51,
+   "orders": 87
+  },
+  {
+   "date": "2026-02-22",
+   "gross": 1227.58,
+   "returned": 912.14,
+   "net": 315.44,
+   "orders": 91
+  },
+  {
+   "date": "2026-02-23",
+   "gross": 3253.85,
+   "returned": 1475.71,
+   "net": 1778.14,
+   "orders": 103
+  },
+  {
+   "date": "2026-02-24",
+   "gross": 2791.13,
+   "returned": 505.56,
+   "net": 2285.57,
+   "orders": 94
+  },
+  {
+   "date": "2026-02-25",
+   "gross": 2510.11,
+   "returned": 1011.57,
+   "net": 1498.54,
+   "orders": 112
+  },
+  {
+   "date": "2026-02-26",
+   "gross": 832.93,
+   "returned": 292.65,
+   "net": 540.28,
+   "orders": 92
+  },
+  {
+   "date": "2026-02-27",
+   "gross": 1993.39,
+   "returned": 1078.23,
+   "net": 915.16,
+   "orders": 108
+  },
+  {
+   "date": "2026-02-28",
+   "gross": 2083.55,
+   "returned": 1310.78,
+   "net": 772.77,
+   "orders": 104
+  },
+  {
+   "date": "2026-03-01",
+   "gross": 1287.42,
+   "returned": 409.56,
+   "net": 877.86,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-02",
+   "gross": 1592.92,
+   "returned": 759.51,
+   "net": 833.41,
+   "orders": 89
+  },
+  {
+   "date": "2026-03-03",
+   "gross": 2529.42,
+   "returned": 288.85,
+   "net": 2240.57,
+   "orders": 85
+  },
+  {
+   "date": "2026-03-04",
+   "gross": 2299.95,
+   "returned": 1065.09,
+   "net": 1234.86,
+   "orders": 93
+  },
+  {
+   "date": "2026-03-05",
+   "gross": 2493.75,
+   "returned": 1159.15,
+   "net": 1334.6,
+   "orders": 102
+  },
+  {
+   "date": "2026-03-06",
+   "gross": 1071.13,
+   "returned": 1180.85,
+   "net": -109.72,
+   "orders": 83
+  },
+  {
+   "date": "2026-03-07",
+   "gross": 1638.98,
+   "returned": 805.62,
+   "net": 833.36,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-08",
+   "gross": 3469.56,
+   "returned": 311.96,
+   "net": 3157.6,
+   "orders": 115
+  },
+  {
+   "date": "2026-03-09",
+   "gross": 3267.22,
+   "returned": 853.42,
+   "net": 2413.8,
+   "orders": 102
+  },
+  {
+   "date": "2026-03-10",
+   "gross": 2460.01,
+   "returned": 693.18,
+   "net": 1766.83,
+   "orders": 79
+  },
+  {
+   "date": "2026-03-11",
+   "gross": 2455.08,
+   "returned": 42.94,
+   "net": 2412.14,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-12",
+   "gross": 2048.75,
+   "returned": 460.38,
+   "net": 1588.37,
+   "orders": 85
+  },
+  {
+   "date": "2026-03-13",
+   "gross": 2173.86,
+   "returned": 489.85,
+   "net": 1684.01,
+   "orders": 108
+  },
+  {
+   "date": "2026-03-14",
+   "gross": 1809.78,
+   "returned": 579.55,
+   "net": 1230.23,
+   "orders": 106
+  },
+  {
+   "date": "2026-03-15",
+   "gross": 1374.58,
+   "returned": 456.74,
+   "net": 917.84,
+   "orders": 94
+  },
+  {
+   "date": "2026-03-16",
+   "gross": 2765.3,
+   "returned": 840.3,
+   "net": 1925.0,
+   "orders": 99
+  },
+  {
+   "date": "2026-03-17",
+   "gross": 2094.32,
+   "returned": 372.81,
+   "net": 1721.51,
+   "orders": 106
+  },
+  {
+   "date": "2026-03-18",
+   "gross": 2104.22,
+   "returned": 575.4,
+   "net": 1528.82,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-19",
+   "gross": 2762.96,
+   "returned": 1077.03,
+   "net": 1685.93,
+   "orders": 101
+  },
+  {
+   "date": "2026-03-20",
+   "gross": 2783.06,
+   "returned": 1574.75,
+   "net": 1208.31,
+   "orders": 116
+  },
+  {
+   "date": "2026-03-21",
+   "gross": 1256.42,
+   "returned": 300.7,
+   "net": 955.72,
+   "orders": 83
+  },
+  {
+   "date": "2026-03-22",
+   "gross": 1805.29,
+   "returned": 678.74,
+   "net": 1126.55,
+   "orders": 91
+  },
+  {
+   "date": "2026-03-23",
+   "gross": 1901.16,
+   "returned": 534.8,
+   "net": 1366.36,
+   "orders": 98
+  },
+  {
+   "date": "2026-03-24",
+   "gross": 1352.29,
+   "returned": 1285.89,
+   "net": 66.4,
+   "orders": 82
+  },
+  {
+   "date": "2026-03-25",
+   "gross": 1313.1,
+   "returned": 693.6,
+   "net": 619.5,
+   "orders": 99
+  },
+  {
+   "date": "2026-03-26",
+   "gross": 1742.79,
+   "returned": 383.95,
+   "net": 1358.84,
+   "orders": 95
+  },
+  {
+   "date": "2026-03-27",
+   "gross": 2010.52,
+   "returned": 599.75,
+   "net": 1410.77,
+   "orders": 103
+  },
+  {
+   "date": "2026-03-28",
+   "gross": 2518.7,
+   "returned": 1241.1,
+   "net": 1277.6,
+   "orders": 106
+  },
+  {
+   "date": "2026-03-29",
+   "gross": 2292.0,
+   "returned": 508.81,
+   "net": 1783.19,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-30",
+   "gross": 2024.3,
+   "returned": 1544.19,
+   "net": 480.11,
+   "orders": 96
+  },
+  {
+   "date": "2026-03-31",
+   "gross": 2852.59,
+   "returned": 863.47,
+   "net": 1989.12,
+   "orders": 112
+  },
+  {
+   "date": "2026-04-01",
+   "gross": 1782.15,
+   "returned": 817.0,
+   "net": 965.15,
+   "orders": 97
+  },
+  {
+   "date": "2026-04-02",
+   "gross": 2259.29,
+   "returned": 959.33,
+   "net": 1299.96,
+   "orders": 98
+  },
+  {
+   "date": "2026-04-03",
+   "gross": 1967.87,
+   "returned": 193.97,
+   "net": 1773.9,
+   "orders": 94
+  },
+  {
+   "date": "2026-04-04",
+   "gross": 2528.63,
+   "returned": 327.11,
+   "net": 2201.52,
+   "orders": 111
+  },
+  {
+   "date": "2026-04-05",
+   "gross": 3233.54,
+   "returned": 741.37,
+   "net": 2492.17,
+   "orders": 101
+  },
+  {
+   "date": "2026-04-06",
+   "gross": 2276.83,
+   "returned": 1599.31,
+   "net": 677.52,
+   "orders": 112
+  },
+  {
+   "date": "2026-04-07",
+   "gross": 2479.45,
+   "returned": 1241.71,
+   "net": 1237.74,
+   "orders": 106
+  },
+  {
+   "date": "2026-04-08",
+   "gross": 3162.99,
+   "returned": 902.77,
+   "net": 2260.22,
+   "orders": 103
+  },
+  {
+   "date": "2026-04-09",
+   "gross": 1625.01,
+   "returned": 1665.44,
+   "net": -40.43,
+   "orders": 107
+  },
+  {
+   "date": "2026-04-10",
+   "gross": 2768.73,
+   "returned": 731.92,
+   "net": 2036.81,
+   "orders": 120
+  },
+  {
+   "date": "2026-04-11",
+   "gross": 1851.83,
+   "returned": 889.38,
+   "net": 962.45,
+   "orders": 101
+  },
+  {
+   "date": "2026-04-12",
+   "gross": 3179.07,
+   "returned": 529.7,
+   "net": 2649.37,
+   "orders": 112
+  },
+  {
+   "date": "2026-04-13",
+   "gross": 4520.08,
+   "returned": 714.38,
+   "net": 3805.7,
+   "orders": 104
+  },
+  {
+   "date": "2026-04-14",
+   "gross": 3575.11,
+   "returned": 1042.24,
+   "net": 2532.87,
+   "orders": 107
+  },
+  {
+   "date": "2026-04-15",
+   "gross": 3546.75,
+   "returned": 550.39,
+   "net": 2996.36,
+   "orders": 99
+  },
+  {
+   "date": "2026-04-16",
+   "gross": 2772.68,
+   "returned": 463.6,
+   "net": 2309.08,
+   "orders": 94
+  },
+  {
+   "date": "2026-04-17",
+   "gross": 2653.31,
+   "returned": 557.62,
+   "net": 2095.69,
+   "orders": 102
+  },
+  {
+   "date": "2026-04-18",
+   "gross": 1287.05,
+   "returned": 1496.85,
+   "net": -209.8,
+   "orders": 87
+  },
+  {
+   "date": "2026-04-19",
+   "gross": 1854.6,
+   "returned": 738.85,
+   "net": 1115.75,
+   "orders": 116
+  },
+  {
+   "date": "2026-04-20",
+   "gross": 1777.46,
+   "returned": 1139.6,
+   "net": 637.86,
+   "orders": 97
+  },
+  {
+   "date": "2026-04-21",
+   "gross": 2277.63,
+   "returned": 1074.42,
+   "net": 1203.21,
+   "orders": 95
+  },
+  {
+   "date": "2026-04-22",
+   "gross": 2701.1,
+   "returned": 634.21,
+   "net": 2066.89,
+   "orders": 105
+  },
+  {
+   "date": "2026-04-23",
+   "gross": 2779.74,
+   "returned": 448.18,
+   "net": 2331.56,
+   "orders": 105
+  },
+  {
+   "date": "2026-04-24",
+   "gross": 1096.8,
+   "returned": 961.58,
+   "net": 135.22,
+   "orders": 106
+  },
+  {
+   "date": "2026-04-25",
+   "gross": 1268.89,
+   "returned": 1858.77,
+   "net": -589.88,
+   "orders": 105
+  },
+  {
+   "date": "2026-04-26",
+   "gross": 1931.81,
+   "returned": 866.59,
+   "net": 1065.22,
+   "orders": 117
+  },
+  {
+   "date": "2026-04-27",
+   "gross": 2231.15,
+   "returned": 539.54,
+   "net": 1691.61,
+   "orders": 116
+  },
+  {
+   "date": "2026-04-28",
+   "gross": 2479.5,
+   "returned": 1226.93,
+   "net": 1252.57,
+   "orders": 93
+  },
+  {
+   "date": "2026-04-29",
+   "gross": 3411.15,
+   "returned": 1810.84,
+   "net": 1600.31,
+   "orders": 109
+  },
+  {
+   "date": "2026-04-30",
+   "gross": 2288.78,
+   "returned": 498.49,
+   "net": 1790.29,
+   "orders": 104
+  },
+  {
+   "date": "2026-05-01",
+   "gross": 2258.76,
+   "returned": 901.95,
+   "net": 1356.81,
+   "orders": 91
+  },
+  {
+   "date": "2026-05-02",
+   "gross": 1650.01,
+   "returned": 1112.39,
+   "net": 537.62,
+   "orders": 97
+  },
+  {
+   "date": "2026-05-03",
+   "gross": 2331.7,
+   "returned": 532.78,
+   "net": 1798.92,
+   "orders": 95
+  },
+  {
+   "date": "2026-05-04",
+   "gross": 1433.16,
+   "returned": 807.71,
+   "net": 625.45,
+   "orders": 119
+  },
+  {
+   "date": "2026-05-05",
+   "gross": 1861.74,
+   "returned": 721.23,
+   "net": 1140.51,
+   "orders": 101
+  },
+  {
+   "date": "2026-05-06",
+   "gross": 1728.31,
+   "returned": 989.53,
+   "net": 738.78,
+   "orders": 104
+  },
+  {
+   "date": "2026-05-07",
+   "gross": 1794.59,
+   "returned": 1851.79,
+   "net": -57.2,
+   "orders": 110
+  },
+  {
+   "date": "2026-05-08",
+   "gross": 3928.51,
+   "returned": 854.91,
+   "net": 3073.6,
+   "orders": 99
+  },
+  {
+   "date": "2026-05-09",
+   "gross": 2327.05,
+   "returned": 1269.71,
+   "net": 1057.34,
+   "orders": 113
+  },
+  {
+   "date": "2026-05-10",
+   "gross": 2190.76,
+   "returned": 1244.91,
+   "net": 945.85,
+   "orders": 117
+  },
+  {
+   "date": "2026-05-11",
+   "gross": 2139.48,
+   "returned": 677.03,
+   "net": 1462.45,
+   "orders": 95
+  },
+  {
+   "date": "2026-05-12",
+   "gross": 2143.71,
+   "returned": 1493.01,
+   "net": 650.7,
+   "orders": 111
+  },
+  {
+   "date": "2026-05-13",
+   "gross": 2021.78,
+   "returned": 966.94,
+   "net": 1054.84,
+   "orders": 123
+  },
+  {
+   "date": "2026-05-14",
+   "gross": 2019.38,
+   "returned": 970.64,
+   "net": 1048.74,
+   "orders": 100
+  },
+  {
+   "date": "2026-05-15",
+   "gross": 3335.96,
+   "returned": 525.52,
+   "net": 2810.44,
+   "orders": 98
+  },
+  {
+   "date": "2026-05-16",
+   "gross": 3459.5,
+   "returned": 1085.99,
+   "net": 2373.51,
+   "orders": 118
+  },
+  {
+   "date": "2026-05-17",
+   "gross": 2228.9,
+   "returned": 814.32,
+   "net": 1414.58,
+   "orders": 97
+  },
+  {
+   "date": "2026-05-18",
+   "gross": 2698.04,
+   "returned": 836.4,
+   "net": 1861.64,
+   "orders": 108
+  },
+  {
+   "date": "2026-05-19",
+   "gross": 1293.12,
+   "returned": 1390.33,
+   "net": -97.21,
+   "orders": 113
+  },
+  {
+   "date": "2026-05-20",
+   "gross": 944.6,
+   "returned": 391.27,
+   "net": 553.33,
+   "orders": 98
+  },
+  {
+   "date": "2026-05-21",
+   "gross": 2090.95,
+   "returned": 644.35,
+   "net": 1446.6,
+   "orders": 115
+  },
+  {
+   "date": "2026-05-22",
+   "gross": 1700.19,
+   "returned": 840.37,
+   "net": 859.82,
+   "orders": 111
+  },
+  {
+   "date": "2026-05-23",
+   "gross": 2202.64,
+   "returned": 1014.95,
+   "net": 1187.69,
+   "orders": 104
+  },
+  {
+   "date": "2026-05-24",
+   "gross": 2040.92,
+   "returned": 1401.77,
+   "net": 639.15,
+   "orders": 117
+  },
+  {
+   "date": "2026-05-25",
+   "gross": 2574.64,
+   "returned": 1853.34,
+   "net": 721.3,
+   "orders": 129
+  },
+  {
+   "date": "2026-05-26",
+   "gross": 2556.33,
+   "returned": 939.85,
+   "net": 1616.48,
+   "orders": 111
+  },
+  {
+   "date": "2026-05-27",
+   "gross": 2125.35,
+   "returned": 734.65,
+   "net": 1390.7,
+   "orders": 111
+  },
+  {
+   "date": "2026-05-28",
+   "gross": 1512.08,
+   "returned": 622.85,
+   "net": 889.23,
+   "orders": 110
+  },
+  {
+   "date": "2026-05-29",
+   "gross": 1350.55,
+   "returned": 591.14,
+   "net": 759.41,
+   "orders": 101
+  },
+  {
+   "date": "2026-05-30",
+   "gross": 2382.28,
+   "returned": 2046.1,
+   "net": 336.18,
+   "orders": 111
+  },
+  {
+   "date": "2026-05-31",
+   "gross": 2223.35,
+   "returned": 1222.3,
+   "net": 1001.05,
+   "orders": 115
+  },
+  {
+   "date": "2026-06-01",
+   "gross": 2042.68,
+   "returned": 712.42,
+   "net": 1330.26,
+   "orders": 126
+  },
+  {
+   "date": "2026-06-02",
+   "gross": 1122.88,
+   "returned": 1395.6,
+   "net": -272.72,
+   "orders": 94
+  },
+  {
+   "date": "2026-06-03",
+   "gross": 2387.53,
+   "returned": 959.65,
+   "net": 1427.88,
+   "orders": 111
+  },
+  {
+   "date": "2026-06-04",
+   "gross": 1826.12,
+   "returned": 327.77,
+   "net": 1498.35,
+   "orders": 122
+  },
+  {
+   "date": "2026-06-05",
+   "gross": 2877.51,
+   "returned": 1070.48,
+   "net": 1807.03,
+   "orders": 121
+  },
+  {
+   "date": "2026-06-06",
+   "gross": 1484.58,
+   "returned": 563.78,
+   "net": 920.8,
+   "orders": 118
+  },
+  {
+   "date": "2026-06-07",
+   "gross": 2810.3,
+   "returned": 1388.98,
+   "net": 1421.32,
+   "orders": 123
+  },
+  {
+   "date": "2026-06-08",
+   "gross": 2333.33,
+   "returned": 1199.95,
+   "net": 1133.38,
+   "orders": 117
+  },
+  {
+   "date": "2026-06-09",
+   "gross": 1970.73,
+   "returned": 1601.22,
+   "net": 369.51,
+   "orders": 101
+  },
+  {
+   "date": "2026-06-10",
+   "gross": 2202.96,
+   "returned": 1552.95,
+   "net": 650.01,
+   "orders": 116
+  },
+  {
+   "date": "2026-06-11",
+   "gross": 2801.77,
+   "returned": 573.3,
+   "net": 2228.47,
+   "orders": 122
+  },
+  {
+   "date": "2026-06-12",
+   "gross": 1851.36,
+   "returned": 610.1,
+   "net": 1241.26,
+   "orders": 104
+  },
+  {
+   "date": "2026-06-13",
+   "gross": 1529.1,
+   "returned": 436.68,
+   "net": 1092.42,
+   "orders": 116
+  },
+  {
+   "date": "2026-06-14",
+   "gross": 2155.58,
+   "returned": 1443.19,
+   "net": 712.39,
+   "orders": 118
+  },
+  {
+   "date": "2026-06-15",
+   "gross": 2003.4,
+   "returned": 261.98,
+   "net": 1741.42,
+   "orders": 94
+  },
+  {
+   "date": "2026-06-16",
+   "gross": 2850.26,
+   "returned": 681.89,
+   "net": 2168.37,
+   "orders": 107
+  },
+  {
+   "date": "2026-06-17",
+   "gross": 3632.9,
+   "returned": 1041.13,
+   "net": 2591.77,
+   "orders": 113
+  },
+  {
+   "date": "2026-06-18",
+   "gross": 3007.06,
+   "returned": 1099.36,
+   "net": 1907.7,
+   "orders": 124
+  },
+  {
+   "date": "2026-06-19",
+   "gross": 1682.23,
+   "returned": 1599.92,
+   "net": 82.31,
+   "orders": 118
+  },
+  {
+   "date": "2026-06-20",
+   "gross": 2371.88,
+   "returned": 1475.57,
+   "net": 896.31,
+   "orders": 112
+  },
+  {
+   "date": "2026-06-21",
+   "gross": 1641.59,
+   "returned": 652.36,
+   "net": 989.23,
+   "orders": 131
+  },
+  {
+   "date": "2026-06-22",
+   "gross": 2544.16,
+   "returned": 603.61,
+   "net": 1940.55,
+   "orders": 117
+  },
+  {
+   "date": "2026-06-23",
+   "gross": 2638.54,
+   "returned": 966.56,
+   "net": 1671.98,
+   "orders": 115
+  },
+  {
+   "date": "2026-06-24",
+   "gross": 1830.68,
+   "returned": 1496.79,
+   "net": 333.89,
+   "orders": 135
+  },
+  {
+   "date": "2026-06-25",
+   "gross": 1822.0,
+   "returned": 1004.32,
+   "net": 817.68,
+   "orders": 115
+  },
+  {
+   "date": "2026-06-26",
+   "gross": 633.33,
+   "returned": 918.78,
+   "net": -285.45,
+   "orders": 116
+  },
+  {
+   "date": "2026-06-27",
+   "gross": 2965.47,
+   "returned": 877.87,
+   "net": 2087.6,
+   "orders": 121
+  },
+  {
+   "date": "2026-06-28",
+   "gross": 2194.26,
+   "returned": 821.49,
+   "net": 1372.77,
+   "orders": 120
+  },
+  {
+   "date": "2026-06-29",
+   "gross": 2217.49,
+   "returned": 1265.63,
+   "net": 951.86,
+   "orders": 122
+  },
+  {
+   "date": "2026-06-30",
+   "gross": 2588.66,
+   "returned": 1215.2,
+   "net": 1373.46,
+   "orders": 124
+  },
+  {
+   "date": "2026-07-01",
+   "gross": 1622.37,
+   "returned": 690.83,
+   "net": 931.54,
+   "orders": 106
+  },
+  {
+   "date": "2026-07-02",
+   "gross": 3465.58,
+   "returned": 1557.38,
+   "net": 1908.2,
+   "orders": 124
+  },
+  {
+   "date": "2026-07-03",
+   "gross": 1573.8,
+   "returned": 512.67,
+   "net": 1061.13,
+   "orders": 113
+  },
+  {
+   "date": "2026-07-04",
+   "gross": 2002.34,
+   "returned": 1638.19,
+   "net": 364.15,
+   "orders": 108
+  },
+  {
+   "date": "2026-07-05",
+   "gross": 2008.25,
+   "returned": 1151.84,
+   "net": 856.41,
+   "orders": 120
+  },
+  {
+   "date": "2026-07-06",
+   "gross": 2304.4,
+   "returned": 1170.46,
+   "net": 1133.94,
+   "orders": 117
+  },
+  {
+   "date": "2026-07-07",
+   "gross": 3123.1,
+   "returned": 1319.13,
+   "net": 1803.97,
+   "orders": 114
+  },
+  {
+   "date": "2026-07-08",
+   "gross": 2518.02,
+   "returned": 905.77,
+   "net": 1612.25,
+   "orders": 114
+  },
+  {
+   "date": "2026-07-09",
+   "gross": 3331.01,
+   "returned": 795.57,
+   "net": 2535.44,
+   "orders": 129
+  },
+  {
+   "date": "2026-07-10",
+   "gross": 1701.67,
+   "returned": 1128.82,
+   "net": 572.85,
+   "orders": 110
+  },
+  {
+   "date": "2026-07-11",
+   "gross": 2510.69,
+   "returned": 1136.2,
+   "net": 1374.49,
+   "orders": 122
+  },
+  {
+   "date": "2026-07-12",
+   "gross": 2438.94,
+   "returned": 1433.2,
+   "net": 1005.74,
+   "orders": 133
+  },
+  {
+   "date": "2026-07-13",
+   "gross": 3036.74,
+   "returned": 1724.25,
+   "net": 1312.49,
+   "orders": 141
+  },
+  {
+   "date": "2026-07-14",
+   "gross": 1339.01,
+   "returned": 1148.67,
+   "net": 190.34,
+   "orders": 115
+  },
+  {
+   "date": "2026-07-15",
+   "gross": 5400.05,
+   "returned": 1589.15,
+   "net": 3810.9,
+   "orders": 148
+  },
+  {
+   "date": "2026-07-16",
+   "gross": 2496.41,
+   "returned": 737.53,
+   "net": 1758.88,
+   "orders": 107
+  },
+  {
+   "date": "2026-07-17",
+   "gross": 2977.04,
+   "returned": 1577.77,
+   "net": 1399.27,
+   "orders": 108
+  },
+  {
+   "date": "2026-07-18",
+   "gross": 2851.61,
+   "returned": 1624.83,
+   "net": 1226.78,
+   "orders": 122
+  },
+  {
+   "date": "2026-07-19",
+   "gross": 2410.72,
+   "returned": 1225.67,
+   "net": 1185.05,
+   "orders": 133
+  },
+  {
+   "date": "2026-07-20",
+   "gross": 2650.93,
+   "returned": 1379.45,
+   "net": 1271.48,
+   "orders": 115
+  },
+  {
+   "date": "2026-07-21",
+   "gross": 2968.19,
+   "returned": 394.84,
+   "net": 2573.35,
+   "orders": 111
+  },
+  {
+   "date": "2026-07-22",
+   "gross": 4674.59,
+   "returned": 1009.37,
+   "net": 3665.22,
+   "orders": 128
+  },
+  {
+   "date": "2026-07-23",
+   "gross": 3392.84,
+   "returned": 485.98,
+   "net": 2906.86,
+   "orders": 126
+  },
+  {
+   "date": "2026-07-24",
+   "gross": 1861.74,
+   "returned": 2015.72,
+   "net": -153.98,
+   "orders": 112
+  },
+  {
+   "date": "2026-07-25",
+   "gross": 2433.84,
+   "returned": 1062.72,
+   "net": 1371.12,
+   "orders": 133
+  },
+  {
+   "date": "2026-07-26",
+   "gross": 3881.16,
+   "returned": 585.85,
+   "net": 3295.31,
+   "orders": 146
+  },
+  {
+   "date": "2026-07-27",
+   "gross": 4096.4,
+   "returned": 1558.69,
+   "net": 2537.71,
+   "orders": 139
+  },
+  {
+   "date": "2026-07-28",
+   "gross": 2830.31,
+   "returned": 920.46,
+   "net": 1909.85,
+   "orders": 111
+  },
+  {
+   "date": "2026-07-29",
+   "gross": 2905.16,
+   "returned": 1132.56,
+   "net": 1772.6,
+   "orders": 126
+  },
+  {
+   "date": "2026-07-30",
+   "gross": 2472.16,
+   "returned": 832.12,
+   "net": 1640.04,
+   "orders": 130
+  },
+  {
+   "date": "2026-07-31",
+   "gross": 2880.85,
+   "returned": 1153.77,
+   "net": 1727.08,
+   "orders": 120
+  },
+  {
+   "date": "2026-08-01",
+   "gross": 2250.0,
+   "returned": 780.64,
+   "net": 1469.36,
+   "orders": 125
+  },
+  {
+   "date": "2026-08-02",
+   "gross": 2918.77,
+   "returned": 1288.72,
+   "net": 1630.05,
+   "orders": 117
+  },
+  {
+   "date": "2026-08-03",
+   "gross": 3465.69,
+   "returned": 966.42,
+   "net": 2499.27,
+   "orders": 124
+  },
+  {
+   "date": "2026-08-04",
+   "gross": 2398.53,
+   "returned": 1453.77,
+   "net": 944.76,
+   "orders": 120
+  },
+  {
+   "date": "2026-08-05",
+   "gross": 3471.75,
+   "returned": 1277.82,
+   "net": 2193.93,
+   "orders": 122
+  },
+  {
+   "date": "2026-08-06",
+   "gross": 3636.1,
+   "returned": 1020.09,
+   "net": 2616.01,
+   "orders": 122
+  },
+  {
+   "date": "2026-08-07",
+   "gross": 5132.66,
+   "returned": 858.82,
+   "net": 4273.84,
+   "orders": 144
+  },
+  {
+   "date": "2026-08-08",
+   "gross": 2518.59,
+   "returned": 237.99,
+   "net": 2280.6,
+   "orders": 123
+  },
+  {
+   "date": "2026-08-09",
+   "gross": 2483.51,
+   "returned": 1319.99,
+   "net": 1163.52,
+   "orders": 138
+  },
+  {
+   "date": "2026-08-10",
+   "gross": 2764.65,
+   "returned": 1395.58,
+   "net": 1369.07,
+   "orders": 150
+  },
+  {
+   "date": "2026-08-11",
+   "gross": 1844.4,
+   "returned": 577.29,
+   "net": 1267.11,
+   "orders": 121
+  },
+  {
+   "date": "2026-08-12",
+   "gross": 2696.12,
+   "returned": 555.59,
+   "net": 2140.53,
+   "orders": 143
+  },
+  {
+   "date": "2026-08-13",
+   "gross": 2532.67,
+   "returned": 267.94,
+   "net": 2264.73,
+   "orders": 116
+  },
+  {
+   "date": "2026-08-14",
+   "gross": 2164.47,
+   "returned": 1348.7,
+   "net": 815.77,
+   "orders": 110
+  },
+  {
+   "date": "2026-08-15",
+   "gross": 2729.09,
+   "returned": 1688.4,
+   "net": 1040.69,
+   "orders": 133
+  },
+  {
+   "date": "2026-08-16",
+   "gross": 3933.58,
+   "returned": 1593.73,
+   "net": 2339.85,
+   "orders": 142
+  },
+  {
+   "date": "2026-08-17",
+   "gross": 4199.83,
+   "returned": 917.63,
+   "net": 3282.2,
+   "orders": 128
+  },
+  {
+   "date": "2026-08-18",
+   "gross": 2993.01,
+   "returned": 978.49,
+   "net": 2014.52,
+   "orders": 124
+  },
+  {
+   "date": "2026-08-19",
+   "gross": 2322.38,
+   "returned": 1261.82,
+   "net": 1060.56,
+   "orders": 129
+  },
+  {
+   "date": "2026-08-20",
+   "gross": 2826.53,
+   "returned": 346.74,
+   "net": 2479.79,
+   "orders": 137
+  },
+  {
+   "date": "2026-08-21",
+   "gross": 2419.05,
+   "returned": 397.14,
+   "net": 2021.91,
+   "orders": 149
+  },
+  {
+   "date": "2026-08-22",
+   "gross": 2150.89,
+   "returned": 1040.37,
+   "net": 1110.52,
+   "orders": 135
+  },
+  {
+   "date": "2026-08-23",
+   "gross": 2622.44,
+   "returned": 977.6,
+   "net": 1644.84,
+   "orders": 116
+  },
+  {
+   "date": "2026-08-24",
+   "gross": 3052.21,
+   "returned": 1606.97,
+   "net": 1445.24,
+   "orders": 146
+  },
+  {
+   "date": "2026-08-25",
+   "gross": 3537.4,
+   "returned": 1294.11,
+   "net": 2243.29,
+   "orders": 158
+  },
+  {
+   "date": "2026-08-26",
+   "gross": 2289.81,
+   "returned": 2112.19,
+   "net": 177.62,
+   "orders": 151
+  },
+  {
+   "date": "2026-08-27",
+   "gross": 3600.67,
+   "returned": 1802.06,
+   "net": 1798.61,
+   "orders": 125
+  },
+  {
+   "date": "2026-08-28",
+   "gross": 4632.86,
+   "returned": 1042.55,
+   "net": 3590.31,
+   "orders": 150
+  },
+  {
+   "date": "2026-08-29",
+   "gross": 3625.36,
+   "returned": 1909.29,
+   "net": 1716.07,
+   "orders": 152
+  },
+  {
+   "date": "2026-08-30",
+   "gross": 3036.21,
+   "returned": 2119.23,
+   "net": 916.98,
+   "orders": 135
+  },
+  {
+   "date": "2026-08-31",
+   "gross": 2873.98,
+   "returned": 1179.06,
+   "net": 1694.92,
+   "orders": 128
+  },
+  {
+   "date": "2026-09-01",
+   "gross": 1845.81,
+   "returned": 758.18,
+   "net": 1087.63,
+   "orders": 129
+  },
+  {
+   "date": "2026-09-02",
+   "gross": 1821.38,
+   "returned": 1284.85,
+   "net": 536.53,
+   "orders": 119
+  },
+  {
+   "date": "2026-09-03",
+   "gross": 2217.08,
+   "returned": 638.79,
+   "net": 1578.29,
+   "orders": 137
+  },
+  {
+   "date": "2026-09-04",
+   "gross": 2161.38,
+   "returned": 1307.77,
+   "net": 853.61,
+   "orders": 154
+  },
+  {
+   "date": "2026-09-05",
+   "gross": 3073.08,
+   "returned": 1115.1,
+   "net": 1957.98,
+   "orders": 127
+  },
+  {
+   "date": "2026-09-06",
+   "gross": 3139.65,
+   "returned": 754.38,
+   "net": 2385.27,
+   "orders": 146
+  },
+  {
+   "date": "2026-09-07",
+   "gross": 4168.02,
+   "returned": 1241.6,
+   "net": 2926.42,
+   "orders": 142
+  },
+  {
+   "date": "2026-09-08",
+   "gross": 3366.76,
+   "returned": 902.95,
+   "net": 2463.81,
+   "orders": 140
+  },
+  {
+   "date": "2026-09-09",
+   "gross": 3035.18,
+   "returned": 1224.18,
+   "net": 1811.0,
+   "orders": 148
+  },
+  {
+   "date": "2026-09-10",
+   "gross": 3813.62,
+   "returned": 1298.72,
+   "net": 2514.9,
+   "orders": 140
+  },
+  {
+   "date": "2026-09-11",
+   "gross": 3975.07,
+   "returned": 969.4,
+   "net": 3005.67,
+   "orders": 149
+  },
+  {
+   "date": "2026-09-12",
+   "gross": 2368.02,
+   "returned": 859.87,
+   "net": 1508.15,
+   "orders": 124
+  },
+  {
+   "date": "2026-09-13",
+   "gross": 2928.24,
+   "returned": 1790.3,
+   "net": 1137.94,
+   "orders": 138
+  },
+  {
+   "date": "2026-09-14",
+   "gross": 2702.82,
+   "returned": 2113.89,
+   "net": 588.93,
+   "orders": 148
+  },
+  {
+   "date": "2026-09-15",
+   "gross": 3741.89,
+   "returned": 1506.46,
+   "net": 2235.43,
+   "orders": 142
+  },
+  {
+   "date": "2026-09-16",
+   "gross": 2390.95,
+   "returned": 1618.8,
+   "net": 772.15,
+   "orders": 132
+  },
+  {
+   "date": "2026-09-17",
+   "gross": 2714.28,
+   "returned": 1497.64,
+   "net": 1216.64,
+   "orders": 132
+  },
+  {
+   "date": "2026-09-18",
+   "gross": 3034.57,
+   "returned": 667.03,
+   "net": 2367.54,
+   "orders": 128
+  },
+  {
+   "date": "2026-09-19",
+   "gross": 1716.29,
+   "returned": 1779.06,
+   "net": -62.77,
+   "orders": 101
+  },
+  {
+   "date": "2026-09-20",
+   "gross": 2664.61,
+   "returned": 1365.17,
+   "net": 1299.44,
+   "orders": 144
+  },
+  {
+   "date": "2026-09-21",
+   "gross": 4526.81,
+   "returned": 2233.08,
+   "net": 2293.73,
+   "orders": 150
+  },
+  {
+   "date": "2026-09-22",
+   "gross": 2010.75,
+   "returned": 935.86,
+   "net": 1074.89,
+   "orders": 142
+  },
+  {
+   "date": "2026-09-23",
+   "gross": 1783.78,
+   "returned": 902.48,
+   "net": 881.3,
+   "orders": 126
+  },
+  {
+   "date": "2026-09-24",
+   "gross": 2567.6,
+   "returned": 1446.62,
+   "net": 1120.98,
+   "orders": 153
+  },
+  {
+   "date": "2026-09-25",
+   "gross": 2447.15,
+   "returned": 1505.85,
+   "net": 941.3,
+   "orders": 136
+  },
+  {
+   "date": "2026-09-26",
+   "gross": 5000.93,
+   "returned": 1553.78,
+   "net": 3447.15,
+   "orders": 159
+  },
+  {
+   "date": "2026-09-27",
+   "gross": 4047.03,
+   "returned": 1718.89,
+   "net": 2328.14,
+   "orders": 158
+  },
+  {
+   "date": "2026-09-28",
+   "gross": 2669.02,
+   "returned": 1033.73,
+   "net": 1635.29,
+   "orders": 135
+  },
+  {
+   "date": "2026-09-29",
+   "gross": 2676.29,
+   "returned": 1103.65,
+   "net": 1572.64,
+   "orders": 153
+  },
+  {
+   "date": "2026-09-30",
+   "gross": 2399.31,
+   "returned": 1609.71,
+   "net": 789.6,
+   "orders": 166
+  },
+  {
+   "date": "2026-10-01",
+   "gross": 2525.46,
+   "returned": 595.72,
+   "net": 1929.74,
+   "orders": 155
+  },
+  {
+   "date": "2026-10-02",
+   "gross": 2890.62,
+   "returned": 2493.3,
+   "net": 397.32,
+   "orders": 146
+  },
+  {
+   "date": "2026-10-03",
+   "gross": 2516.84,
+   "returned": 1297.22,
+   "net": 1219.62,
+   "orders": 146
+  },
+  {
+   "date": "2026-10-04",
+   "gross": 2386.68,
+   "returned": 1585.49,
+   "net": 801.19,
+   "orders": 163
+  },
+  {
+   "date": "2026-10-05",
+   "gross": 2867.47,
+   "returned": 719.64,
+   "net": 2147.83,
+   "orders": 175
+  },
+  {
+   "date": "2026-10-06",
+   "gross": 4094.73,
+   "returned": 978.91,
+   "net": 3115.82,
+   "orders": 151
+  },
+  {
+   "date": "2026-10-07",
+   "gross": 2216.68,
+   "returned": 2186.99,
+   "net": 29.69,
+   "orders": 160
+  },
+  {
+   "date": "2026-10-08",
+   "gross": 1626.17,
+   "returned": 1088.53,
+   "net": 537.64,
+   "orders": 133
+  },
+  {
+   "date": "2026-10-09",
+   "gross": 3214.66,
+   "returned": 1080.72,
+   "net": 2133.94,
+   "orders": 146
+  },
+  {
+   "date": "2026-10-10",
+   "gross": 2930.88,
+   "returned": 1045.72,
+   "net": 1885.16,
+   "orders": 153
+  },
+  {
+   "date": "2026-10-11",
+   "gross": 4455.49,
+   "returned": 993.89,
+   "net": 3461.6,
+   "orders": 173
+  },
+  {
+   "date": "2026-10-12",
+   "gross": 3898.65,
+   "returned": 1179.32,
+   "net": 2719.33,
+   "orders": 166
+  },
+  {
+   "date": "2026-10-13",
+   "gross": 4212.07,
+   "returned": 2127.2,
+   "net": 2084.87,
+   "orders": 152
+  },
+  {
+   "date": "2026-10-14",
+   "gross": 2154.24,
+   "returned": 1044.72,
+   "net": 1109.52,
+   "orders": 160
+  },
+  {
+   "date": "2026-10-15",
+   "gross": 4034.79,
+   "returned": 560.56,
+   "net": 3474.23,
+   "orders": 179
+  },
+  {
+   "date": "2026-10-16",
+   "gross": 2429.55,
+   "returned": 1050.65,
+   "net": 1378.9,
+   "orders": 149
+  },
+  {
+   "date": "2026-10-17",
+   "gross": 3251.27,
+   "returned": 979.5,
+   "net": 2271.77,
+   "orders": 188
+  },
+  {
+   "date": "2026-10-18",
+   "gross": 2444.03,
+   "returned": 1430.17,
+   "net": 1013.86,
+   "orders": 163
+  },
+  {
+   "date": "2026-10-19",
+   "gross": 4524.91,
+   "returned": 1438.83,
+   "net": 3086.08,
+   "orders": 165
+  },
+  {
+   "date": "2026-10-20",
+   "gross": 3602.37,
+   "returned": 1538.9,
+   "net": 2063.47,
+   "orders": 188
+  },
+  {
+   "date": "2026-10-21",
+   "gross": 3096.41,
+   "returned": 2328.66,
+   "net": 767.75,
+   "orders": 179
+  },
+  {
+   "date": "2026-10-22",
+   "gross": 2047.98,
+   "returned": 1532.79,
+   "net": 515.19,
+   "orders": 139
+  },
+  {
+   "date": "2026-10-23",
+   "gross": 3787.24,
+   "returned": 1841.46,
+   "net": 1945.78,
+   "orders": 167
+  },
+  {
+   "date": "2026-10-24",
+   "gross": 4165.62,
+   "returned": 1053.73,
+   "net": 3111.89,
+   "orders": 177
+  },
+  {
+   "date": "2026-10-25",
+   "gross": 2997.81,
+   "returned": 721.9,
+   "net": 2275.91,
+   "orders": 147
+  },
+  {
+   "date": "2026-10-26",
+   "gross": 4139.08,
+   "returned": 1454.4,
+   "net": 2684.68,
+   "orders": 213
+  },
+  {
+   "date": "2026-10-27",
+   "gross": 3993.44,
+   "returned": 986.14,
+   "net": 3007.3,
+   "orders": 153
+  },
+  {
+   "date": "2026-10-28",
+   "gross": 3080.69,
+   "returned": 1708.9,
+   "net": 1371.79,
+   "orders": 183
+  },
+  {
+   "date": "2026-10-29",
+   "gross": 3945.29,
+   "returned": 2131.0,
+   "net": 1814.29,
+   "orders": 181
+  },
+  {
+   "date": "2026-10-30",
+   "gross": 5999.11,
+   "returned": 1983.79,
+   "net": 4015.32,
+   "orders": 188
+  },
+  {
+   "date": "2026-10-31",
+   "gross": 4762.3,
+   "returned": 1441.82,
+   "net": 3320.48,
+   "orders": 183
+  },
+  {
+   "date": "2026-11-01",
+   "gross": 3322.8,
+   "returned": 1391.75,
+   "net": 1931.05,
+   "orders": 192
+  },
+  {
+   "date": "2026-11-02",
+   "gross": 4250.15,
+   "returned": 1324.26,
+   "net": 2925.89,
+   "orders": 192
+  },
+  {
+   "date": "2026-11-03",
+   "gross": 3899.4,
+   "returned": 1217.93,
+   "net": 2681.47,
+   "orders": 178
+  },
+  {
+   "date": "2026-11-04",
+   "gross": 4877.95,
+   "returned": 2109.09,
+   "net": 2768.86,
+   "orders": 185
+  },
+  {
+   "date": "2026-11-05",
+   "gross": 2643.81,
+   "returned": 778.22,
+   "net": 1865.59,
+   "orders": 184
+  },
+  {
+   "date": "2026-11-06",
+   "gross": 4100.93,
+   "returned": 1431.06,
+   "net": 2669.87,
+   "orders": 163
+  },
+  {
+   "date": "2026-11-07",
+   "gross": 4483.48,
+   "returned": 2158.72,
+   "net": 2324.76,
+   "orders": 193
+  },
+  {
+   "date": "2026-11-08",
+   "gross": 4009.76,
+   "returned": 1946.21,
+   "net": 2063.55,
+   "orders": 176
+  },
+  {
+   "date": "2026-11-09",
+   "gross": 4278.03,
+   "returned": 1529.67,
+   "net": 2748.36,
+   "orders": 206
+  },
+  {
+   "date": "2026-11-10",
+   "gross": 3507.68,
+   "returned": 1655.42,
+   "net": 1852.26,
+   "orders": 181
+  },
+  {
+   "date": "2026-11-11",
+   "gross": 2988.02,
+   "returned": 442.8,
+   "net": 2545.22,
+   "orders": 149
+  },
+  {
+   "date": "2026-11-12",
+   "gross": 4536.14,
+   "returned": 2228.4,
+   "net": 2307.74,
+   "orders": 217
+  },
+  {
+   "date": "2026-11-13",
+   "gross": 5045.69,
+   "returned": 2929.85,
+   "net": 2115.84,
+   "orders": 186
+  },
+  {
+   "date": "2026-11-14",
+   "gross": 3717.06,
+   "returned": 1717.38,
+   "net": 1999.68,
+   "orders": 189
+  },
+  {
+   "date": "2026-11-15",
+   "gross": 5059.48,
+   "returned": 1490.52,
+   "net": 3568.96,
+   "orders": 188
+  },
+  {
+   "date": "2026-11-16",
+   "gross": 3767.97,
+   "returned": 1124.05,
+   "net": 2643.92,
+   "orders": 179
+  },
+  {
+   "date": "2026-11-17",
+   "gross": 4928.08,
+   "returned": 2084.87,
+   "net": 2843.21,
+   "orders": 191
+  },
+  {
+   "date": "2026-11-18",
+   "gross": 4733.72,
+   "returned": 2485.93,
+   "net": 2247.79,
+   "orders": 226
+  },
+  {
+   "date": "2026-11-19",
+   "gross": 4696.45,
+   "returned": 2113.88,
+   "net": 2582.57,
+   "orders": 198
+  },
+  {
+   "date": "2026-11-20",
+   "gross": 5126.09,
+   "returned": 1280.03,
+   "net": 3846.06,
+   "orders": 187
+  },
+  {
+   "date": "2026-11-21",
+   "gross": 3996.41,
+   "returned": 2369.09,
+   "net": 1627.32,
+   "orders": 195
+  },
+  {
+   "date": "2026-11-22",
+   "gross": 5278.28,
+   "returned": 1263.97,
+   "net": 4014.31,
+   "orders": 197
+  },
+  {
+   "date": "2026-11-23",
+   "gross": 4336.92,
+   "returned": 1813.76,
+   "net": 2523.16,
+   "orders": 212
+  },
+  {
+   "date": "2026-11-24",
+   "gross": 6037.51,
+   "returned": 1898.7,
+   "net": 4138.81,
+   "orders": 219
+  },
+  {
+   "date": "2026-11-25",
+   "gross": 3292.44,
+   "returned": 2894.47,
+   "net": 397.97,
+   "orders": 208
+  },
+  {
+   "date": "2026-11-26",
+   "gross": 2896.43,
+   "returned": 1920.76,
+   "net": 975.67,
+   "orders": 210
+  },
+  {
+   "date": "2026-11-27",
+   "gross": 3961.26,
+   "returned": 1148.13,
+   "net": 2813.13,
+   "orders": 206
+  },
+  {
+   "date": "2026-11-28",
+   "gross": 4231.26,
+   "returned": 1549.56,
+   "net": 2681.7,
+   "orders": 231
+  },
+  {
+   "date": "2026-11-29",
+   "gross": 2477.03,
+   "returned": 1322.49,
+   "net": 1154.54,
+   "orders": 193
+  },
+  {
+   "date": "2026-11-30",
+   "gross": 3130.58,
+   "returned": 3317.26,
+   "net": -186.68,
+   "orders": 211
+  }
+ ],
+ "brandsTop": [
+  {
+   "brand": "Calvin Klein",
+   "products": 497,
+   "completedUnits": 842,
+   "returnedUnits": 353,
+   "completedRevenue": 53489.37,
+   "returnedRevenue": 22321.98,
+   "netRevenue": 31167.39,
+   "estGrossProfit": 28314.64,
+   "marginPct": 52.94,
+   "returnedUnitShare": 29.54
+  },
+  {
+   "brand": "Diesel",
+   "products": 218,
+   "completedUnits": 376,
+   "returnedUnits": 138,
+   "completedRevenue": 50282.26,
+   "returnedRevenue": 18769.36,
+   "netRevenue": 31512.9,
+   "estGrossProfit": 24853.87,
+   "marginPct": 49.43,
+   "returnedUnitShare": 26.85
+  },
+  {
+   "brand": "Carhartt",
+   "products": 388,
+   "completedUnits": 678,
+   "returnedUnits": 247,
+   "completedRevenue": 49464.2,
+   "returnedRevenue": 17060.31,
+   "netRevenue": 32403.89,
+   "estGrossProfit": 26319.28,
+   "marginPct": 53.21,
+   "returnedUnitShare": 26.7
+  },
+  {
+   "brand": "7 For All Mankind",
+   "products": 176,
+   "completedUnits": 285,
+   "returnedUnits": 107,
+   "completedRevenue": 45698.6,
+   "returnedRevenue": 16697.35,
+   "netRevenue": 29001.25,
+   "estGrossProfit": 21973.69,
+   "marginPct": 48.08,
+   "returnedUnitShare": 27.3
+  },
+  {
+   "brand": "True Religion",
+   "products": 141,
+   "completedUnits": 204,
+   "returnedUnits": 93,
+   "completedRevenue": 41306.89,
+   "returnedRevenue": 19560.33,
+   "netRevenue": 21746.56,
+   "estGrossProfit": 19801.88,
+   "marginPct": 47.94,
+   "returnedUnitShare": 31.31
+  },
+  {
+   "brand": "Volcom",
+   "products": 292,
+   "completedUnits": 488,
+   "returnedUnits": 172,
+   "completedRevenue": 28206.87,
+   "returnedRevenue": 11098.29,
+   "netRevenue": 17108.58,
+   "estGrossProfit": 13736.88,
+   "marginPct": 48.7,
+   "returnedUnitShare": 26.06
+  },
+  {
+   "brand": "Quiksilver",
+   "products": 257,
+   "completedUnits": 464,
+   "returnedUnits": 174,
+   "completedRevenue": 27804.15,
+   "returnedRevenue": 9621.78,
+   "netRevenue": 18182.37,
+   "estGrossProfit": 12812.94,
+   "marginPct": 46.08,
+   "returnedUnitShare": 27.27
+  },
+  {
+   "brand": "The North Face",
+   "products": 36,
+   "completedUnits": 60,
+   "returnedUnits": 17,
+   "completedRevenue": 27186.28,
+   "returnedRevenue": 7088.39,
+   "netRevenue": 20097.89,
+   "estGrossProfit": 15198.45,
+   "marginPct": 55.9,
+   "returnedUnitShare": 22.08
+  },
+  {
+   "brand": "Tommy Hilfiger",
+   "products": 251,
+   "completedUnits": 376,
+   "returnedUnits": 160,
+   "completedRevenue": 26835.8,
+   "returnedRevenue": 11616.03,
+   "netRevenue": 15219.77,
+   "estGrossProfit": 14693.68,
+   "marginPct": 54.75,
+   "returnedUnitShare": 29.85
+  },
+  {
+   "brand": "Ray-Ban",
+   "products": 135,
+   "completedUnits": 216,
+   "returnedUnits": 99,
+   "completedRevenue": 25137.73,
+   "returnedRevenue": 11592.63,
+   "netRevenue": 13545.1,
+   "estGrossProfit": 14493.21,
+   "marginPct": 57.66,
+   "returnedUnitShare": 31.43
+  },
+  {
+   "brand": "Columbia",
+   "products": 236,
+   "completedUnits": 330,
+   "returnedUnits": 179,
+   "completedRevenue": 24346.76,
+   "returnedRevenue": 13037.79,
+   "netRevenue": 11308.97,
+   "estGrossProfit": 13157.64,
+   "marginPct": 54.04,
+   "returnedUnitShare": 35.17
+  },
+  {
+   "brand": "Joe's Jeans",
+   "products": 110,
+   "completedUnits": 155,
+   "returnedUnits": 69,
+   "completedRevenue": 23670.27,
+   "returnedRevenue": 10739.7,
+   "netRevenue": 12930.57,
+   "estGrossProfit": 11381.28,
+   "marginPct": 48.08,
+   "returnedUnitShare": 30.8
+  },
+  {
+   "brand": "Orvis",
+   "products": 110,
+   "completedUnits": 196,
+   "returnedUnits": 81,
+   "completedRevenue": 23494.0,
+   "returnedRevenue": 10427.0,
+   "netRevenue": 13067.0,
+   "estGrossProfit": 12767.42,
+   "marginPct": 54.34,
+   "returnedUnitShare": 29.24
+  },
+  {
+   "brand": "Oakley",
+   "products": 130,
+   "completedUnits": 214,
+   "returnedUnits": 108,
+   "completedRevenue": 21952.81,
+   "returnedRevenue": 11931.19,
+   "netRevenue": 10021.62,
+   "estGrossProfit": 12099.11,
+   "marginPct": 55.11,
+   "returnedUnitShare": 33.54
+  },
+  {
+   "brand": "Allegra K",
+   "products": 1034,
+   "completedUnits": 1499,
+   "returnedUnits": 582,
+   "completedRevenue": 21483.4,
+   "returnedRevenue": 8370.9,
+   "netRevenue": 13112.5,
+   "estGrossProfit": 11363.09,
+   "marginPct": 52.89,
+   "returnedUnitShare": 27.97
+  },
+  {
+   "brand": "Jones New York",
+   "products": 150,
+   "completedUnits": 208,
+   "returnedUnits": 89,
+   "completedRevenue": 20268.58,
+   "returnedRevenue": 9382.0,
+   "netRevenue": 10886.58,
+   "estGrossProfit": 11170.13,
+   "marginPct": 55.11,
+   "returnedUnitShare": 29.97
+  },
+  {
+   "brand": "Levi's",
+   "products": 259,
+   "completedUnits": 395,
+   "returnedUnits": 154,
+   "completedRevenue": 19810.47,
+   "returnedRevenue": 7886.1,
+   "netRevenue": 11924.37,
+   "estGrossProfit": 9715.75,
+   "marginPct": 49.04,
+   "returnedUnitShare": 28.05
+  },
+  {
+   "brand": "Mountain Hardwear",
+   "products": 66,
+   "completedUnits": 104,
+   "returnedUnits": 38,
+   "completedRevenue": 19576.33,
+   "returnedRevenue": 6675.84,
+   "netRevenue": 12900.49,
+   "estGrossProfit": 10808.43,
+   "marginPct": 55.21,
+   "returnedUnitShare": 26.76
+  },
+  {
+   "brand": "Lucky Brand",
+   "products": 172,
+   "completedUnits": 272,
+   "returnedUnits": 111,
+   "completedRevenue": 19553.96,
+   "returnedRevenue": 7996.57,
+   "netRevenue": 11557.39,
+   "estGrossProfit": 9397.94,
+   "marginPct": 48.06,
+   "returnedUnitShare": 28.98
+  },
+  {
+   "brand": "G-Star",
+   "products": 75,
+   "completedUnits": 136,
+   "returnedUnits": 60,
+   "completedRevenue": 19000.91,
+   "returnedRevenue": 7738.37,
+   "netRevenue": 11262.54,
+   "estGrossProfit": 9462.99,
+   "marginPct": 49.8,
+   "returnedUnitShare": 30.61
+  },
+  {
+   "brand": "Hurley",
+   "products": 231,
+   "completedUnits": 360,
+   "returnedUnits": 146,
+   "completedRevenue": 18814.87,
+   "returnedRevenue": 6839.63,
+   "netRevenue": 11975.24,
+   "estGrossProfit": 8820.19,
+   "marginPct": 46.88,
+   "returnedUnitShare": 28.85
+  },
+  {
+   "brand": "Kenneth Cole",
+   "products": 121,
+   "completedUnits": 210,
+   "returnedUnits": 91,
+   "completedRevenue": 18280.52,
+   "returnedRevenue": 7374.25,
+   "netRevenue": 10906.27,
+   "estGrossProfit": 9873.96,
+   "marginPct": 54.01,
+   "returnedUnitShare": 30.23
+  },
+  {
+   "brand": "Arc'teryx",
+   "products": 40,
+   "completedUnits": 51,
+   "returnedUnits": 25,
+   "completedRevenue": 18096.9,
+   "returnedRevenue": 8800.9,
+   "netRevenue": 9296.0,
+   "estGrossProfit": 10091.46,
+   "marginPct": 55.76,
+   "returnedUnitShare": 32.89
+  },
+  {
+   "brand": "Ralph Lauren",
+   "products": 118,
+   "completedUnits": 190,
+   "returnedUnits": 77,
+   "completedRevenue": 17572.18,
+   "returnedRevenue": 6863.63,
+   "netRevenue": 10708.55,
+   "estGrossProfit": 9367.71,
+   "marginPct": 53.31,
+   "returnedUnitShare": 28.84
+  },
+  {
+   "brand": "Nautica",
+   "products": 263,
+   "completedUnits": 440,
+   "returnedUnits": 156,
+   "completedRevenue": 17167.79,
+   "returnedRevenue": 6339.05,
+   "netRevenue": 10828.74,
+   "estGrossProfit": 8779.3,
+   "marginPct": 51.14,
+   "returnedUnitShare": 26.17
+  },
+  {
+   "brand": "Dockers",
+   "products": 220,
+   "completedUnits": 359,
+   "returnedUnits": 137,
+   "completedRevenue": 15088.22,
+   "returnedRevenue": 6159.17,
+   "netRevenue": 8929.05,
+   "estGrossProfit": 8083.96,
+   "marginPct": 53.58,
+   "returnedUnitShare": 27.62
+  },
+  {
+   "brand": "Canada Goose",
+   "products": 18,
+   "completedUnits": 24,
+   "returnedUnits": 7,
+   "completedRevenue": 14624.76,
+   "returnedRevenue": 4150.0,
+   "netRevenue": 10474.76,
+   "estGrossProfit": 8202.51,
+   "marginPct": 56.09,
+   "returnedUnitShare": 22.58
+  },
+  {
+   "brand": "Wrangler",
+   "products": 188,
+   "completedUnits": 333,
+   "returnedUnits": 148,
+   "completedRevenue": 14265.58,
+   "returnedRevenue": 6374.62,
+   "netRevenue": 7890.96,
+   "estGrossProfit": 6707.76,
+   "marginPct": 47.02,
+   "returnedUnitShare": 30.77
+  },
+  {
+   "brand": "Anne Klein",
+   "products": 113,
+   "completedUnits": 149,
+   "returnedUnits": 77,
+   "completedRevenue": 14233.11,
+   "returnedRevenue": 6860.77,
+   "netRevenue": 7372.34,
+   "estGrossProfit": 7806.84,
+   "marginPct": 54.85,
+   "returnedUnitShare": 34.07
+  },
+  {
+   "brand": "Speedo",
+   "products": 196,
+   "completedUnits": 290,
+   "returnedUnits": 128,
+   "completedRevenue": 13945.13,
+   "returnedRevenue": 6610.91,
+   "netRevenue": 7334.22,
+   "estGrossProfit": 7037.31,
+   "marginPct": 50.46,
+   "returnedUnitShare": 30.62
+  }
+ ],
+ "recommendations": [
+  {
+   "bought": "Women - Suits",
+   "recommend": "Women - Intimates",
+   "supportCount": 48,
+   "confidencePct": 17.39,
+   "lift": 1.753,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Dresses",
+   "recommend": "Women - Intimates",
+   "supportCount": 179,
+   "confidencePct": 14.09,
+   "lift": 1.421,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Socks & Hosiery",
+   "recommend": "Women - Intimates",
+   "supportCount": 132,
+   "confidencePct": 13.95,
+   "lift": 1.407,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Maternity",
+   "recommend": "Women - Intimates",
+   "supportCount": 171,
+   "confidencePct": 13.58,
+   "lift": 1.369,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Blazers & Jackets",
+   "recommend": "Women - Intimates",
+   "supportCount": 103,
+   "confidencePct": 13.57,
+   "lift": 1.368,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Jumpsuits & Rompers",
+   "recommend": "Women - Intimates",
+   "supportCount": 29,
+   "confidencePct": 13.3,
+   "lift": 1.341,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Jeans",
+   "recommend": "Women - Intimates",
+   "supportCount": 157,
+   "confidencePct": 12.82,
+   "lift": 1.292,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Outerwear & Coats",
+   "recommend": "Women - Intimates",
+   "supportCount": 103,
+   "confidencePct": 12.48,
+   "lift": 1.258,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Tops & Tees",
+   "recommend": "Women - Intimates",
+   "supportCount": 129,
+   "confidencePct": 12.38,
+   "lift": 1.248,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Pants & Capris",
+   "recommend": "Women - Intimates",
+   "supportCount": 106,
+   "confidencePct": 12.18,
+   "lift": 1.228,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Active",
+   "recommend": "Women - Intimates",
+   "supportCount": 116,
+   "confidencePct": 12.13,
+   "lift": 1.223,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  },
+  {
+   "bought": "Women - Sweaters",
+   "recommend": "Women - Intimates",
+   "supportCount": 125,
+   "confidencePct": 11.95,
+   "lift": 1.205,
+   "products": [
+    "Solutions That Stick Nipplomats Reusable Silicone Nipple Covers",
+    "Frederick's of Hollywood Biker Girl Corset Womens",
+    "Sassybax Women's Underwire Torso Trim Shapewear"
+   ]
+  }
+ ],
+ "topProducts120": [
+  {
+   "productId": 24053,
+   "name": "The North Face Denali Down Mens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 4515.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 3612.0,
+   "estGrossProfit": 2334.25,
+   "marginPct": 51.7,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 23838,
+   "name": "Arc'teryx Men's Alpha SV Jacket",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 7,
+   "returnedUnits": 0,
+   "completedRevenue": 4375.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 4375.0,
+   "estGrossProfit": 2638.13,
+   "marginPct": 60.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23546,
+   "name": "Alpha Industries Rip Stop Short",
+   "brand": "Alpha Industries",
+   "category": "Shorts",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 3996.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3996.0,
+   "estGrossProfit": 2065.93,
+   "marginPct": 51.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24283,
+   "name": "The North Face Nuptse 2 Jacket - Noah Green/TNF Black",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 3612.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3612.0,
+   "estGrossProfit": 2131.08,
+   "marginPct": 59.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 20366,
+   "name": "Robert Graham Men's Barbican Velvet Blazer",
+   "brand": "Robert Graham",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 3490.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 3490.0,
+   "estGrossProfit": 1964.87,
+   "marginPct": 56.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 1052,
+   "name": "Magaschoni Women's 100% Cashmere Cable Sweater Jacket",
+   "brand": "Magaschoni",
+   "category": "Sweaters",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 2940.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2940.0,
+   "estGrossProfit": 1702.26,
+   "marginPct": 57.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8398,
+   "name": "The North Face Denali Down Womens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1397.84,
+   "marginPct": 51.6,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 22812,
+   "name": "Quiksilver Men's Rockefeller Walkshort",
+   "brand": "Quiksilver",
+   "category": "Shorts",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2709.0,
+   "estGrossProfit": 1292.19,
+   "marginPct": 47.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 18062,
+   "name": "The North Face Apex Bionic Soft Shell Jacket - Men's",
+   "brand": "The North Face",
+   "category": "Active",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1533.29,
+   "marginPct": 56.6,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 2796,
+   "name": "ASCIS Cushion Low Socks (Pack of 3)",
+   "brand": "ASICS",
+   "category": "Active",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 1806.0,
+   "netRevenue": 903.0,
+   "estGrossProfit": 1587.47,
+   "marginPct": 58.6,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 23951,
+   "name": "The North Face Nuptse 2 Jacket Deep Water Blue Mens",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 2709.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2709.0,
+   "estGrossProfit": 1606.44,
+   "marginPct": 59.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8774,
+   "name": "Nobis Tula Parka",
+   "brand": "Nobis",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 2475.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2475.0,
+   "estGrossProfit": 1381.05,
+   "marginPct": 55.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21574,
+   "name": "Evisu European edition Vintage cut denim jeans",
+   "brand": "Evisu",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 7,
+   "returnedUnits": 0,
+   "completedRevenue": 2444.19,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2444.19,
+   "estGrossProfit": 1180.54,
+   "marginPct": 48.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8300,
+   "name": "Canada Goose Women's Expedition Parka",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 2385.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2385.0,
+   "estGrossProfit": 1197.27,
+   "marginPct": 50.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23784,
+   "name": "Faconnable Men's Reversible Trench Coat",
+   "brand": "Faconnable",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 2300.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2300.0,
+   "estGrossProfit": 1327.1,
+   "marginPct": 57.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 7617,
+   "name": "Parker Women's Zip Jacket",
+   "brand": "Parker",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 6,
+   "returnedUnits": 0,
+   "completedRevenue": 2112.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2112.0,
+   "estGrossProfit": 1317.89,
+   "marginPct": 62.4,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8435,
+   "name": "Arc'teryx Women's Caliber Cardigan",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 2097.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 2097.0,
+   "estGrossProfit": 1069.47,
+   "marginPct": 51.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24447,
+   "name": "Darla",
+   "brand": "Alpha Industries",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1998.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1998.0,
+   "estGrossProfit": 1188.81,
+   "marginPct": 59.5,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24110,
+   "name": "Woolrich Arctic Parka DF",
+   "brand": "Woolrich",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1980.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1980.0,
+   "estGrossProfit": 1023.66,
+   "marginPct": 51.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24186,
+   "name": "Zero Restriction Men's Featherweight Traveler Jacket Removable Sleeve Rain Jacket",
+   "brand": "Zero Restriction",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1975.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1975.0,
+   "estGrossProfit": 1202.77,
+   "marginPct": 60.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 20237,
+   "name": "G-Star Men's CL Ruston Blazer",
+   "brand": "G-Star",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 2,
+   "completedRevenue": 1900.0,
+   "returnedRevenue": 760.0,
+   "netRevenue": 1140.0,
+   "estGrossProfit": 1086.8,
+   "marginPct": 57.2,
+   "returnedUnitShare": 28.57
+  },
+  {
+   "productId": 25348,
+   "name": "Jordan Low Quarter Sock Style # 427411",
+   "brand": "Nike",
+   "category": "Socks",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 2,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 1806.0,
+   "netRevenue": 0.0,
+   "estGrossProfit": 731.43,
+   "marginPct": 40.5,
+   "returnedUnitShare": 50.0
+  },
+  {
+   "productId": 2793,
+   "name": "adidas Women's adiFIT Slim Pant",
+   "brand": "adidas",
+   "category": "Active",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1054.7,
+   "marginPct": 58.4,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23654,
+   "name": "The North Face Apex Bionic Soft Shell Jacket - Men's",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 903.0,
+   "estGrossProfit": 1079.99,
+   "marginPct": 59.8,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 2723,
+   "name": "The North Face Denali Down Womens Jacket 2013",
+   "brand": "The North Face",
+   "category": "Active",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 1014.97,
+   "marginPct": 56.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8429,
+   "name": "The North Face Women's S-XL Oso Jacket",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 903.0,
+   "netRevenue": 903.0,
+   "estGrossProfit": 1049.29,
+   "marginPct": 58.1,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 24899,
+   "name": "Nike Jordan Retro 11 Bred Bootie Socks",
+   "brand": "Jordan",
+   "category": "Socks",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1806.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1806.0,
+   "estGrossProfit": 691.7,
+   "marginPct": 38.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23646,
+   "name": "Diesel Men's Lophophora Leather Jacket",
+   "brand": "Diesel",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1796.0,
+   "returnedRevenue": 898.0,
+   "netRevenue": 898.0,
+   "estGrossProfit": 978.82,
+   "marginPct": 54.5,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 24205,
+   "name": "Diesel Men's Lagnum Leather Jacket",
+   "brand": "Diesel",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1794.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1794.0,
+   "estGrossProfit": 990.29,
+   "marginPct": 55.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 4191,
+   "name": "Nicole Miller Women's Halter Jumpsuit",
+   "brand": "Nicole Miller",
+   "category": "Jumpsuits & Rompers",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1650.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1650.0,
+   "estGrossProfit": 730.95,
+   "marginPct": 44.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24446,
+   "name": "Arc'teryx Theta SV Jacket - Men's",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 1650.0,
+   "returnedRevenue": 1100.0,
+   "netRevenue": 550.0,
+   "estGrossProfit": 909.15,
+   "marginPct": 55.1,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 23932,
+   "name": "Barbour Beaufort Jacket",
+   "brand": "Barbour",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1596.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1596.0,
+   "estGrossProfit": 887.38,
+   "marginPct": 55.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23921,
+   "name": "Cwu Pilot 183111 45P Vintage",
+   "brand": "Alpha Industries",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1596.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1596.0,
+   "estGrossProfit": 813.96,
+   "marginPct": 51.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 7801,
+   "name": "Rebecca Minkoff Women's Ponte Ryder Jacket",
+   "brand": "Rebecca Minkoff",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 1592.0,
+   "returnedRevenue": 398.0,
+   "netRevenue": 1194.0,
+   "estGrossProfit": 963.16,
+   "marginPct": 60.5,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 23742,
+   "name": "Canada Goose Men's Citadel Parka",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1590.0,
+   "returnedRevenue": 795.0,
+   "netRevenue": 795.0,
+   "estGrossProfit": 815.67,
+   "marginPct": 51.3,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 5949,
+   "name": "Catherine Malandrino Women's Stretch Leather Pant",
+   "brand": "Catherine Malandrino",
+   "category": "Leggings",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 1586.43,
+   "returnedRevenue": 1057.62,
+   "netRevenue": 528.81,
+   "estGrossProfit": 712.31,
+   "marginPct": 44.9,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 8766,
+   "name": "Mountain Hardwear Women's Chillwave Down Jacket",
+   "brand": "Mountain Hardwear",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1500.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1500.0,
+   "estGrossProfit": 783.0,
+   "marginPct": 52.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 2557,
+   "name": "Canada Goose Women's Mystique",
+   "brand": "Canada Goose",
+   "category": "Active",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1500.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1500.0,
+   "estGrossProfit": 939.0,
+   "marginPct": 62.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8319,
+   "name": "Canada Goose Women's Mystique",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1500.0,
+   "returnedRevenue": 750.0,
+   "netRevenue": 750.0,
+   "estGrossProfit": 793.5,
+   "marginPct": 52.9,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 23799,
+   "name": "Cole Haan Men's Cashmere Topper Jacket",
+   "brand": "Cole Haan",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1487.5,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1487.5,
+   "estGrossProfit": 828.54,
+   "marginPct": 55.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 17289,
+   "name": "True Religion Men's TRBJ Power Through Peace Flatlock Hoodie",
+   "brand": "True Religion",
+   "category": "Fashion Hoodies & Sweatshirts",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1466.65,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1466.65,
+   "estGrossProfit": 712.79,
+   "marginPct": 48.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 3998,
+   "name": "Velvet Women's Farah Allover Sequin Dress",
+   "brand": "Velvet",
+   "category": "Dresses",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1420.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1420.0,
+   "estGrossProfit": 805.14,
+   "marginPct": 56.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8778,
+   "name": "Arc'teryx Moray Jacket - Women's",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1398.0,
+   "returnedRevenue": 699.0,
+   "netRevenue": 699.0,
+   "estGrossProfit": 710.18,
+   "marginPct": 50.8,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 8409,
+   "name": "Canada Goose Women's Chilliwack Bomber",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1390.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1390.0,
+   "estGrossProfit": 814.54,
+   "marginPct": 58.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24042,
+   "name": "Canada Goose Men's Langford Parka",
+   "brand": "Canada Goose",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1389.9,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1389.9,
+   "estGrossProfit": 789.46,
+   "marginPct": 56.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23655,
+   "name": "Carhartt Men's Canvas Shirt Jacket",
+   "brand": "Carhartt",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 1346.97,
+   "returnedRevenue": 448.99,
+   "netRevenue": 897.98,
+   "estGrossProfit": 802.79,
+   "marginPct": 59.6,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 19638,
+   "name": "Men's St. Croix Long Sleeve Double Lock 1/4 Zip Sweater",
+   "brand": "St Croix",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1340.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1340.0,
+   "estGrossProfit": 635.16,
+   "marginPct": 47.4,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24306,
+   "name": "Mountain Hardwear Men's Nilas Down Jacket",
+   "brand": "Mountain Hardwear",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1300.0,
+   "returnedRevenue": 650.0,
+   "netRevenue": 650.0,
+   "estGrossProfit": 682.5,
+   "marginPct": 52.5,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 20048,
+   "name": "Tommy Hilfiger Men's Windowpane Trim Fit Suit",
+   "brand": "Tommy Hilfiger",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 2,
+   "completedRevenue": 1299.95,
+   "returnedRevenue": 519.98,
+   "netRevenue": 779.97,
+   "estGrossProfit": 781.27,
+   "marginPct": 60.1,
+   "returnedUnitShare": 28.57
+  },
+  {
+   "productId": 7836,
+   "name": "Diesel Women's De-Nix Jacket",
+   "brand": "Diesel",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1284.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1284.0,
+   "estGrossProfit": 828.18,
+   "marginPct": 64.5,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8483,
+   "name": "BGSD Women's New Zealand Lambskin Leather Walking Coat - Misses & Plus",
+   "brand": "BGSD",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1279.96,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1279.96,
+   "estGrossProfit": 701.42,
+   "marginPct": 54.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 1203,
+   "name": "Ibex Women's Nomad 1/2 Zip Jacket",
+   "brand": "Ibex",
+   "category": "Sweaters",
+   "department": "Women",
+   "completedUnits": 8,
+   "returnedUnits": 1,
+   "completedRevenue": 1279.6,
+   "returnedRevenue": 159.95,
+   "netRevenue": 1119.65,
+   "estGrossProfit": 716.58,
+   "marginPct": 56.0,
+   "returnedUnitShare": 11.11
+  },
+  {
+   "productId": 20439,
+   "name": "Joseph Abboud Men's Super 120's Two Button Side Vent Single Pleat Pant Tuxedo With Grosgrain Notch Lapel",
+   "brand": "Joseph Abboud",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1215.78,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1215.78,
+   "estGrossProfit": 780.53,
+   "marginPct": 64.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 22659,
+   "name": "Vivienne Westwood Men's Pantalone Pant",
+   "brand": "Vivienne Westwood",
+   "category": "Pants",
+   "department": "Men",
+   "completedUnits": 6,
+   "returnedUnits": 0,
+   "completedRevenue": 1205.22,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1205.22,
+   "estGrossProfit": 658.05,
+   "marginPct": 54.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21298,
+   "name": "True Religion Men's Ricky SPT Boot Cut Jean",
+   "brand": "True Religion",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1203.25,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1203.25,
+   "estGrossProfit": 608.84,
+   "marginPct": 50.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 19956,
+   "name": "Harris Tweed Wool Jacket-Dougal Limited Edition",
+   "brand": "The Harris Tweed Of Scotland",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1200.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1200.0,
+   "estGrossProfit": 687.6,
+   "marginPct": 57.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21214,
+   "name": "G-Star Men's Heller Super Slim Comfort Garner Jean",
+   "brand": "G-Star",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 6,
+   "returnedUnits": 2,
+   "completedRevenue": 1200.0,
+   "returnedRevenue": 400.0,
+   "netRevenue": 800.0,
+   "estGrossProfit": 582.0,
+   "marginPct": 48.5,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 24247,
+   "name": "Men's Knee Length Overcoat in Pure Cashmere",
+   "brand": "Cashmere Boutique",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1197.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1197.0,
+   "estGrossProfit": 682.29,
+   "marginPct": 57.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8538,
+   "name": "Arcteryx Alpha FL Jacket - Women's",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 1197.0,
+   "returnedRevenue": 798.0,
+   "netRevenue": 399.0,
+   "estGrossProfit": 646.38,
+   "marginPct": 54.0,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 19330,
+   "name": "Barbour Storm Waterproof Sweater",
+   "brand": "Barbour",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1196.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1196.0,
+   "estGrossProfit": 540.59,
+   "marginPct": 45.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8492,
+   "name": "Women's Jane Sheepskin B-3 Bomber Jacket",
+   "brand": "Overland Sheepskin Co",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 1190.0,
+   "returnedRevenue": 595.0,
+   "netRevenue": 595.0,
+   "estGrossProfit": 631.89,
+   "marginPct": 53.1,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 19818,
+   "name": "Ben Sherman Men's Plectrum Velvet Blazer",
+   "brand": "Ben Sherman",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1185.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1185.0,
+   "estGrossProfit": 744.18,
+   "marginPct": 62.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 22664,
+   "name": "Carhartt Mens Duck Bib Quilt Lined",
+   "brand": "Carhartt",
+   "category": "Pants",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 1159.8,
+   "returnedRevenue": 289.95,
+   "netRevenue": 869.85,
+   "estGrossProfit": 622.81,
+   "marginPct": 53.7,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 7841,
+   "name": "Jones New York Women's Classic Tuxedo Jacket",
+   "brand": "Jones New York",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1145.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1145.0,
+   "estGrossProfit": 704.17,
+   "marginPct": 61.5,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23863,
+   "name": "Mountain Hardwear Men's Ghost Whisperer Down Jacket",
+   "brand": "Mountain Hardwear",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1140.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1140.0,
+   "estGrossProfit": 606.48,
+   "marginPct": 53.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8579,
+   "name": "Barbour Women's Beadnell Waxed Cotton Jacket - Rustic",
+   "brand": "Barbour",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1137.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1137.0,
+   "estGrossProfit": 631.04,
+   "marginPct": 55.5,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24170,
+   "name": "Barbour Bedale Wax Cotton Jacket Olive",
+   "brand": "Barbour",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1137.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1137.0,
+   "estGrossProfit": 682.2,
+   "marginPct": 60.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 2818,
+   "name": "Ibex Women's Pez Lng Sweater",
+   "brand": "Ibex",
+   "category": "Active",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1125.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1125.0,
+   "estGrossProfit": 673.87,
+   "marginPct": 59.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 1418,
+   "name": "Joie Women's Shirin Sweater",
+   "brand": "Joie",
+   "category": "Sweaters",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1112.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1112.0,
+   "estGrossProfit": 662.75,
+   "marginPct": 59.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 20471,
+   "name": "LINCS DC &Co Men's Double Knit Blazer",
+   "brand": "LINCS DC & Co",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1106.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1106.0,
+   "estGrossProfit": 693.46,
+   "marginPct": 62.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23864,
+   "name": "Men's Moncler Down Vest Tib",
+   "brand": "Moncler",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 1100.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1100.0,
+   "estGrossProfit": 623.7,
+   "marginPct": 56.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8570,
+   "name": "Merrell Women's Isadore Down Coat",
+   "brand": "Merrell",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 2,
+   "completedRevenue": 1077.56,
+   "returnedRevenue": 538.78,
+   "netRevenue": 538.78,
+   "estGrossProfit": 638.99,
+   "marginPct": 59.3,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 20456,
+   "name": "Joseph Abboud Men's Blend 2 Button Side Vent Soft Construction Sport Coat",
+   "brand": "Joseph Abboud",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1071.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1071.0,
+   "estGrossProfit": 635.1,
+   "marginPct": 59.3,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21533,
+   "name": "Ralph Lauren Double RL RRL Men Slim Bootcut Jeans - Made in USA",
+   "brand": "Ralph Lauren",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1065.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1065.0,
+   "estGrossProfit": 455.82,
+   "marginPct": 42.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24382,
+   "name": "Mountain Hardwear Men's Kelvinator Down Jacket",
+   "brand": "Mountain Hardwear",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 2,
+   "completedRevenue": 1060.0,
+   "returnedRevenue": 530.0,
+   "netRevenue": 530.0,
+   "estGrossProfit": 558.62,
+   "marginPct": 52.7,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 19870,
+   "name": "Joseph Abboud Men's Two-Button Side Vent Sport Coat",
+   "brand": "Joseph Abboud",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1056.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1056.0,
+   "estGrossProfit": 581.86,
+   "marginPct": 55.1,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21142,
+   "name": "True Religion Men's Ricky Super T Straight Stitch Jean",
+   "brand": "True Religion",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 1056.0,
+   "returnedRevenue": 352.0,
+   "netRevenue": 704.0,
+   "estGrossProfit": 532.22,
+   "marginPct": 50.4,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 21616,
+   "name": "G-Star Men's Attacc Straight Vintage Jean",
+   "brand": "G-Star",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 1050.0,
+   "returnedRevenue": 210.0,
+   "netRevenue": 840.0,
+   "estGrossProfit": 535.5,
+   "marginPct": 51.0,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 20072,
+   "name": "7 For All Mankind Men's Shaved Cord Blazer",
+   "brand": "7 For All Mankind",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 1049.95,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1049.95,
+   "estGrossProfit": 665.67,
+   "marginPct": 63.4,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 19641,
+   "name": "Lacoste Men's Club Cashmere Crewneck Sweater Blue",
+   "brand": "Lacoste",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 3,
+   "completedRevenue": 1049.94,
+   "returnedRevenue": 1049.94,
+   "netRevenue": 0.0,
+   "estGrossProfit": 473.52,
+   "marginPct": 45.1,
+   "returnedUnitShare": 50.0
+  },
+  {
+   "productId": 26860,
+   "name": "Turkishtowels 24. Oz Alaskan Full Length Terry Bathrobe Made in Turkey",
+   "brand": "turkishtowels",
+   "category": "Sleep & Lounge",
+   "department": "Men",
+   "completedUnits": 7,
+   "returnedUnits": 1,
+   "completedRevenue": 1049.93,
+   "returnedRevenue": 149.99,
+   "netRevenue": 899.94,
+   "estGrossProfit": 605.81,
+   "marginPct": 57.7,
+   "returnedUnitShare": 12.5
+  },
+  {
+   "productId": 24208,
+   "name": "Columbia Men's Peak 2 Jacket",
+   "brand": "Columbia",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 1049.85,
+   "returnedRevenue": 699.9,
+   "netRevenue": 349.95,
+   "estGrossProfit": 639.36,
+   "marginPct": 60.9,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 8442,
+   "name": "Woolrich Women's Arctic Parka",
+   "brand": "Woolrich",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1047.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1047.0,
+   "estGrossProfit": 577.94,
+   "marginPct": 55.2,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 8481,
+   "name": "Marmot Athena Jacket - Women's",
+   "brand": "Marmot",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 2,
+   "completedRevenue": 1040.0,
+   "returnedRevenue": 520.0,
+   "netRevenue": 520.0,
+   "estGrossProfit": 613.6,
+   "marginPct": 59.0,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 19828,
+   "name": "Tommy Hilfiger Men's 2 Button Side Vent Trim Fit Solid Suit with Flat Front Pant",
+   "brand": "Tommy Hilfiger",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1035.96,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1035.96,
+   "estGrossProfit": 660.94,
+   "marginPct": 63.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21503,
+   "name": "True Religion Men's Billy Super Big Jean",
+   "brand": "True Religion",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 1035.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1035.0,
+   "estGrossProfit": 493.7,
+   "marginPct": 47.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 1112,
+   "name": "Magaschoni Women's 100% Cashmere Boat Neck Sweater",
+   "brand": "Magaschoni",
+   "category": "Sweaters",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 2,
+   "completedRevenue": 1032.0,
+   "returnedRevenue": 688.0,
+   "netRevenue": 344.0,
+   "estGrossProfit": 557.28,
+   "marginPct": 54.0,
+   "returnedUnitShare": 40.0
+  },
+  {
+   "productId": 15167,
+   "name": "A Pea in the Pod Collection: Michael Stars Long Sleeve Belted Maternity Sweater",
+   "brand": "Michael Stars",
+   "category": "Maternity",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 1000.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 1000.0,
+   "estGrossProfit": 537.0,
+   "marginPct": 53.7,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21403,
+   "name": "True Religion Men's Ricky Titan Straight Jeans-Rough River",
+   "brand": "True Religion",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 999.95,
+   "returnedRevenue": 199.99,
+   "netRevenue": 799.96,
+   "estGrossProfit": 464.98,
+   "marginPct": 46.5,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 8520,
+   "name": "Arc'teryx Women's Stingray Jacket",
+   "brand": "Arc'teryx",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 998.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 998.0,
+   "estGrossProfit": 524.95,
+   "marginPct": 52.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 3986,
+   "name": "Tracy Reese Women's Contrast Frock",
+   "brand": "Tracy Reese",
+   "category": "Dresses",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 996.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 996.0,
+   "estGrossProfit": 516.92,
+   "marginPct": 51.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 18802,
+   "name": "J.C. Rags Men's Reversed Cable Blazer",
+   "brand": "J.C. Rags",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 990.0,
+   "estGrossProfit": 502.92,
+   "marginPct": 50.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21105,
+   "name": "7 For All Mankind Men's Brett Modern Boot Leg Jean in Spring Sky",
+   "brand": "7 For All Mankind",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 198.0,
+   "netRevenue": 792.0,
+   "estGrossProfit": 490.05,
+   "marginPct": 49.5,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 3135,
+   "name": "HALSTON HERITAGE Women's Sleeveless V-Neck Faille Dress",
+   "brand": "Halston Heritage",
+   "category": "Dresses",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 495.0,
+   "netRevenue": 495.0,
+   "estGrossProfit": 532.62,
+   "marginPct": 53.8,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 13868,
+   "name": "Kate Spade New York Brightspot Avenue-Desiree  Wallet",
+   "brand": "Kate Spade",
+   "category": "Accessories",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 198.0,
+   "netRevenue": 792.0,
+   "estGrossProfit": 629.64,
+   "marginPct": 63.6,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 20013,
+   "name": "Ben Sherman Men's Side Vent 2 Piece Suit",
+   "brand": "Ben Sherman",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 2,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 990.0,
+   "netRevenue": 0.0,
+   "estGrossProfit": 548.46,
+   "marginPct": 55.4,
+   "returnedUnitShare": 50.0
+  },
+  {
+   "productId": 4929,
+   "name": "Diesel Women's Louvboot Slim Flare Jean",
+   "brand": "Diesel",
+   "category": "Jeans",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 1,
+   "completedRevenue": 990.0,
+   "returnedRevenue": 198.0,
+   "netRevenue": 792.0,
+   "estGrossProfit": 501.93,
+   "marginPct": 50.7,
+   "returnedUnitShare": 16.67
+  },
+  {
+   "productId": 24256,
+   "name": "Mammut Men's Ultimate Hoody Jacket",
+   "brand": "Mammut",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 989.97,
+   "returnedRevenue": 0.0,
+   "netRevenue": 989.97,
+   "estGrossProfit": 562.3,
+   "marginPct": 56.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21249,
+   "name": "True Religion Men's Bobby 1971 Jean",
+   "brand": "True Religion",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 984.0,
+   "returnedRevenue": 246.0,
+   "netRevenue": 738.0,
+   "estGrossProfit": 495.94,
+   "marginPct": 50.4,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 7814,
+   "name": "Rebecca Minkoff Women's Becky Jacket",
+   "brand": "Rebecca Minkoff",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 3,
+   "completedRevenue": 984.0,
+   "returnedRevenue": 984.0,
+   "netRevenue": 0.0,
+   "estGrossProfit": 647.47,
+   "marginPct": 65.8,
+   "returnedUnitShare": 50.0
+  },
+  {
+   "productId": 19561,
+   "name": "Diesel Men's K-Pilinani Sweater",
+   "brand": "Diesel",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 984.0,
+   "returnedRevenue": 328.0,
+   "netRevenue": 656.0,
+   "estGrossProfit": 538.25,
+   "marginPct": 54.7,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 27012,
+   "name": "Hanro Men's Lexington Robe",
+   "brand": "Hanro",
+   "category": "Sleep & Lounge",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 980.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 980.0,
+   "estGrossProfit": 539.0,
+   "marginPct": 55.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 19736,
+   "name": "Men's Cableknit Cashmere Sweater",
+   "brand": "Nantucket Brand",
+   "category": "Sweaters",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 975.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 975.0,
+   "estGrossProfit": 497.25,
+   "marginPct": 51.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 13389,
+   "name": "Lisa Curran Women's Rome One-Piece V-Neck One-Piece Swimsuit",
+   "brand": "Lisa Curran",
+   "category": "Swim",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 2,
+   "completedRevenue": 975.0,
+   "returnedRevenue": 390.0,
+   "netRevenue": 585.0,
+   "estGrossProfit": 534.3,
+   "marginPct": 54.8,
+   "returnedUnitShare": 28.57
+  },
+  {
+   "productId": 4020,
+   "name": "IGIGI by Yuliya Raquel Plus Size Kandinsky Gown",
+   "brand": "IGIGI by Yuliya Raquel",
+   "category": "Dresses",
+   "department": "Women",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 975.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 975.0,
+   "estGrossProfit": 566.48,
+   "marginPct": 58.1,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 20131,
+   "name": "Ben Sherman Men's Plectrum Pique Jersey Blazer",
+   "brand": "Ben Sherman",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 975.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 975.0,
+   "estGrossProfit": 549.9,
+   "marginPct": 56.4,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 7976,
+   "name": "Vivienne Westwood Red Label Women's Giacca Plaid Jacket",
+   "brand": "Vivienne Westwood",
+   "category": "Blazers & Jackets",
+   "department": "Women",
+   "completedUnits": 2,
+   "returnedUnits": 1,
+   "completedRevenue": 970.0,
+   "returnedRevenue": 485.0,
+   "netRevenue": 485.0,
+   "estGrossProfit": 635.35,
+   "marginPct": 65.5,
+   "returnedUnitShare": 33.33
+  },
+  {
+   "productId": 23984,
+   "name": "The North Face Men's Gotham Jacket (Sizes S - XXL)",
+   "brand": "The North Face",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 959.97,
+   "returnedRevenue": 319.99,
+   "netRevenue": 639.98,
+   "estGrossProfit": 549.1,
+   "marginPct": 57.2,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 20214,
+   "name": "Elie Tahari Mens 2 Button Flat Front Black Pinstripe Wool Suit",
+   "brand": "Elie Tahari",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 959.96,
+   "returnedRevenue": 239.99,
+   "netRevenue": 719.97,
+   "estGrossProfit": 577.9,
+   "marginPct": 60.2,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 24071,
+   "name": "Men's Andrew Marc Nucky Lambskin Leather Bomber Jacket with Sheepskin Collar",
+   "brand": "Andrew Marc",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 2,
+   "returnedUnits": 0,
+   "completedRevenue": 958.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 958.0,
+   "estGrossProfit": 546.06,
+   "marginPct": 57.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 23958,
+   "name": "Alpha Industries A-2 Goatskin Leather Jacket",
+   "brand": "Alpha Industries",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 0,
+   "completedRevenue": 954.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 954.0,
+   "estGrossProfit": 567.63,
+   "marginPct": 59.5,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24341,
+   "name": "Nobis Yatesy Parka",
+   "brand": "Nobis",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 1,
+   "returnedUnits": 0,
+   "completedRevenue": 950.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 950.0,
+   "estGrossProfit": 568.1,
+   "marginPct": 59.8,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 2272,
+   "name": "Margaret O'Leary Women's Double Face Hoodie",
+   "brand": "Margaret O'Leary",
+   "category": "Fashion Hoodies & Sweatshirts",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 948.04,
+   "returnedRevenue": 0.0,
+   "netRevenue": 948.04,
+   "estGrossProfit": 548.92,
+   "marginPct": 57.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 4535,
+   "name": "Joe's Jeans Women's Honey Bootcut Jeans",
+   "brand": "Joe's Jeans",
+   "category": "Jeans",
+   "department": "Women",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 945.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 945.0,
+   "estGrossProfit": 434.7,
+   "marginPct": 46.0,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21648,
+   "name": "7 For All Mankind Men's Austyn Relaxed Straight Leg A Pocket Jean in Los Angeles",
+   "brand": "7 For All Mankind",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 945.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 945.0,
+   "estGrossProfit": 459.27,
+   "marginPct": 48.6,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 21442,
+   "name": "Diesel - Mens Larkee 008QM Jeans",
+   "brand": "Diesel",
+   "category": "Jeans",
+   "department": "Men",
+   "completedUnits": 5,
+   "returnedUnits": 0,
+   "completedRevenue": 925.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 925.0,
+   "estGrossProfit": 461.57,
+   "marginPct": 49.9,
+   "returnedUnitShare": 0.0
+  },
+  {
+   "productId": 24286,
+   "name": "Hemp Hoodlamb Classic Hoodlamb Jacket - Men's",
+   "brand": "Hemp Hoodlamb",
+   "category": "Outerwear & Coats",
+   "department": "Men",
+   "completedUnits": 3,
+   "returnedUnits": 1,
+   "completedRevenue": 923.85,
+   "returnedRevenue": 307.95,
+   "netRevenue": 615.9,
+   "estGrossProfit": 496.11,
+   "marginPct": 53.7,
+   "returnedUnitShare": 25.0
+  },
+  {
+   "productId": 8515,
+   "name": "Spiewak Women's Mcelroy Parka",
+   "brand": "Spiewak",
+   "category": "Outerwear & Coats",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 916.0,
+   "returnedRevenue": 229.0,
+   "netRevenue": 687.0,
+   "estGrossProfit": 539.52,
+   "marginPct": 58.9,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 953,
+   "name": "Joie Women's Armelio Sweater",
+   "brand": "Joie",
+   "category": "Sweaters",
+   "department": "Women",
+   "completedUnits": 4,
+   "returnedUnits": 1,
+   "completedRevenue": 912.0,
+   "returnedRevenue": 228.0,
+   "netRevenue": 684.0,
+   "estGrossProfit": 513.46,
+   "marginPct": 56.3,
+   "returnedUnitShare": 20.0
+  },
+  {
+   "productId": 19838,
+   "name": "Armani Exchange Soho Blazer",
+   "brand": "A:X Armani Exchange",
+   "category": "Suits & Sport Coats",
+   "department": "Men",
+   "completedUnits": 4,
+   "returnedUnits": 0,
+   "completedRevenue": 912.0,
+   "returnedRevenue": 0.0,
+   "netRevenue": 912.0,
+   "estGrossProfit": 588.24,
+   "marginPct": 64.5,
+   "returnedUnitShare": 0.0
+  }
+ ],
+ "expectedHist": [
+  {
+   "bin": "$0-5",
+   "customers": 710
+  },
+  {
+   "bin": "$5-10",
+   "customers": 17564
+  },
+  {
+   "bin": "$10-15",
+   "customers": 20811
+  },
+  {
+   "bin": "$15-20",
+   "customers": 18445
+  },
+  {
+   "bin": "$20-25",
+   "customers": 12781
+  },
+  {
+   "bin": "$25-30",
+   "customers": 5812
+  },
+  {
+   "bin": "$30-40",
+   "customers": 6969
+  },
+  {
+   "bin": "$40-50",
+   "customers": 1314
+  },
+  {
+   "bin": "$50+",
+   "customers": 164
+  }
+ ],
+ "aiCube": [
+  {
+   "country": "Australia",
+   "source": "Display",
+   "customers": 78,
+   "actualBuyers": 17,
+   "sumProb": 13.053,
+   "sumExpected": 1399.62,
+   "sumActual": 1992.73
+  },
+  {
+   "country": "Australia",
+   "source": "Email",
+   "customers": 94,
+   "actualBuyers": 20,
+   "sumProb": 16.763,
+   "sumExpected": 1850.82,
+   "sumActual": 2407.68
+  },
+  {
+   "country": "Australia",
+   "source": "Facebook",
+   "customers": 116,
+   "actualBuyers": 32,
+   "sumProb": 19.639,
+   "sumExpected": 2160.37,
+   "sumActual": 2956.27
+  },
+  {
+   "country": "Australia",
+   "source": "Organic",
+   "customers": 280,
+   "actualBuyers": 70,
+   "sumProb": 50.988,
+   "sumExpected": 5446.85,
+   "sumActual": 7211.95
+  },
+  {
+   "country": "Australia",
+   "source": "Search",
+   "customers": 1317,
+   "actualBuyers": 303,
+   "sumProb": 222.275,
+   "sumExpected": 23396.54,
+   "sumActual": 30709.2
+  },
+  {
+   "country": "Belgium",
+   "source": "Display",
+   "customers": 44,
+   "actualBuyers": 4,
+   "sumProb": 9.203,
+   "sumExpected": 943.07,
+   "sumActual": 423.1
+  },
+  {
+   "country": "Belgium",
+   "source": "Email",
+   "customers": 51,
+   "actualBuyers": 9,
+   "sumProb": 8.285,
+   "sumExpected": 847.75,
+   "sumActual": 986.88
+  },
+  {
+   "country": "Belgium",
+   "source": "Facebook",
+   "customers": 63,
+   "actualBuyers": 9,
+   "sumProb": 11.629,
+   "sumExpected": 1157.35,
+   "sumActual": 1606.44
+  },
+  {
+   "country": "Belgium",
+   "source": "Organic",
+   "customers": 160,
+   "actualBuyers": 38,
+   "sumProb": 28.516,
+   "sumExpected": 2836.59,
+   "sumActual": 3221.51
+  },
+  {
+   "country": "Belgium",
+   "source": "Search",
+   "customers": 736,
+   "actualBuyers": 181,
+   "sumProb": 126.74,
+   "sumExpected": 12817.15,
+   "sumActual": 18080.87
+  },
+  {
+   "country": "Brasil",
+   "source": "Display",
+   "customers": 497,
+   "actualBuyers": 108,
+   "sumProb": 88.65,
+   "sumExpected": 8839.85,
+   "sumActual": 10996.16
+  },
+  {
+   "country": "Brasil",
+   "source": "Email",
+   "customers": 622,
+   "actualBuyers": 162,
+   "sumProb": 113.379,
+   "sumExpected": 11260.87,
+   "sumActual": 18710.89
+  },
+  {
+   "country": "Brasil",
+   "source": "Facebook",
+   "customers": 737,
+   "actualBuyers": 176,
+   "sumProb": 131.853,
+   "sumExpected": 12987.85,
+   "sumActual": 17316.52
+  },
+  {
+   "country": "Brasil",
+   "source": "Organic",
+   "customers": 1822,
+   "actualBuyers": 398,
+   "sumProb": 322.214,
+   "sumExpected": 32053.8,
+   "sumActual": 37595.81
+  },
+  {
+   "country": "Brasil",
+   "source": "Search",
+   "customers": 8550,
+   "actualBuyers": 2070,
+   "sumProb": 1515.34,
+   "sumExpected": 148967.63,
+   "sumActual": 204061.68
+  },
+  {
+   "country": "China",
+   "source": "Display",
+   "customers": 1192,
+   "actualBuyers": 280,
+   "sumProb": 208.349,
+   "sumExpected": 20768.17,
+   "sumActual": 29542.77
+  },
+  {
+   "country": "China",
+   "source": "Email",
+   "customers": 1383,
+   "actualBuyers": 317,
+   "sumProb": 243.292,
+   "sumExpected": 24394.54,
+   "sumActual": 31429.37
+  },
+  {
+   "country": "China",
+   "source": "Facebook",
+   "customers": 1783,
+   "actualBuyers": 427,
+   "sumProb": 318.528,
+   "sumExpected": 31188.9,
+   "sumActual": 41137.74
+  },
+  {
+   "country": "China",
+   "source": "Organic",
+   "customers": 4359,
+   "actualBuyers": 1021,
+   "sumProb": 767.479,
+   "sumExpected": 76372.59,
+   "sumActual": 108815.06
+  },
+  {
+   "country": "China",
+   "source": "Search",
+   "customers": 19979,
+   "actualBuyers": 4774,
+   "sumProb": 3517.814,
+   "sumExpected": 351423.61,
+   "sumActual": 490378.58
+  },
+  {
+   "country": "Colombia",
+   "source": "Facebook",
+   "customers": 2,
+   "actualBuyers": 2,
+   "sumProb": 0.709,
+   "sumExpected": 66.46,
+   "sumActual": 136.19
+  },
+  {
+   "country": "Colombia",
+   "source": "Organic",
+   "customers": 5,
+   "actualBuyers": 2,
+   "sumProb": 0.973,
+   "sumExpected": 94.79,
+   "sumActual": 83.2
+  },
+  {
+   "country": "Colombia",
+   "source": "Search",
+   "customers": 8,
+   "actualBuyers": 2,
+   "sumProb": 1.43,
+   "sumExpected": 142.92,
+   "sumActual": 209.99
+  },
+  {
+   "country": "Deutschland",
+   "source": "Search",
+   "customers": 2,
+   "actualBuyers": 0,
+   "sumProb": 0.202,
+   "sumExpected": 20.72,
+   "sumActual": 0.0
+  },
+  {
+   "country": "Espa\u00f1a",
+   "source": "Organic",
+   "customers": 2,
+   "actualBuyers": 0,
+   "sumProb": 0.309,
+   "sumExpected": 28.41,
+   "sumActual": 0.0
+  },
+  {
+   "country": "Espa\u00f1a",
+   "source": "Search",
+   "customers": 1,
+   "actualBuyers": 0,
+   "sumProb": 0.349,
+   "sumExpected": 38.55,
+   "sumActual": 0.0
+  },
+  {
+   "country": "France",
+   "source": "Display",
+   "customers": 168,
+   "actualBuyers": 41,
+   "sumProb": 29.524,
+   "sumExpected": 3030.4,
+   "sumActual": 4388.66
+  },
+  {
+   "country": "France",
+   "source": "Email",
+   "customers": 203,
+   "actualBuyers": 45,
+   "sumProb": 36.988,
+   "sumExpected": 3645.77,
+   "sumActual": 4504.81
+  },
+  {
+   "country": "France",
+   "source": "Facebook",
+   "customers": 230,
+   "actualBuyers": 47,
+   "sumProb": 41.601,
+   "sumExpected": 4190.09,
+   "sumActual": 5763.14
+  },
+  {
+   "country": "France",
+   "source": "Organic",
+   "customers": 552,
+   "actualBuyers": 125,
+   "sumProb": 95.227,
+   "sumExpected": 9419.91,
+   "sumActual": 11897.48
+  },
+  {
+   "country": "France",
+   "source": "Search",
+   "customers": 2784,
+   "actualBuyers": 696,
+   "sumProb": 485.8,
+   "sumExpected": 48355.33,
+   "sumActual": 72896.68
+  },
+  {
+   "country": "Germany",
+   "source": "Display",
+   "customers": 143,
+   "actualBuyers": 34,
+   "sumProb": 26.991,
+   "sumExpected": 2717.5,
+   "sumActual": 2979.18
+  },
+  {
+   "country": "Germany",
+   "source": "Email",
+   "customers": 157,
+   "actualBuyers": 43,
+   "sumProb": 28.827,
+   "sumExpected": 2906.07,
+   "sumActual": 5213.94
+  },
+  {
+   "country": "Germany",
+   "source": "Facebook",
+   "customers": 216,
+   "actualBuyers": 53,
+   "sumProb": 40.326,
+   "sumExpected": 3942.55,
+   "sumActual": 4514.7
+  },
+  {
+   "country": "Germany",
+   "source": "Organic",
+   "customers": 550,
+   "actualBuyers": 119,
+   "sumProb": 95.894,
+   "sumExpected": 9598.84,
+   "sumActual": 11451.05
+  },
+  {
+   "country": "Germany",
+   "source": "Search",
+   "customers": 2517,
+   "actualBuyers": 607,
+   "sumProb": 434.699,
+   "sumExpected": 43660.91,
+   "sumActual": 62224.7
+  },
+  {
+   "country": "Japan",
+   "source": "Display",
+   "customers": 75,
+   "actualBuyers": 17,
+   "sumProb": 13.199,
+   "sumExpected": 1320.52,
+   "sumActual": 1782.83
+  },
+  {
+   "country": "Japan",
+   "source": "Email",
+   "customers": 111,
+   "actualBuyers": 26,
+   "sumProb": 19.914,
+   "sumExpected": 1940.15,
+   "sumActual": 2096.72
+  },
+  {
+   "country": "Japan",
+   "source": "Facebook",
+   "customers": 139,
+   "actualBuyers": 24,
+   "sumProb": 26.504,
+   "sumExpected": 2615.42,
+   "sumActual": 2985.06
+  },
+  {
+   "country": "Japan",
+   "source": "Organic",
+   "customers": 320,
+   "actualBuyers": 59,
+   "sumProb": 56.005,
+   "sumExpected": 5500.65,
+   "sumActual": 7418.58
+  },
+  {
+   "country": "Japan",
+   "source": "Search",
+   "customers": 1435,
+   "actualBuyers": 352,
+   "sumProb": 257.343,
+   "sumExpected": 25547.62,
+   "sumActual": 33151.28
+  },
+  {
+   "country": "Poland",
+   "source": "Display",
+   "customers": 5,
+   "actualBuyers": 0,
+   "sumProb": 0.719,
+   "sumExpected": 67.23,
+   "sumActual": 0.0
+  },
+  {
+   "country": "Poland",
+   "source": "Email",
+   "customers": 4,
+   "actualBuyers": 0,
+   "sumProb": 0.716,
+   "sumExpected": 63.25,
+   "sumActual": 0.0
+  },
+  {
+   "country": "Poland",
+   "source": "Facebook",
+   "customers": 13,
+   "actualBuyers": 4,
+   "sumProb": 2.609,
+   "sumExpected": 260.93,
+   "sumActual": 252.46
+  },
+  {
+   "country": "Poland",
+   "source": "Organic",
+   "customers": 37,
+   "actualBuyers": 8,
+   "sumProb": 5.965,
+   "sumExpected": 584.92,
+   "sumActual": 693.42
+  },
+  {
+   "country": "Poland",
+   "source": "Search",
+   "customers": 166,
+   "actualBuyers": 50,
+   "sumProb": 29.832,
+   "sumExpected": 2943.82,
+   "sumActual": 3950.44
+  },
+  {
+   "country": "South Korea",
+   "source": "Display",
+   "customers": 186,
+   "actualBuyers": 36,
+   "sumProb": 32.107,
+   "sumExpected": 3214.89,
+   "sumActual": 3382.62
+  },
+  {
+   "country": "South Korea",
+   "source": "Email",
+   "customers": 237,
+   "actualBuyers": 60,
+   "sumProb": 40.097,
+   "sumExpected": 3943.44,
+   "sumActual": 4862.59
+  },
+  {
+   "country": "South Korea",
+   "source": "Facebook",
+   "customers": 282,
+   "actualBuyers": 58,
+   "sumProb": 49.119,
+   "sumExpected": 4841.9,
+   "sumActual": 5684.25
+  },
+  {
+   "country": "South Korea",
+   "source": "Organic",
+   "customers": 682,
+   "actualBuyers": 147,
+   "sumProb": 121.298,
+   "sumExpected": 11955.22,
+   "sumActual": 17169.99
+  },
+  {
+   "country": "South Korea",
+   "source": "Search",
+   "customers": 3171,
+   "actualBuyers": 752,
+   "sumProb": 553.582,
+   "sumExpected": 54440.65,
+   "sumActual": 72673.3
+  },
+  {
+   "country": "Spain",
+   "source": "Display",
+   "customers": 142,
+   "actualBuyers": 31,
+   "sumProb": 26.473,
+   "sumExpected": 2633.75,
+   "sumActual": 3419.34
+  },
+  {
+   "country": "Spain",
+   "source": "Email",
+   "customers": 183,
+   "actualBuyers": 54,
+   "sumProb": 33.382,
+   "sumExpected": 3337.67,
+   "sumActual": 5401.41
+  },
+  {
+   "country": "Spain",
+   "source": "Facebook",
+   "customers": 198,
+   "actualBuyers": 55,
+   "sumProb": 37.755,
+   "sumExpected": 3664.22,
+   "sumActual": 5259.2
+  },
+  {
+   "country": "Spain",
+   "source": "Organic",
+   "customers": 484,
+   "actualBuyers": 125,
+   "sumProb": 85.797,
+   "sumExpected": 8598.72,
+   "sumActual": 13942.78
+  },
+  {
+   "country": "Spain",
+   "source": "Search",
+   "customers": 2351,
+   "actualBuyers": 569,
+   "sumProb": 415.07,
+   "sumExpected": 41024.1,
+   "sumActual": 57818.85
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Display",
+   "customers": 193,
+   "actualBuyers": 54,
+   "sumProb": 35.533,
+   "sumExpected": 3576.21,
+   "sumActual": 5149.18
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Email",
+   "customers": 198,
+   "actualBuyers": 44,
+   "sumProb": 35.576,
+   "sumExpected": 3513.78,
+   "sumActual": 5497.83
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Facebook",
+   "customers": 235,
+   "actualBuyers": 58,
+   "sumProb": 44.44,
+   "sumExpected": 4364.83,
+   "sumActual": 6174.79
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Organic",
+   "customers": 611,
+   "actualBuyers": 145,
+   "sumProb": 110.656,
+   "sumExpected": 11066.66,
+   "sumActual": 14801.36
+  },
+  {
+   "country": "United Kingdom",
+   "source": "Search",
+   "customers": 2697,
+   "actualBuyers": 603,
+   "sumProb": 470.796,
+   "sumExpected": 46770.67,
+   "sumActual": 56100.7
+  },
+  {
+   "country": "United States",
+   "source": "Display",
+   "customers": 760,
+   "actualBuyers": 180,
+   "sumProb": 131.068,
+   "sumExpected": 13112.91,
+   "sumActual": 17818.27
+  },
+  {
+   "country": "United States",
+   "source": "Email",
+   "customers": 946,
+   "actualBuyers": 226,
+   "sumProb": 167.79,
+   "sumExpected": 16570.65,
+   "sumActual": 23233.11
+  },
+  {
+   "country": "United States",
+   "source": "Facebook",
+   "customers": 1133,
+   "actualBuyers": 266,
+   "sumProb": 193.038,
+   "sumExpected": 19224.03,
+   "sumActual": 24339.92
+  },
+  {
+   "country": "United States",
+   "source": "Organic",
+   "customers": 2804,
+   "actualBuyers": 661,
+   "sumProb": 482.765,
+   "sumExpected": 47610.84,
+   "sumActual": 65209.0
+  },
+  {
+   "country": "United States",
+   "source": "Search",
+   "customers": 13369,
+   "actualBuyers": 3169,
+   "sumProb": 2288.704,
+   "sumExpected": 226107.01,
+   "sumActual": 321847.18
+  }
+ ],
+ "calibration": [
+  {
+   "decile": 1,
+   "customers": 8457,
+   "predRatePct": 7.36,
+   "actualRatePct": 9.81,
+   "avgExpected": 7.45,
+   "avgActual": 8.93
+  },
+  {
+   "decile": 2,
+   "customers": 8457,
+   "predRatePct": 9.5,
+   "actualRatePct": 11.53,
+   "avgExpected": 9.35,
+   "avgActual": 10.34
+  },
+  {
+   "decile": 3,
+   "customers": 8457,
+   "predRatePct": 10.99,
+   "actualRatePct": 13.55,
+   "avgExpected": 10.91,
+   "avgActual": 12.22
+  },
+  {
+   "decile": 4,
+   "customers": 8457,
+   "predRatePct": 12.75,
+   "actualRatePct": 16.38,
+   "avgExpected": 13.82,
+   "avgActual": 15.86
+  },
+  {
+   "decile": 5,
+   "customers": 8457,
+   "predRatePct": 15.04,
+   "actualRatePct": 18.34,
+   "avgExpected": 14.84,
+   "avgActual": 18.35
+  },
+  {
+   "decile": 6,
+   "customers": 8457,
+   "predRatePct": 17.03,
+   "actualRatePct": 21.43,
+   "avgExpected": 16.22,
+   "avgActual": 20.33
+  },
+  {
+   "decile": 7,
+   "customers": 8457,
+   "predRatePct": 19.1,
+   "actualRatePct": 24.49,
+   "avgExpected": 18.26,
+   "avgActual": 23.47
+  },
+  {
+   "decile": 8,
+   "customers": 8457,
+   "predRatePct": 22.28,
+   "actualRatePct": 29.72,
+   "avgExpected": 21.69,
+   "avgActual": 29.36
+  },
+  {
+   "decile": 9,
+   "customers": 8457,
+   "predRatePct": 26.57,
+   "actualRatePct": 38.69,
+   "avgExpected": 26.3,
+   "avgActual": 41.53
+  },
+  {
+   "decile": 10,
+   "customers": 8457,
+   "predRatePct": 34.65,
+   "actualRatePct": 53.33,
+   "avgExpected": 35.38,
+   "avgActual": 59.4
+  }
+ ],
+ "cohorts24": [
+  {
+   "cohort": "2024-12",
+   "size": 1015,
+   "values": [
+    100.0,
+    1.48,
+    1.58,
+    2.07,
+    1.18,
+    1.97,
+    1.28,
+    2.07,
+    1.48,
+    1.77,
+    2.17,
+    1.87
+   ],
+   "counts": [
+    1015,
+    15,
+    16,
+    21,
+    12,
+    20,
+    13,
+    21,
+    15,
+    18,
+    22,
+    19
+   ]
+  },
+  {
+   "cohort": "2025-01",
+   "size": 995,
+   "values": [
+    100.0,
+    1.91,
+    1.41,
+    1.81,
+    1.91,
+    1.71,
+    2.21,
+    2.21,
+    2.11,
+    2.71,
+    1.51,
+    2.61
+   ],
+   "counts": [
+    995,
+    19,
+    14,
+    18,
+    19,
+    17,
+    22,
+    22,
+    21,
+    27,
+    15,
+    26
+   ]
+  },
+  {
+   "cohort": "2025-02",
+   "size": 902,
+   "values": [
+    100.0,
+    1.44,
+    1.66,
+    1.44,
+    1.55,
+    1.77,
+    1.22,
+    2.0,
+    2.77,
+    1.44,
+    2.33,
+    2.11
+   ],
+   "counts": [
+    902,
+    13,
+    15,
+    13,
+    14,
+    16,
+    11,
+    18,
+    25,
+    13,
+    21,
+    19
+   ]
+  },
+  {
+   "cohort": "2025-03",
+   "size": 1003,
+   "values": [
+    100.0,
+    1.4,
+    1.79,
+    1.4,
+    2.99,
+    1.5,
+    1.6,
+    1.89,
+    1.5,
+    2.39,
+    1.99,
+    1.2
+   ],
+   "counts": [
+    1003,
+    14,
+    18,
+    14,
+    30,
+    15,
+    16,
+    19,
+    15,
+    24,
+    20,
+    12
+   ]
+  },
+  {
+   "cohort": "2025-04",
+   "size": 954,
+   "values": [
+    100.0,
+    3.04,
+    2.1,
+    2.2,
+    2.41,
+    3.14,
+    1.47,
+    1.36,
+    2.1,
+    2.31,
+    1.99,
+    1.68
+   ],
+   "counts": [
+    954,
+    29,
+    20,
+    21,
+    23,
+    30,
+    14,
+    13,
+    20,
+    22,
+    19,
+    16
+   ]
+  },
+  {
+   "cohort": "2025-05",
+   "size": 1063,
+   "values": [
+    100.0,
+    2.35,
+    1.88,
+    1.79,
+    1.98,
+    2.26,
+    2.82,
+    2.07,
+    1.88,
+    2.35,
+    3.2,
+    2.54
+   ],
+   "counts": [
+    1063,
+    25,
+    20,
+    19,
+    21,
+    24,
+    30,
+    22,
+    20,
+    25,
+    34,
+    27
+   ]
+  },
+  {
+   "cohort": "2025-06",
+   "size": 1090,
+   "values": [
+    100.0,
+    1.47,
+    1.74,
+    2.02,
+    2.57,
+    2.29,
+    2.2,
+    2.48,
+    2.02,
+    2.02,
+    1.74,
+    1.83
+   ],
+   "counts": [
+    1090,
+    16,
+    19,
+    22,
+    28,
+    25,
+    24,
+    27,
+    22,
+    22,
+    19,
+    20
+   ]
+  },
+  {
+   "cohort": "2025-07",
+   "size": 1178,
+   "values": [
+    100.0,
+    2.38,
+    1.7,
+    1.7,
+    2.29,
+    2.55,
+    2.38,
+    2.12,
+    2.38,
+    1.78,
+    2.21,
+    2.55
+   ],
+   "counts": [
+    1178,
+    28,
+    20,
+    20,
+    27,
+    30,
+    28,
+    25,
+    28,
+    21,
+    26,
+    30
+   ]
+  },
+  {
+   "cohort": "2025-08",
+   "size": 1121,
+   "values": [
+    100.0,
+    2.41,
+    1.69,
+    2.59,
+    2.14,
+    2.5,
+    2.41,
+    2.59,
+    1.52,
+    2.14,
+    3.21,
+    2.32
+   ],
+   "counts": [
+    1121,
+    27,
+    19,
+    29,
+    24,
+    28,
+    27,
+    29,
+    17,
+    24,
+    36,
+    26
+   ]
+  },
+  {
+   "cohort": "2025-09",
+   "size": 1210,
+   "values": [
+    100.0,
+    1.65,
+    2.89,
+    2.48,
+    2.48,
+    1.9,
+    2.64,
+    1.57,
+    3.06,
+    2.31,
+    2.31,
+    2.23
+   ],
+   "counts": [
+    1210,
+    20,
+    35,
+    30,
+    30,
+    23,
+    32,
+    19,
+    37,
+    28,
+    28,
+    27
+   ]
+  },
+  {
+   "cohort": "2025-10",
+   "size": 1259,
+   "values": [
+    100.0,
+    2.94,
+    2.62,
+    2.07,
+    2.38,
+    2.14,
+    2.07,
+    2.86,
+    2.54,
+    2.7,
+    3.34,
+    3.73
+   ],
+   "counts": [
+    1259,
+    37,
+    33,
+    26,
+    30,
+    27,
+    26,
+    36,
+    32,
+    34,
+    42,
+    47
+   ]
+  },
+  {
+   "cohort": "2025-11",
+   "size": 1218,
+   "values": [
+    100.0,
+    2.96,
+    2.71,
+    2.05,
+    2.63,
+    2.3,
+    2.55,
+    2.38,
+    3.37,
+    2.55,
+    2.13,
+    2.96
+   ],
+   "counts": [
+    1218,
+    36,
+    33,
+    25,
+    32,
+    28,
+    31,
+    29,
+    41,
+    31,
+    26,
+    36
+   ]
+  },
+  {
+   "cohort": "2025-12",
+   "size": 1356,
+   "values": [
+    100.0,
+    3.1,
+    2.06,
+    2.36,
+    2.58,
+    2.73,
+    3.69,
+    2.21,
+    3.1,
+    2.8,
+    2.88,
+    3.1
+   ],
+   "counts": [
+    1356,
+    42,
+    28,
+    32,
+    35,
+    37,
+    50,
+    30,
+    42,
+    38,
+    39,
+    42
+   ]
+  },
+  {
+   "cohort": "2026-01",
+   "size": 1415,
+   "values": [
+    100.0,
+    2.61,
+    2.61,
+    2.76,
+    1.91,
+    3.53,
+    2.97,
+    2.9,
+    3.32,
+    2.83,
+    3.11,
+    null
+   ],
+   "counts": [
+    1415,
+    37,
+    37,
+    39,
+    27,
+    50,
+    42,
+    41,
+    47,
+    40,
+    44,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-02",
+   "size": 1295,
+   "values": [
+    100.0,
+    2.39,
+    3.86,
+    3.86,
+    3.09,
+    2.86,
+    3.47,
+    3.24,
+    3.71,
+    3.01,
+    null,
+    null
+   ],
+   "counts": [
+    1295,
+    31,
+    50,
+    50,
+    40,
+    37,
+    45,
+    42,
+    48,
+    39,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-03",
+   "size": 1463,
+   "values": [
+    100.0,
+    4.03,
+    4.51,
+    3.35,
+    4.51,
+    3.55,
+    3.42,
+    3.62,
+    4.1,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1463,
+    59,
+    66,
+    49,
+    66,
+    52,
+    50,
+    53,
+    60,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-04",
+   "size": 1477,
+   "values": [
+    100.0,
+    3.32,
+    4.27,
+    3.66,
+    4.33,
+    3.66,
+    3.18,
+    3.25,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1477,
+    49,
+    63,
+    54,
+    64,
+    54,
+    47,
+    48,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-05",
+   "size": 1594,
+   "values": [
+    100.0,
+    3.64,
+    4.71,
+    4.02,
+    3.83,
+    4.52,
+    3.51,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1594,
+    58,
+    75,
+    64,
+    61,
+    72,
+    56,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-06",
+   "size": 1601,
+   "values": [
+    100.0,
+    4.5,
+    3.31,
+    3.31,
+    4.0,
+    4.5,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1601,
+    72,
+    53,
+    53,
+    64,
+    72,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-07",
+   "size": 1795,
+   "values": [
+    100.0,
+    5.07,
+    4.68,
+    4.74,
+    4.68,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1795,
+    91,
+    84,
+    85,
+    84,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-08",
+   "size": 1921,
+   "values": [
+    100.0,
+    6.14,
+    8.22,
+    6.14,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1921,
+    118,
+    158,
+    118,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-09",
+   "size": 1850,
+   "values": [
+    100.0,
+    7.51,
+    8.54,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    1850,
+    139,
+    158,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-10",
+   "size": 2239,
+   "values": [
+    100.0,
+    9.78,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    2239,
+    219,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "cohort": "2026-11",
+   "size": 2523,
+   "values": [
+    100.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "counts": [
+    2523,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "newReturningFull": [
+  {
+   "month": "2022-01",
+   "active": 475,
+   "new": 409,
+   "returning": 66,
+   "returningShare": 13.89
+  },
+  {
+   "month": "2022-02",
+   "active": 412,
+   "new": 353,
+   "returning": 59,
+   "returningShare": 14.32
+  },
+  {
+   "month": "2022-03",
+   "active": 433,
+   "new": 371,
+   "returning": 62,
+   "returningShare": 14.32
+  },
+  {
+   "month": "2022-04",
+   "active": 476,
+   "new": 399,
+   "returning": 77,
+   "returningShare": 16.18
+  },
+  {
+   "month": "2022-05",
+   "active": 542,
+   "new": 464,
+   "returning": 78,
+   "returningShare": 14.39
+  },
+  {
+   "month": "2022-06",
+   "active": 534,
+   "new": 444,
+   "returning": 90,
+   "returningShare": 16.85
+  },
+  {
+   "month": "2022-07",
+   "active": 563,
+   "new": 473,
+   "returning": 90,
+   "returningShare": 15.99
+  },
+  {
+   "month": "2022-08",
+   "active": 598,
+   "new": 486,
+   "returning": 112,
+   "returningShare": 18.73
+  },
+  {
+   "month": "2022-09",
+   "active": 662,
+   "new": 538,
+   "returning": 124,
+   "returningShare": 18.73
+  },
+  {
+   "month": "2022-10",
+   "active": 630,
+   "new": 514,
+   "returning": 116,
+   "returningShare": 18.41
+  },
+  {
+   "month": "2022-11",
+   "active": 594,
+   "new": 483,
+   "returning": 111,
+   "returningShare": 18.69
+  },
+  {
+   "month": "2022-12",
+   "active": 643,
+   "new": 531,
+   "returning": 112,
+   "returningShare": 17.42
+  },
+  {
+   "month": "2023-01",
+   "active": 736,
+   "new": 581,
+   "returning": 155,
+   "returningShare": 21.06
+  },
+  {
+   "month": "2023-02",
+   "active": 661,
+   "new": 528,
+   "returning": 133,
+   "returningShare": 20.12
+  },
+  {
+   "month": "2023-03",
+   "active": 786,
+   "new": 629,
+   "returning": 157,
+   "returningShare": 19.97
+  },
+  {
+   "month": "2023-04",
+   "active": 734,
+   "new": 606,
+   "returning": 128,
+   "returningShare": 17.44
+  },
+  {
+   "month": "2023-05",
+   "active": 738,
+   "new": 598,
+   "returning": 140,
+   "returningShare": 18.97
+  },
+  {
+   "month": "2023-06",
+   "active": 770,
+   "new": 620,
+   "returning": 150,
+   "returningShare": 19.48
+  },
+  {
+   "month": "2023-07",
+   "active": 775,
+   "new": 609,
+   "returning": 166,
+   "returningShare": 21.42
+  },
+  {
+   "month": "2023-08",
+   "active": 826,
+   "new": 636,
+   "returning": 190,
+   "returningShare": 23.0
+  },
+  {
+   "month": "2023-09",
+   "active": 869,
+   "new": 686,
+   "returning": 183,
+   "returningShare": 21.06
+  },
+  {
+   "month": "2023-10",
+   "active": 878,
+   "new": 688,
+   "returning": 190,
+   "returningShare": 21.64
+  },
+  {
+   "month": "2023-11",
+   "active": 913,
+   "new": 702,
+   "returning": 211,
+   "returningShare": 23.11
+  },
+  {
+   "month": "2023-12",
+   "active": 979,
+   "new": 756,
+   "returning": 223,
+   "returningShare": 22.78
+  },
+  {
+   "month": "2024-01",
+   "active": 970,
+   "new": 746,
+   "returning": 224,
+   "returningShare": 23.09
+  },
+  {
+   "month": "2024-02",
+   "active": 936,
+   "new": 684,
+   "returning": 252,
+   "returningShare": 26.92
+  },
+  {
+   "month": "2024-03",
+   "active": 1080,
+   "new": 813,
+   "returning": 267,
+   "returningShare": 24.72
+  },
+  {
+   "month": "2024-04",
+   "active": 984,
+   "new": 752,
+   "returning": 232,
+   "returningShare": 23.58
+  },
+  {
+   "month": "2024-05",
+   "active": 1077,
+   "new": 821,
+   "returning": 256,
+   "returningShare": 23.77
+  },
+  {
+   "month": "2024-06",
+   "active": 1116,
+   "new": 841,
+   "returning": 275,
+   "returningShare": 24.64
+  },
+  {
+   "month": "2024-07",
+   "active": 1160,
+   "new": 873,
+   "returning": 287,
+   "returningShare": 24.74
+  },
+  {
+   "month": "2024-08",
+   "active": 1180,
+   "new": 863,
+   "returning": 317,
+   "returningShare": 26.86
+  },
+  {
+   "month": "2024-09",
+   "active": 1200,
+   "new": 869,
+   "returning": 331,
+   "returningShare": 27.58
+  },
+  {
+   "month": "2024-10",
+   "active": 1256,
+   "new": 907,
+   "returning": 349,
+   "returningShare": 27.79
+  },
+  {
+   "month": "2024-11",
+   "active": 1268,
+   "new": 912,
+   "returning": 356,
+   "returningShare": 28.08
+  },
+  {
+   "month": "2024-12",
+   "active": 1400,
+   "new": 1015,
+   "returning": 385,
+   "returningShare": 27.5
+  },
+  {
+   "month": "2025-01",
+   "active": 1370,
+   "new": 995,
+   "returning": 375,
+   "returningShare": 27.37
+  },
+  {
+   "month": "2025-02",
+   "active": 1233,
+   "new": 902,
+   "returning": 331,
+   "returningShare": 26.85
+  },
+  {
+   "month": "2025-03",
+   "active": 1402,
+   "new": 1003,
+   "returning": 399,
+   "returningShare": 28.46
+  },
+  {
+   "month": "2025-04",
+   "active": 1383,
+   "new": 954,
+   "returning": 429,
+   "returningShare": 31.02
+  },
+  {
+   "month": "2025-05",
+   "active": 1501,
+   "new": 1063,
+   "returning": 438,
+   "returningShare": 29.18
+  },
+  {
+   "month": "2025-06",
+   "active": 1551,
+   "new": 1090,
+   "returning": 461,
+   "returningShare": 29.72
+  },
+  {
+   "month": "2025-07",
+   "active": 1673,
+   "new": 1178,
+   "returning": 495,
+   "returningShare": 29.59
+  },
+  {
+   "month": "2025-08",
+   "active": 1649,
+   "new": 1121,
+   "returning": 528,
+   "returningShare": 32.02
+  },
+  {
+   "month": "2025-09",
+   "active": 1728,
+   "new": 1210,
+   "returning": 518,
+   "returningShare": 29.98
+  },
+  {
+   "month": "2025-10",
+   "active": 1856,
+   "new": 1259,
+   "returning": 597,
+   "returningShare": 32.17
+  },
+  {
+   "month": "2025-11",
+   "active": 1821,
+   "new": 1218,
+   "returning": 603,
+   "returningShare": 33.11
+  },
+  {
+   "month": "2025-12",
+   "active": 2036,
+   "new": 1356,
+   "returning": 680,
+   "returningShare": 33.4
+  },
+  {
+   "month": "2026-01",
+   "active": 2103,
+   "new": 1415,
+   "returning": 688,
+   "returningShare": 32.72
+  },
+  {
+   "month": "2026-02",
+   "active": 1951,
+   "new": 1295,
+   "returning": 656,
+   "returningShare": 33.62
+  },
+  {
+   "month": "2026-03",
+   "active": 2216,
+   "new": 1463,
+   "returning": 753,
+   "returningShare": 33.98
+  },
+  {
+   "month": "2026-04",
+   "active": 2272,
+   "new": 1477,
+   "returning": 795,
+   "returningShare": 34.99
+  },
+  {
+   "month": "2026-05",
+   "active": 2460,
+   "new": 1594,
+   "returning": 866,
+   "returningShare": 35.2
+  },
+  {
+   "month": "2026-06",
+   "active": 2568,
+   "new": 1601,
+   "returning": 967,
+   "returningShare": 37.66
+  },
+  {
+   "month": "2026-07",
+   "active": 2834,
+   "new": 1795,
+   "returning": 1039,
+   "returningShare": 36.66
+  },
+  {
+   "month": "2026-08",
+   "active": 3015,
+   "new": 1921,
+   "returning": 1094,
+   "returningShare": 36.29
+  },
+  {
+   "month": "2026-09",
+   "active": 3005,
+   "new": 1850,
+   "returning": 1155,
+   "returningShare": 38.44
+  },
+  {
+   "month": "2026-10",
+   "active": 3689,
+   "new": 2239,
+   "returning": 1450,
+   "returningShare": 39.31
+  },
+  {
+   "month": "2026-11",
+   "active": 4112,
+   "new": 2523,
+   "returning": 1589,
+   "returningShare": 38.64
+  }
+ ]
+}
